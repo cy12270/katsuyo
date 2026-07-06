@@ -1,0 +1,6 @@
+{
+  "name": "Japanese Verb Conjugation Practice",
+  "description": "Practice Japanese verb conjugations with interactive daily quizzes, spaced repetition tracking, and AI-powered grammar explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
