@@ -1,5 +1,5 @@
 import { SRSData, UserProgress, Verb, ConjugationType } from './types';
-import { VERBS, CONJUGATION_INFOS } from './verbsData';
+import { VERBS, CONJUGATION_INFOS } from './data';
 
 const SRS_KEY = 'jp_conjugation_srs_data';
 const PROGRESS_KEY = 'jp_conjugation_progress';

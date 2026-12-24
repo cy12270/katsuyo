@@ -11,7 +11,12 @@ Previously App.tsx built both question sets, and QuizQuestion required a verb, t
 
 ## Adding material
 
-Append a tuple under the appropriate level in src/grammar.ts. Supply the formation, a concise explanation of its function, a Japanese sentence with one expression in square brackets, and a translation. Keep formations unique and use distinct functions within a level. Review distractors in context because automated checks cannot identify semantically equivalent answers.
+Edit JSON in `src/data/`. Vite bundles these files at build time. Rebuild to publish edits.
+
+- Add notes to `grammar/N5.json` through `grammar/N1.json`. Supply formation, meaning, example and translation. Mark one expression in the example with square brackets. Keep formations unique and use distinct functions within a level. Review distractors in context.
+- Add dictionary entries to `verbs.json` and reference their IDs in `sentences.json`. Keep IDs stable for review history.
+- Edit form labels and examples in `conjugations.json`. Regular suffixes and explanation templates live in `rules.json`. The engine substitutes {verb} and {stem}. Complete verb-specific forms in `overrides.json` take precedence.
+- Edit keyboard rows in `hiragana.json`.
 
 Run `node --import tsx --test quiz.test.ts`, `npm run lint` and `npm run build`. Also check a single search match, empty search results, quitting mid-session and finishing a short session after a ten-question verb quiz in a browser.
 

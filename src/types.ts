@@ -63,3 +63,13 @@ export interface UserProgress {
   totalAnswered: number;
   totalCorrect: number;
 }
+
+export interface SentenceQuestion {
+  id: string;
+  verbId: string;
+  conjugationType: ConjugationType;
+  preText: string;
+  postText: string;
+  translation: string;
+  contextHint: string;
+}

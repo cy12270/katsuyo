@@ -1,0 +1,98 @@
+[
+  {
+    "formation": "Noun + は",
+    "meaning": "Introduce a topic",
+    "example": "私[は]学生です。",
+    "translation": "I am a student."
+  },
+  {
+    "formation": "Noun + が",
+    "meaning": "Identify the subject",
+    "example": "誰[が]来ましたか。",
+    "translation": "Who came?"
+  },
+  {
+    "formation": "Noun + を",
+    "meaning": "Mark the direct object",
+    "example": "水[を]飲みます。",
+    "translation": "I drink water."
+  },
+  {
+    "formation": "Place + で",
+    "meaning": "Mark where an action happens",
+    "example": "図書館[で]読みます。",
+    "translation": "I read at the library."
+  },
+  {
+    "formation": "Time + に",
+    "meaning": "Specify when something happens",
+    "example": "七時[に]起きます。",
+    "translation": "I get up at seven."
+  },
+  {
+    "formation": "Noun + の + noun",
+    "meaning": "Show possession",
+    "example": "これが姉[の]車です。",
+    "translation": "This is my sister’s car."
+  },
+  {
+    "formation": "Noun + も",
+    "meaning": "Include another similar case",
+    "example": "弟[も]行きます。",
+    "translation": "My brother is going too."
+  },
+  {
+    "formation": "Person + と",
+    "meaning": "Name a companion",
+    "example": "友達[と]泳ぎます。",
+    "translation": "I swim with a friend."
+  },
+  {
+    "formation": "Place + に + いる",
+    "meaning": "Say a living creature is present",
+    "example": "庭に猫が[います]。",
+    "translation": "There is a cat in the garden."
+  },
+  {
+    "formation": "Place + に + ある",
+    "meaning": "Say an object exists",
+    "example": "机に本が[あります]。",
+    "translation": "There is a book on the desk."
+  },
+  {
+    "formation": "Verb stem + たい",
+    "meaning": "Express a personal wish",
+    "example": "海を見[たい]です。",
+    "translation": "I want to see the sea."
+  },
+  {
+    "formation": "て-form + ください",
+    "meaning": "Make a polite request",
+    "example": "ここに座っ[てください]。",
+    "translation": "Please sit here."
+  },
+  {
+    "formation": "Verb stem + ましょう",
+    "meaning": "Propose doing something together",
+    "example": "一緒に帰り[ましょう]。",
+    "translation": "Let’s go home together."
+  },
+  {
+    "formation": "い-adjective without い + くない",
+    "meaning": "Negate a quality",
+    "example": "この本は高[くない]です。",
+    "translation": "This book isn’t expensive."
+  },
+  {
+    "formation": "な-adjective + な + noun",
+    "meaning": "Describe a noun directly",
+    "example": "静か[な]町です。",
+    "translation": "It is a quiet town."
+  },
+  {
+    "formation": "Clause + から",
+    "meaning": "Give a reason",
+    "example": "寒い[から]窓を閉めます。",
+    "translation": "I’ll close the window because it’s cold."
+  }
+]

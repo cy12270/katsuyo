@@ -1,0 +1,98 @@
+[
+  {
+    "formation": "た-form + ことがある",
+    "meaning": "Describe past experience",
+    "example": "富士山に登っ[たことがある]。",
+    "translation": "I’ve climbed Mount Fuji before."
+  },
+  {
+    "formation": "て-form + みる",
+    "meaning": "Try an action to see the result",
+    "example": "この靴を履い[てみます]。",
+    "translation": "I’ll try these shoes on."
+  },
+  {
+    "formation": "て-form + おく",
+    "meaning": "Do something in preparation",
+    "example": "切符を買っ[ておく]。",
+    "translation": "I’ll buy tickets in advance."
+  },
+  {
+    "formation": "て-form + しまう",
+    "meaning": "Express regret over a completed action",
+    "example": "鍵をなくし[てしまった]。",
+    "translation": "Unfortunately I lost my key."
+  },
+  {
+    "formation": "て-form + もいい",
+    "meaning": "Give permission",
+    "example": "ここで写真を撮っ[てもいい]です。",
+    "translation": "You may take photos here."
+  },
+  {
+    "formation": "て-form + はいけない",
+    "meaning": "Prohibit an action",
+    "example": "ここで泳い[ではいけません]。",
+    "translation": "You mustn’t swim here."
+  },
+  {
+    "formation": "Verb stem + ながら",
+    "meaning": "Perform two actions at once",
+    "example": "音楽を聞き[ながら]歩く。",
+    "translation": "I walk while listening to music."
+  },
+  {
+    "formation": "た-form + ら",
+    "meaning": "Set a condition",
+    "example": "雨が降っ[たら]家にいます。",
+    "translation": "If it rains I’ll stay home."
+  },
+  {
+    "formation": "た-form + ほうがいい",
+    "meaning": "Offer advice",
+    "example": "早く寝[たほうがいい]。",
+    "translation": "You should go to bed early."
+  },
+  {
+    "formation": "Verb without ない + なければならない",
+    "meaning": "State an obligation",
+    "example": "もう帰ら[なければならない]。",
+    "translation": "I have to go home now."
+  },
+  {
+    "formation": "Plain clause + かもしれない",
+    "meaning": "Suggest a possibility",
+    "example": "明日は雪が降る[かもしれない]。",
+    "translation": "It might snow tomorrow."
+  },
+  {
+    "formation": "Verb stem + そうだ",
+    "meaning": "Infer an imminent event from appearances",
+    "example": "雨が降り[そうだ]。",
+    "translation": "It looks about to rain."
+  },
+  {
+    "formation": "Dictionary form + つもりだ",
+    "meaning": "State an intention",
+    "example": "来年留学する[つもりだ]。",
+    "translation": "I intend to study abroad next year."
+  },
+  {
+    "formation": "Passive verb れる／られる",
+    "meaning": "Describe receiving an action",
+    "example": "先生に褒め[られた]。",
+    "translation": "I was praised by my teacher."
+  },
+  {
+    "formation": "Causative verb せる／させる",
+    "meaning": "Make or let someone act",
+    "example": "母は弟に野菜を食べ[させた]。",
+    "translation": "Mom made my brother eat vegetables."
+  },
+  {
+    "formation": "Potential verb + ようになる",
+    "meaning": "Describe a newly acquired ability",
+    "example": "漢字が読める[ようになった]。",
+    "translation": "I can read kanji now."
+  }
+]

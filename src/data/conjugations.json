@@ -1,0 +1,58 @@
+[
+  {
+    "type": "polite_present",
+    "name": "Polite Present",
+    "furigana": "ます形",
+    "romajiLabel": "Masu Form",
+    "jpDescription": "Polite non-past statement format (~masu). Used to speak respectfully to strangers or acquaintances about current/future actions.",
+    "example": "行きます (ikimasu)"
+  },
+  {
+    "type": "polite_past",
+    "name": "Polite Past",
+    "furigana": "ました形",
+    "romajiLabel": "Mashita Form",
+    "jpDescription": "Polite past statement format (~mashita). Used to tell respectfully what happened in the past.",
+    "example": "行きました (ikimashita)"
+  },
+  {
+    "type": "plain_negative",
+    "name": "Plain Negative",
+    "furigana": "ない形",
+    "romajiLabel": "Nai Form",
+    "jpDescription": "Informal negative format (~nai). Used in casual speech or to link items as clauses (e.g., in \"please don't...\").",
+    "example": "行かない (ikanai)"
+  },
+  {
+    "type": "te_form",
+    "name": "Te-Form",
+    "furigana": "て形",
+    "romajiLabel": "Te Form",
+    "jpDescription": "Conjunctive format (~te/de). Used to connect multiple verbs, make polite requests with ~kudasai, or describe actions in progress.",
+    "example": "行って (itte)"
+  },
+  {
+    "type": "plain_past",
+    "name": "Plain Past",
+    "furigana": "た形",
+    "romajiLabel": "Ta Form",
+    "jpDescription": "Informal past format (~ta/da). Used in casual conversation or when creating descriptive clauses regarding history.",
+    "example": "行った (itta)"
+  },
+  {
+    "type": "potential",
+    "name": "Potential",
+    "furigana": "可能形",
+    "romajiLabel": "Can Do",
+    "jpDescription": "Expresses ability to perform an action. Represents \"can write\", \"can eat\", etc.",
+    "example": "行ける (ikeru)"
+  },
+  {
+    "type": "volitional",
+    "name": "Volitional",
+    "furigana": "意向形",
+    "romajiLabel": "Let's Do / Casual Will",
+    "jpDescription": "Suggests a casual suggestion \"let's do\" or expresses personal resolution in casual form.",
+    "example": "行こう (ikō)"
+  }
+]

@@ -1,6 +1,5 @@
 import { generateDailyQuiz } from './srs';
-import { VERBS, CONJUGATION_INFOS } from './verbsData';
-import { SENTENCE_QUESTIONS } from './sentencesData';
+import { VERBS, CONJUGATION_INFOS, SENTENCE_QUESTIONS } from './data';
 import { conjugate } from './conjugationEngine';
 import type { QuizQuestion } from './types';
 

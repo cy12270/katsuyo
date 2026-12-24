@@ -1,0 +1,98 @@
+[
+  {
+    "formation": "Dictionary form + ことにする",
+    "meaning": "Make a personal decision",
+    "example": "毎朝走る[ことにした]。",
+    "translation": "I decided to run every morning."
+  },
+  {
+    "formation": "Dictionary form + ことになる",
+    "meaning": "Report an arrangement decided externally",
+    "example": "来月転勤する[ことになった]。",
+    "translation": "It’s been arranged that I transfer next month."
+  },
+  {
+    "formation": "Verb + ようにする",
+    "meaning": "Make a conscious effort",
+    "example": "毎日歩く[ようにしている]。",
+    "translation": "I make a point of walking every day."
+  },
+  {
+    "formation": "た-form + ばかり",
+    "meaning": "Present an event as recent",
+    "example": "日本に着い[たばかり]だ。",
+    "translation": "I just arrived in Japan."
+  },
+  {
+    "formation": "Dictionary form + ところだ",
+    "meaning": "Be about to start",
+    "example": "今出かける[ところだ]。",
+    "translation": "I’m just about to go out."
+  },
+  {
+    "formation": "Plain clause + わけではない",
+    "meaning": "Reject a blanket conclusion",
+    "example": "甘い物が全部嫌いな[わけではない]。",
+    "translation": "I don’t dislike all sweets."
+  },
+  {
+    "formation": "Plain verb + はずだ",
+    "meaning": "Express a reasoned expectation",
+    "example": "電車はもう着いた[はずだ]。",
+    "translation": "The train should have arrived by now."
+  },
+  {
+    "formation": "Noun + によって",
+    "meaning": "Indicate a factor that causes variation",
+    "example": "国[によって]習慣が違う。",
+    "translation": "Customs vary by country."
+  },
+  {
+    "formation": "Noun + に対して",
+    "meaning": "Identify the target of an attitude",
+    "example": "客[に対して]丁寧だ。",
+    "translation": "They are polite toward customers."
+  },
+  {
+    "formation": "Noun + にとって",
+    "meaning": "Specify whose perspective matters",
+    "example": "私[にとって]家族が一番大切だ。",
+    "translation": "For me family matters most."
+  },
+  {
+    "formation": "Clause + おかげで",
+    "meaning": "Credit a helpful cause",
+    "example": "手伝ってくれた[おかげで]間に合った。",
+    "translation": "Thanks to your help I made it in time."
+  },
+  {
+    "formation": "Clause + せいで",
+    "meaning": "Blame an adverse cause",
+    "example": "寝坊した[せいで]遅れた。",
+    "translation": "I was late because I overslept."
+  },
+  {
+    "formation": "Verb + うちに",
+    "meaning": "Act before a state changes",
+    "example": "忘れない[うちに]書こう。",
+    "translation": "Let’s write it down before we forget."
+  },
+  {
+    "formation": "Dictionary form + たびに",
+    "meaning": "Indicate every occurrence",
+    "example": "この曲を聞く[たびに]泣く。",
+    "translation": "I cry every time I hear this song."
+  },
+  {
+    "formation": "ば-form + dictionary form + ほど",
+    "meaning": "Link two increasing degrees",
+    "example": "読め[ば読むほど]面白い。",
+    "translation": "The more I read the more interesting it gets."
+  },
+  {
+    "formation": "Noun + だけでなく",
+    "meaning": "Add a second item for emphasis",
+    "example": "英語[だけでなく]中国語も話す。",
+    "translation": "She speaks Chinese as well as English."
+  }
+]

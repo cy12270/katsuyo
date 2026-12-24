@@ -1,0 +1,98 @@
+[
+  {
+    "formation": "Noun + を余儀なくされる",
+    "meaning": "Be forced into a situation by circumstances",
+    "example": "住民は避難[を余儀なくされた]。",
+    "translation": "Residents were forced to evacuate."
+  },
+  {
+    "formation": "Noun + をもって",
+    "meaning": "Mark a formal endpoint",
+    "example": "本日[をもって]閉店します。",
+    "translation": "We close for good as of today."
+  },
+  {
+    "formation": "Noun + を皮切りに",
+    "meaning": "Mark the first in a series",
+    "example": "東京[を皮切りに]全国を回る。",
+    "translation": "The national tour starts in Tokyo."
+  },
+  {
+    "formation": "Noun + に至るまで",
+    "meaning": "Extend a range to an extreme detail",
+    "example": "細部[に至るまで]確認した。",
+    "translation": "We checked everything down to the smallest detail."
+  },
+  {
+    "formation": "Noun + ならでは",
+    "meaning": "Praise a distinctive feature",
+    "example": "地元[ならでは]の味だ。",
+    "translation": "It’s a flavor unique to this area."
+  },
+  {
+    "formation": "Noun + なしには",
+    "meaning": "Identify an indispensable condition",
+    "example": "協力[なしには]成功できない。",
+    "translation": "We cannot succeed without cooperation."
+  },
+  {
+    "formation": "Noun + とあって",
+    "meaning": "Explain a reaction to special circumstances",
+    "example": "連休[とあって]駅は混んでいた。",
+    "translation": "The station was crowded because it was a long weekend."
+  },
+  {
+    "formation": "Noun + といえども",
+    "meaning": "Include even an exceptional case",
+    "example": "専門家[といえども]間違う。",
+    "translation": "Even experts make mistakes."
+  },
+  {
+    "formation": "Noun + はおろか",
+    "meaning": "Dismiss the harder case when even the easier one fails",
+    "example": "漢字[はおろか]かなも読めない。",
+    "translation": "I can’t even read kana let alone kanji."
+  },
+  {
+    "formation": "Noun + をよそに",
+    "meaning": "Act in disregard of others’ concerns",
+    "example": "親の心配[をよそに]旅に出た。",
+    "translation": "Ignoring my parents’ worries I set off."
+  },
+  {
+    "formation": "Noun + をものともせず",
+    "meaning": "Remain undeterred by an obstacle",
+    "example": "強風[をものともせず]進んだ。",
+    "translation": "They pressed on undeterred by strong winds."
+  },
+  {
+    "formation": "Verb stem + つつある",
+    "meaning": "Describe a change currently underway",
+    "example": "森が消え[つつある]。",
+    "translation": "The forest is gradually disappearing."
+  },
+  {
+    "formation": "Dictionary form + や否や",
+    "meaning": "Describe two events almost simultaneous in a narrative",
+    "example": "ベルが鳴る[や否や]走り出した。",
+    "translation": "The instant the bell rang he took off running."
+  },
+  {
+    "formation": "Dictionary form + までもない",
+    "meaning": "Dismiss an action as unnecessary",
+    "example": "言う[までもない]。",
+    "translation": "It goes without saying."
+  },
+  {
+    "formation": "Dictionary form + に足る",
+    "meaning": "Judge something worthy of an action",
+    "example": "信頼する[に足る]人物だ。",
+    "translation": "She is a person worthy of trust."
+  },
+  {
+    "formation": "Verb stem + ようがない",
+    "meaning": "Express lack of any means to act",
+    "example": "住所が分からず連絡の取り[ようがない]。",
+    "translation": "Without an address I have no way to get in touch."
+  }
+]

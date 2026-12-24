@@ -1,0 +1,98 @@
+[
+  {
+    "formation": "Plain verb + に違いない",
+    "meaning": "Express strong conviction",
+    "example": "彼は道に迷った[に違いない]。",
+    "translation": "He must have lost his way."
+  },
+  {
+    "formation": "Plain verb + とは限らない",
+    "meaning": "Deny that a rule always holds",
+    "example": "高ければ長持ちする[とは限らない]。",
+    "translation": "Expensive things don’t always last."
+  },
+  {
+    "formation": "Dictionary form + わけにはいかない",
+    "meaning": "Rule out an action for social or moral reasons",
+    "example": "約束したから休む[わけにはいかない]。",
+    "translation": "I promised so I can’t take the day off."
+  },
+  {
+    "formation": "Negative stem + ざるを得ない",
+    "meaning": "Have no choice but to act",
+    "example": "計画を変え[ざるを得ない]。",
+    "translation": "We have no choice but to change the plan."
+  },
+  {
+    "formation": "Verb stem + かねない",
+    "meaning": "Warn of a possible bad outcome",
+    "example": "事故が起き[かねない]。",
+    "translation": "An accident could occur."
+  },
+  {
+    "formation": "Verb stem + かねる",
+    "meaning": "Politely decline as unable to comply",
+    "example": "その質問には答え[かねます]。",
+    "translation": "I’m afraid I can’t answer that question."
+  },
+  {
+    "formation": "Noun + を問わず",
+    "meaning": "Disregard a distinction",
+    "example": "年齢[を問わず]参加できます。",
+    "translation": "Anyone can join regardless of age."
+  },
+  {
+    "formation": "Noun + に応じて",
+    "meaning": "Adapt to a need or condition",
+    "example": "予算[に応じて]選ぶ。",
+    "translation": "Choose according to your budget."
+  },
+  {
+    "formation": "Noun + に基づいて",
+    "meaning": "Specify the basis for a judgment",
+    "example": "事実[に基づいて]判断する。",
+    "translation": "Judge on the basis of facts."
+  },
+  {
+    "formation": "Noun + を通じて",
+    "meaning": "Identify an intermediary",
+    "example": "友人[を通じて]知り合った。",
+    "translation": "We met through a friend."
+  },
+  {
+    "formation": "Dictionary form + につれて",
+    "meaning": "Describe a gradual parallel change",
+    "example": "年を取る[につれて]好みが変わった。",
+    "translation": "My tastes changed as I grew older."
+  },
+  {
+    "formation": "Dictionary form + 一方だ",
+    "meaning": "Describe a continuing one-way trend",
+    "example": "物価は上がる[一方だ]。",
+    "translation": "Prices just keep rising."
+  },
+  {
+    "formation": "た-form + とたんに",
+    "meaning": "Mark a sudden event immediately afterward",
+    "example": "外に出[たとたんに]雨が降り出した。",
+    "translation": "The moment I stepped outside it began to rain."
+  },
+  {
+    "formation": "Verb stem + 次第",
+    "meaning": "Promise action as soon as something happens",
+    "example": "着き[次第]連絡します。",
+    "translation": "I’ll contact you as soon as I arrive."
+  },
+  {
+    "formation": "Clause + ものの",
+    "meaning": "Concede a fact before an unexpected contrast",
+    "example": "買った[ものの]使っていない。",
+    "translation": "Although I bought it I haven’t used it."
+  },
+  {
+    "formation": "Noun + に加えて",
+    "meaning": "Add a further factor",
+    "example": "雨[に加えて]風も強い。",
+    "translation": "On top of the rain there are strong winds."
+  }
+]

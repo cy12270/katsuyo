@@ -2,6 +2,25 @@
 import test from 'node:test';
 import { grammarQuiz, topics, levels } from './src/grammar';
 import { verbQuiz } from './src/verbQuiz';
+import { VERBS, SENTENCE_QUESTIONS, CONJUGATION_INFOS } from './src/data';
+import { conjugate } from './src/conjugationEngine';
+
+test('sentences reference known verbs and every form has a kana reading', () => {
+  const ids = new Set(VERBS.map(v => v.id));
+  assert.equal(ids.size, VERBS.length);
+  for (const sentence of SENTENCE_QUESTIONS) {
+    assert.ok(ids.has(sentence.verbId), sentence.id);
+    assert.ok(CONJUGATION_INFOS.some(info => info.type === sentence.conjugationType));
+  }
+  for (const verb of VERBS) {
+    assert.match(verb.hiragana, /^[\p{Script=Hiragana}ー]+$/u, verb.id);
+    for (const { type } of CONJUGATION_INFOS) {
+      const form = conjugate(verb, type);
+      assert.match(form.hiragana, /^[\p{Script=Hiragana}ー]+$/u, verb.id);
+      assert.ok(form.kanji && form.romaji && form.explanation);
+    }
+  }
+});
 
 test('every note generates an unambiguous four-choice question without access to verb storage', () => {
   assert.equal(new Set(topics.map(t => t.formation)).size, topics.length);

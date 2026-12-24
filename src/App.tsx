@@ -1,23 +1,14 @@
 import { useState, useEffect, useRef, ChangeEvent } from 'react';
 import * as wanakana from 'wanakana';
 import { loadProgress, saveProgress, updateSRSProgress } from './srs';
-import { VERBS, CONJUGATION_INFOS } from './verbsData';
+import { VERBS, CONJUGATION_INFOS } from './data';
 import { Grammar } from './GrammarStudy';
 import { verbQuiz } from './verbQuiz';
 import { conjugate } from './conjugationEngine';
 import { QuizQuestion, UserProgress } from './types';
 import { Brain, Flame, Trophy, MoveRight, ArrowRight, Activity, BookOpen, CheckCircle, XCircle, Keyboard as KeyboardIcon, MessageSquare } from 'lucide-react';
 
-const HIRAGANA_GRID = [
-  ['あ', 'か', 'さ', 'た', 'な', 'は', 'ま', 'や', 'ら', 'わ'],
-  ['い', 'き', 'し', 'ち', 'に', 'ひ', 'み', 'ゆ', 'り', 'を'],
-  ['う', 'く', 'す', 'つ', 'ぬ', 'ふ', 'む', 'よ', 'る', 'ん'],
-  ['え', 'け', 'せ', 'て', 'ね', 'へ', 'め', '', 'れ', 'ー'],
-  ['お', 'こ', 'そ', 'と', 'の', 'ほ', 'も', 'ゃ', 'ろ', 'ゅ'],
-  ['が', 'ざ', 'だ', 'ば', 'ぱ', 'ぎ', 'じ', 'ぢ', 'び', 'ぴ'],
-  ['ぐ', 'ず', 'づ', 'ぶ', 'ぷ', 'げ', 'ぜ', 'で', 'べ', 'ぺ'],
-  ['ご', 'ぞ', 'ど', 'ぼ', 'ぽ', 'ょ', 'っ', '', '', '']
-];
+import HIRAGANA_GRID from './data/hiragana.json';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<'dashboard' | 'grammar' | 'quiz' | 'summary'>('dashboard');
