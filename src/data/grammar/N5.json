@@ -3,112 +3,288 @@
     "id": "grammar-0001",
     "formation": "Noun + は",
     "meaning": "Introduce a topic",
-    "example": "私[は]学生です。",
-    "translation": "I am a student."
+    "usage": "Read the particle は as わ. It sets the context for what follows and can also contrast one topic with another.",
+    "examples": [
+      {
+        "id": "grammar-0001-a",
+        "text": "私{わたし}[は]学生{がくせい}です。",
+        "translation": "I am a student."
+      },
+      {
+        "id": "grammar-0001-b",
+        "text": "今日{きょう}[は]休{やす}みです。",
+        "translation": "Today is a day off."
+      }
+    ]
   },
   {
     "id": "grammar-0002",
     "formation": "Noun + が",
     "meaning": "Identify the subject",
-    "example": "誰[が]来ましたか。",
-    "translation": "Who came?"
+    "usage": "Use が after a question word such as 誰 when asking who did something. Keep が in the reply to identify that person.",
+    "examples": [
+      {
+        "id": "grammar-0002-a",
+        "text": "誰{だれ}[が]来{き}ましたか。",
+        "translation": "Who came?"
+      },
+      {
+        "id": "grammar-0002-b",
+        "text": "田中{たなか}さん[が]来{き}ました。",
+        "translation": "Mr. Tanaka came."
+      }
+    ]
   },
   {
     "id": "grammar-0003",
     "formation": "Noun + を",
     "meaning": "Mark the direct object",
-    "example": "水[を]飲みます。",
-    "translation": "I drink water."
+    "usage": "Read を as お. Put it after the thing a transitive verb acts on. In a simple request, the object comes before the verb too.",
+    "examples": [
+      {
+        "id": "grammar-0003-a",
+        "text": "水{みず}[を]飲{の}みます。",
+        "translation": "I drink water."
+      },
+      {
+        "id": "grammar-0003-b",
+        "text": "手紙{てがみ}[を]書{か}きます。",
+        "translation": "I write a letter."
+      }
+    ]
   },
   {
     "id": "grammar-0004",
     "formation": "Place + で",
     "meaning": "Mark where an action happens",
-    "example": "図書館[で]読みます。",
-    "translation": "I read at the library."
+    "usage": "Ask where the activity takes place. Choose で for playing in a park and に for simply being there.",
+    "examples": [
+      {
+        "id": "grammar-0004-a",
+        "text": "図書館{としょかん}[で]読{よ}みます。",
+        "translation": "I read at the library."
+      },
+      {
+        "id": "grammar-0004-b",
+        "text": "公園{こうえん}[で]遊{あそ}びます。",
+        "translation": "We play in the park."
+      }
+    ]
   },
   {
     "id": "grammar-0005",
     "formation": "Time + に",
     "meaning": "Specify when something happens",
-    "example": "七時[に]起きます。",
-    "translation": "I get up at seven."
+    "usage": "Use に with a specific clock time or calendar date. Relative expressions such as 今日 and 明日 usually stand alone.",
+    "examples": [
+      {
+        "id": "grammar-0005-a",
+        "text": "七時{しちじ}[に]起{お}きます。",
+        "translation": "I get up at seven."
+      },
+      {
+        "id": "grammar-0005-b",
+        "text": "月曜日{げつようび}[に]会{あ}いましょう。",
+        "translation": "Let’s meet on Monday."
+      }
+    ]
   },
   {
     "id": "grammar-0006",
     "formation": "Noun + の + noun",
     "meaning": "Show possession",
-    "example": "これが姉[の]車です。",
-    "translation": "This is my sister’s car."
+    "usage": "Put the owner first and the thing owned second. If the object is clear, の can end the phrase, as in 私のです.",
+    "examples": [
+      {
+        "id": "grammar-0006-a",
+        "text": "これが姉{あね}[の]車{くるま}です。",
+        "translation": "This is my sister’s car."
+      },
+      {
+        "id": "grammar-0006-b",
+        "text": "あれは先生{せんせい}[の]本{ほん}です。",
+        "translation": "That is the teacher’s book."
+      }
+    ]
   },
   {
     "id": "grammar-0007",
     "formation": "Noun + も",
     "meaning": "Include another similar case",
-    "example": "弟[も]行きます。",
-    "translation": "My brother is going too."
+    "usage": "Use も when the same statement applies to another person or thing. It usually replaces は, が or を in that role.",
+    "examples": [
+      {
+        "id": "grammar-0007-a",
+        "text": "弟{おとうと}[も]行{い}きます。",
+        "translation": "My brother is going too."
+      },
+      {
+        "id": "grammar-0007-b",
+        "text": "私{わたし}[も]学生{がくせい}です。",
+        "translation": "I’m a student too."
+      }
+    ]
   },
   {
     "id": "grammar-0008",
     "formation": "Person + と",
     "meaning": "Name a companion",
-    "example": "友達[と]泳ぎます。",
-    "translation": "I swim with a friend."
+    "usage": "Place と after the person who joins you. Add 一緒に to emphasise that you do the activity together.",
+    "examples": [
+      {
+        "id": "grammar-0008-a",
+        "text": "友達{ともだち}[と]泳{およ}ぎます。",
+        "translation": "I swim with a friend."
+      },
+      {
+        "id": "grammar-0008-b",
+        "text": "父{ちち}[と]料理{りょうり}をします。",
+        "translation": "I cook with my father."
+      }
+    ]
   },
   {
     "id": "grammar-0009",
     "formation": "Place + に + いる",
     "meaning": "Say a living creature is present",
-    "example": "庭に猫が[います]。",
-    "translation": "There is a cat in the garden."
+    "usage": "Use いる for people and animals. In a sentence introducing someone, に marks the location and が marks who is there.",
+    "examples": [
+      {
+        "id": "grammar-0009-a",
+        "text": "庭{にわ}に猫{ねこ}が[います]。",
+        "translation": "There is a cat in the garden."
+      },
+      {
+        "id": "grammar-0009-b",
+        "text": "教室{きょうしつ}に先生{せんせい}が[います]。",
+        "translation": "There is a teacher in the classroom."
+      }
+    ]
   },
   {
     "id": "grammar-0010",
     "formation": "Place + に + ある",
     "meaning": "Say an object exists",
-    "example": "机に本が[あります]。",
-    "translation": "There is a book on the desk."
+    "usage": "Use ある for objects and plants, including trees. To locate an already known object, start with the object and は.",
+    "examples": [
+      {
+        "id": "grammar-0010-a",
+        "text": "机{つくえ}に本{ほん}が[あります]。",
+        "translation": "There is a book on the desk."
+      },
+      {
+        "id": "grammar-0010-b",
+        "text": "駅{えき}の前{まえ}に木{き}が[あります]。",
+        "translation": "There is a tree in front of the station."
+      }
+    ]
   },
   {
     "id": "grammar-0011",
     "formation": "Verb stem + たい",
     "meaning": "Express a personal wish",
-    "example": "海を見[たい]です。",
-    "translation": "I want to see the sea."
+    "usage": "Remove ます and add たい. It behaves like an い-adjective, so “I don’t want to go” is 行きたくない.",
+    "examples": [
+      {
+        "id": "grammar-0011-a",
+        "text": "海{うみ}を見{み}[たい]です。",
+        "translation": "I want to see the sea."
+      },
+      {
+        "id": "grammar-0011-b",
+        "text": "京都{きょうと}に行{い}き[たい]です。",
+        "translation": "I want to go to Kyoto."
+      }
+    ]
   },
   {
     "id": "grammar-0012",
     "formation": "て-form + ください",
     "meaning": "Make a polite request",
-    "example": "ここに座っ[てください]。",
-    "translation": "Please sit here."
+    "usage": "Form the verb’s て-form first, including any sound changes. A verb ending in んで keeps で before ください.",
+    "examples": [
+      {
+        "id": "grammar-0012-a",
+        "text": "ここに座{すわ}っ[てください]。",
+        "translation": "Please sit here."
+      },
+      {
+        "id": "grammar-0012-b",
+        "text": "名前{なまえ}を書{か}い[てください]。",
+        "translation": "Please write your name."
+      }
+    ]
   },
   {
     "id": "grammar-0013",
     "formation": "Verb stem + ましょう",
     "meaning": "Propose doing something together",
-    "example": "一緒に帰り[ましょう]。",
-    "translation": "Let’s go home together."
+    "usage": "Replace ます with ましょう to propose a shared action. Adding か turns the proposal into “Shall we…?”",
+    "examples": [
+      {
+        "id": "grammar-0013-a",
+        "text": "一緒{いっしょ}に帰{かえ}り[ましょう]。",
+        "translation": "Let’s go home together."
+      },
+      {
+        "id": "grammar-0013-b",
+        "text": "少{すこ}し休{やす}み[ましょう]。",
+        "translation": "Let’s rest a little."
+      }
+    ]
   },
   {
     "id": "grammar-0014",
     "formation": "い-adjective without い + くない",
     "meaning": "Negate a quality",
-    "example": "この本は高[くない]です。",
-    "translation": "This book isn’t expensive."
+    "usage": "Replace the final い with くない. Watch the irregular adjective いい, which becomes よくない.",
+    "examples": [
+      {
+        "id": "grammar-0014-a",
+        "text": "この本{ほん}は高{たか}[くない]です。",
+        "translation": "This book isn’t expensive."
+      },
+      {
+        "id": "grammar-0014-b",
+        "text": "今日{きょう}は寒{さむ}[くない]です。",
+        "translation": "It isn’t cold today."
+      }
+    ]
   },
   {
     "id": "grammar-0015",
     "formation": "な-adjective + な + noun",
     "meaning": "Describe a noun directly",
-    "example": "静か[な]町です。",
-    "translation": "It is a quiet town."
+    "usage": "Put な directly before a noun. At the end of a polite sentence use 静かです, without な.",
+    "examples": [
+      {
+        "id": "grammar-0015-a",
+        "text": "静{しず}か[な]町{まち}です。",
+        "translation": "It is a quiet town."
+      },
+      {
+        "id": "grammar-0015-b",
+        "text": "便利{べんり}[な]道具{どうぐ}です。",
+        "translation": "It’s a useful tool."
+      }
+    ]
   },
   {
     "id": "grammar-0016",
     "formation": "Clause + から",
     "meaning": "Give a reason",
-    "example": "寒い[から]窓を閉めます。",
-    "translation": "I’ll close the window because it’s cold."
+    "usage": "Give the reason first and the result next. In plain speech a noun or な-adjective takes だ before から.",
+    "examples": [
+      {
+        "id": "grammar-0016-a",
+        "text": "寒{さむ}い[から]窓{まど}を閉{し}めます。",
+        "translation": "I’ll close the window because it’s cold."
+      },
+      {
+        "id": "grammar-0016-b",
+        "text": "明日{あした}は休{やす}みだ[から]、夜更{よふ}かしします。",
+        "translation": "I’ll stay up late because tomorrow is a day off."
+      }
+    ]
   }
 ]

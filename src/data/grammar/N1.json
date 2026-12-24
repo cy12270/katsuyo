@@ -3,112 +3,288 @@
     "id": "grammar-0065",
     "formation": "Noun + を余儀なくされる",
     "meaning": "Be forced into a situation by circumstances",
-    "example": "住民は避難[を余儀なくされた]。",
-    "translation": "Residents were forced to evacuate."
+    "usage": "Use an action noun after the person or group affected. The passive form foregrounds the party forced to act and is common in news reports.",
+    "examples": [
+      {
+        "id": "grammar-0065-a",
+        "text": "住民{じゅうみん}は避難{ひなん}[を余儀{よぎ}なくされた]。",
+        "translation": "Residents were forced to evacuate."
+      },
+      {
+        "id": "grammar-0065-b",
+        "text": "大雪{おおゆき}で計画{けいかく}の変更{へんこう}[を余儀{よぎ}なくされた]。",
+        "translation": "Heavy snow forced us to change our plans."
+      }
+    ]
   },
   {
     "id": "grammar-0066",
     "formation": "Noun + をもって",
     "meaning": "Mark a formal endpoint",
-    "example": "本日[をもって]閉店します。",
-    "translation": "We close for good as of today."
+    "usage": "In announcements the time before をもって marks a formal cutoff. In everyday conversation a simple で often serves the same purpose.",
+    "examples": [
+      {
+        "id": "grammar-0066-a",
+        "text": "本日{ほんじつ}[をもって]閉店{へいてん}します。",
+        "translation": "We close for good as of today."
+      },
+      {
+        "id": "grammar-0066-b",
+        "text": "今月末{こんげつまつ}[をもって]受付{うけつけ}を終了{しゅうりょう}します。",
+        "translation": "Applications close at the end of this month."
+      }
+    ]
   },
   {
     "id": "grammar-0067",
     "formation": "Noun + を皮切りに",
     "meaning": "Mark the first in a series",
-    "example": "東京[を皮切りに]全国を回る。",
-    "translation": "The national tour starts in Tokyo."
+    "usage": "Name the first event or location in a sequence. The rest of the sentence should suggest more events of the same kind.",
+    "examples": [
+      {
+        "id": "grammar-0067-a",
+        "text": "東京{とうきょう}[を皮切{かわき}りに]全国{ぜんこく}を回{まわ}る。",
+        "translation": "The national tour starts in Tokyo."
+      },
+      {
+        "id": "grammar-0067-b",
+        "text": "大阪{おおさか}公演{こうえん}[を皮切{かわき}りに]ツアーが始{はじ}まる。",
+        "translation": "The tour kicks off with a performance in Osaka."
+      }
+    ]
   },
   {
     "id": "grammar-0068",
     "formation": "Noun + に至るまで",
     "meaning": "Extend a range to an extreme detail",
-    "example": "細部[に至るまで]確認した。",
-    "translation": "We checked everything down to the smallest detail."
+    "usage": "Use the endpoint to emphasise how comprehensive the range is. A starting point can be introduced with から.",
+    "examples": [
+      {
+        "id": "grammar-0068-a",
+        "text": "細部{さいぶ}[に至{いた}るまで]確認{かくにん}した。",
+        "translation": "We checked everything down to the smallest detail."
+      },
+      {
+        "id": "grammar-0068-b",
+        "text": "服装{ふくそう}から髪型{かみがた}[に至{いた}るまで]規則{きそく}がある。",
+        "translation": "There are rules covering everything from clothing to hairstyles."
+      }
+    ]
   },
   {
     "id": "grammar-0069",
     "formation": "Noun + ならでは",
     "meaning": "Praise a distinctive feature",
-    "example": "地元[ならでは]の味だ。",
-    "translation": "It’s a flavor unique to this area."
+    "usage": "The noun identifies the source of a distinctive quality. Use ならではの before the quality or product being praised.",
+    "examples": [
+      {
+        "id": "grammar-0069-a",
+        "text": "地元{じもと}[ならでは]の味{あじ}だ。",
+        "translation": "It’s a flavor unique to this area."
+      },
+      {
+        "id": "grammar-0069-b",
+        "text": "職人{しょくにん}[ならでは]の技{わざ}だ。",
+        "translation": "It’s a technique only a skilled craftsperson could achieve."
+      }
+    ]
   },
   {
     "id": "grammar-0070",
     "formation": "Noun + なしには",
     "meaning": "Identify an indispensable condition",
-    "example": "協力[なしには]成功できない。",
-    "translation": "We cannot succeed without cooperation."
+    "usage": "Name the essential condition first. The second clause usually ends in a negative or an expression of impossibility.",
+    "examples": [
+      {
+        "id": "grammar-0070-a",
+        "text": "協力{きょうりょく}[なしには]成功{せいこう}できない。",
+        "translation": "We cannot succeed without cooperation."
+      },
+      {
+        "id": "grammar-0070-b",
+        "text": "地図{ちず}[なしには]目的地{もくてきち}に着{つ}けなかった。",
+        "translation": "I couldn’t have reached my destination without a map."
+      }
+    ]
   },
   {
     "id": "grammar-0071",
     "formation": "Noun + とあって",
     "meaning": "Explain a reaction to special circumstances",
-    "example": "連休[とあって]駅は混んでいた。",
-    "translation": "The station was crowded because it was a long weekend."
+    "usage": "A special circumstance makes the outcome understandable. This explanatory tone often appears in reports of events or public reactions.",
+    "examples": [
+      {
+        "id": "grammar-0071-a",
+        "text": "連休{れんきゅう}[とあって]駅{えき}は混{こ}んでいた。",
+        "translation": "The station was crowded because it was a long weekend."
+      },
+      {
+        "id": "grammar-0071-b",
+        "text": "初日{しょにち}[とあって]長{なが}い列{れつ}ができた。",
+        "translation": "Since it was opening day, a long line formed."
+      }
+    ]
   },
   {
     "id": "grammar-0072",
     "formation": "Noun + といえども",
     "meaning": "Include even an exceptional case",
-    "example": "専門家[といえども]間違う。",
-    "translation": "Even experts make mistakes."
+    "usage": "A formal concession that includes someone who might seem exempt. The following claim still holds in that exceptional case.",
+    "examples": [
+      {
+        "id": "grammar-0072-a",
+        "text": "専門家{せんもんか}[といえども]間違{まちが}う。",
+        "translation": "Even experts make mistakes."
+      },
+      {
+        "id": "grammar-0072-b",
+        "text": "子供{こども}[といえども]規則{きそく}は守{まも}るべきだ。",
+        "translation": "Even children should follow the rules."
+      }
+    ]
   },
   {
     "id": "grammar-0073",
     "formation": "Noun + はおろか",
     "meaning": "Dismiss the harder case when even the easier one fails",
-    "example": "漢字[はおろか]かなも読めない。",
-    "translation": "I can’t even read kana let alone kanji."
+    "usage": "Put the more demanding case first, then a simpler one with も, さえ or すら. The negative ending applies to both.",
+    "examples": [
+      {
+        "id": "grammar-0073-a",
+        "text": "漢字{かんじ}[はおろか]かなも読{よ}めない。",
+        "translation": "I can’t even read kana let alone kanji."
+      },
+      {
+        "id": "grammar-0073-b",
+        "text": "旅行{りょこう}[はおろか]外食{がいしょく}すらできない。",
+        "translation": "I can’t even eat out, let alone travel."
+      }
+    ]
   },
   {
     "id": "grammar-0074",
     "formation": "Noun + をよそに",
     "meaning": "Act in disregard of others’ concerns",
-    "example": "親の心配[をよそに]旅に出た。",
-    "translation": "Ignoring my parents’ worries I set off."
+    "usage": "The actor disregards other people’s feelings, expectations or objections. The speaker often sounds critical.",
+    "examples": [
+      {
+        "id": "grammar-0074-a",
+        "text": "親{おや}の心配{しんぱい}[をよそに]旅{たび}に出{で}た。",
+        "translation": "Ignoring my parents’ worries I set off."
+      },
+      {
+        "id": "grammar-0074-b",
+        "text": "周囲{しゅうい}の反対{はんたい}[をよそに]計画{けいかく}を進{すす}めた。",
+        "translation": "They went ahead with the plan despite the objections around them."
+      }
+    ]
   },
   {
     "id": "grammar-0075",
     "formation": "Noun + をものともせず",
     "meaning": "Remain undeterred by an obstacle",
-    "example": "強風[をものともせず]進んだ。",
-    "translation": "They pressed on undeterred by strong winds."
+    "usage": "Put a serious obstacle before the expression. The speaker often admires the determination shown in overcoming it.",
+    "examples": [
+      {
+        "id": "grammar-0075-a",
+        "text": "強風{きょうふう}[をものともせず]進{すす}んだ。",
+        "translation": "They pressed on undeterred by strong winds."
+      },
+      {
+        "id": "grammar-0075-b",
+        "text": "痛{いた}み[をものともせず]走{はし}り続{つづ}けた。",
+        "translation": "She kept running undeterred by the pain."
+      }
+    ]
   },
   {
     "id": "grammar-0076",
     "formation": "Verb stem + つつある",
     "meaning": "Describe a change currently underway",
-    "example": "森が消え[つつある]。",
-    "translation": "The forest is gradually disappearing."
+    "usage": "Attach to the ます-stem of a verb of change. This written style focuses on a transition still in progress.",
+    "examples": [
+      {
+        "id": "grammar-0076-a",
+        "text": "森{もり}が消{き}え[つつある]。",
+        "translation": "The forest is gradually disappearing."
+      },
+      {
+        "id": "grammar-0076-b",
+        "text": "町{まち}の景色{けしき}が変{か}わり[つつある]。",
+        "translation": "The townscape is gradually changing."
+      }
+    ]
   },
   {
     "id": "grammar-0077",
     "formation": "Dictionary form + や否や",
     "meaning": "Describe two events almost simultaneous in a narrative",
-    "example": "ベルが鳴る[や否や]走り出した。",
-    "translation": "The instant the bell rang he took off running."
+    "usage": "Keep the first verb in dictionary form even in a past narrative. The second action follows so quickly that the events seem almost simultaneous.",
+    "examples": [
+      {
+        "id": "grammar-0077-a",
+        "text": "ベルが鳴{な}る[や否{いな}や]走{はし}り出{だ}した。",
+        "translation": "The instant the bell rang he took off running."
+      },
+      {
+        "id": "grammar-0077-b",
+        "text": "彼{かれ}は席{せき}に着{つ}く[や否{いな}や]眠{ねむ}ってしまった。",
+        "translation": "He fell asleep the instant he sat down."
+      }
+    ]
   },
   {
     "id": "grammar-0078",
     "formation": "Dictionary form + までもない",
     "meaning": "Dismiss an action as unnecessary",
-    "example": "言う[までもない]。",
-    "translation": "It goes without saying."
+    "usage": "Use this when a step would be unnecessary because the answer is already clear. 言うまでもなく can introduce an obvious fact.",
+    "examples": [
+      {
+        "id": "grammar-0078-a",
+        "text": "言{い}う[までもない]。",
+        "translation": "It goes without saying."
+      },
+      {
+        "id": "grammar-0078-b",
+        "text": "答{こた}えは明{あき}らかで、調{しら}べる[までもない]。",
+        "translation": "The answer is obvious, so there’s no need to look it up."
+      }
+    ]
   },
   {
     "id": "grammar-0079",
     "formation": "Dictionary form + に足る",
     "meaning": "Judge something worthy of an action",
-    "example": "信頼する[に足る]人物だ。",
-    "translation": "She is a person worthy of trust."
+    "usage": "The subject meets a standard that justifies trust, attention or consideration. This formal pattern often modifies a noun directly.",
+    "examples": [
+      {
+        "id": "grammar-0079-a",
+        "text": "信頼{しんらい}する[に足{た}る]人物{じんぶつ}だ。",
+        "translation": "She is a person worthy of trust."
+      },
+      {
+        "id": "grammar-0079-b",
+        "text": "検討{けんとう}する[に足{た}る]提案{ていあん}だ。",
+        "translation": "It’s a proposal worth considering."
+      }
+    ]
   },
   {
     "id": "grammar-0080",
     "formation": "Verb stem + ようがない",
     "meaning": "Express lack of any means to act",
-    "example": "住所が分からず連絡の取り[ようがない]。",
-    "translation": "Without an address I have no way to get in touch."
+    "usage": "Attach to the ます-stem to say there is no available method. The obstacle is practical, even if the speaker wants to act.",
+    "examples": [
+      {
+        "id": "grammar-0080-a",
+        "text": "住所{じゅうしょ}が分{わ}からず連絡{れんらく}の取{と}り[ようがない]。",
+        "translation": "Without an address I have no way to get in touch."
+      },
+      {
+        "id": "grammar-0080-b",
+        "text": "手掛{てが}かりがなく、探{さが}し[ようがない]。",
+        "translation": "With no clues, there’s no way to search."
+      }
+    ]
   }
 ]

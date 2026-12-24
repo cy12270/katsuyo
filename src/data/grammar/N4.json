@@ -3,112 +3,288 @@
     "id": "grammar-0017",
     "formation": "た-form + ことがある",
     "meaning": "Describe past experience",
-    "example": "富士山に登っ[たことがある]。",
-    "translation": "I’ve climbed Mount Fuji before."
+    "usage": "Use the past form before こと for an experience at some point in life. Negate ある to say you have never done it.",
+    "examples": [
+      {
+        "id": "grammar-0017-a",
+        "text": "富士山{ふじさん}に登{のぼ}っ[たことがある]。",
+        "translation": "I’ve climbed Mount Fuji before."
+      },
+      {
+        "id": "grammar-0017-b",
+        "text": "納豆{なっとう}を食{た}べ[たことがない]。",
+        "translation": "I’ve never eaten natto."
+      }
+    ]
   },
   {
     "id": "grammar-0018",
     "formation": "て-form + みる",
     "meaning": "Try an action to see the result",
-    "example": "この靴を履い[てみます]。",
-    "translation": "I’ll try these shoes on."
+    "usage": "The speaker actually tries the action to find out what happens. Conjugate みる for tense and politeness.",
+    "examples": [
+      {
+        "id": "grammar-0018-a",
+        "text": "この靴{くつ}を履{は}い[てみます]。",
+        "translation": "I’ll try these shoes on."
+      },
+      {
+        "id": "grammar-0018-b",
+        "text": "日本語{にほんご}で話{はな}し[てみた]。",
+        "translation": "I tried speaking in Japanese."
+      }
+    ]
   },
   {
     "id": "grammar-0019",
     "formation": "て-form + おく",
     "meaning": "Do something in preparation",
-    "example": "切符を買っ[ておく]。",
-    "translation": "I’ll buy tickets in advance."
+    "usage": "The action prepares for a later situation. In casual conversation ておく often contracts to とく and でおく to どく.",
+    "examples": [
+      {
+        "id": "grammar-0019-a",
+        "text": "切符{きっぷ}を買{か}っ[ておく]。",
+        "translation": "I’ll buy tickets in advance."
+      },
+      {
+        "id": "grammar-0019-b",
+        "text": "会議{かいぎ}の前{まえ}に資料{しりょう}を読{よ}ん[でおきます]。",
+        "translation": "I’ll read the materials before the meeting."
+      }
+    ]
   },
   {
     "id": "grammar-0020",
     "formation": "て-form + しまう",
     "meaning": "Express regret over a completed action",
-    "example": "鍵をなくし[てしまった]。",
-    "translation": "Unfortunately I lost my key."
+    "usage": "Context supplies the regret. In a neutral setting the same form can mean finishing something completely. Casual forms include ちゃう and じゃう.",
+    "examples": [
+      {
+        "id": "grammar-0020-a",
+        "text": "鍵{かぎ}をなくし[てしまった]。",
+        "translation": "Unfortunately I lost my key."
+      },
+      {
+        "id": "grammar-0020-b",
+        "text": "電車{でんしゃ}に傘{かさ}を忘{わす}れ[てしまいました]。",
+        "translation": "Unfortunately I left my umbrella on the train."
+      }
+    ]
   },
   {
     "id": "grammar-0021",
     "formation": "て-form + もいい",
-    "meaning": "Give permission",
-    "example": "ここで写真を撮っ[てもいい]です。",
-    "translation": "You may take photos here."
+    "meaning": "Give or ask for permission",
+    "usage": "A statement grants permission. Add ですか to ask for it. The て-form changes to で in examples such as 読んでもいい.",
+    "examples": [
+      {
+        "id": "grammar-0021-a",
+        "text": "ここで写真{しゃしん}を撮{と}っ[てもいい]です。",
+        "translation": "You may take photos here."
+      },
+      {
+        "id": "grammar-0021-b",
+        "text": "この辞書{じしょ}を使{つか}っ[てもいい]ですか。",
+        "translation": "May I use this dictionary?"
+      }
+    ]
   },
   {
     "id": "grammar-0022",
     "formation": "て-form + はいけない",
     "meaning": "Prohibit an action",
-    "example": "ここで泳い[ではいけません]。",
-    "translation": "You mustn’t swim here."
+    "usage": "This states a rule or prohibition. The は is pronounced わ. In casual speech てはいけない often becomes ちゃいけない.",
+    "examples": [
+      {
+        "id": "grammar-0022-a",
+        "text": "ここで泳{およ}い[ではいけません]。",
+        "translation": "You mustn’t swim here."
+      },
+      {
+        "id": "grammar-0022-b",
+        "text": "この部屋{へや}に入{はい}っ[てはいけない]。",
+        "translation": "You mustn’t enter this room."
+      }
+    ]
   },
   {
     "id": "grammar-0023",
     "formation": "Verb stem + ながら",
     "meaning": "Perform two actions at once",
-    "example": "音楽を聞き[ながら]歩く。",
-    "translation": "I walk while listening to music."
+    "usage": "The same person performs both actions. Put the background activity before ながら and the main activity at the end.",
+    "examples": [
+      {
+        "id": "grammar-0023-a",
+        "text": "音楽{おんがく}を聞{き}き[ながら]歩{ある}く。",
+        "translation": "I walk while listening to music."
+      },
+      {
+        "id": "grammar-0023-b",
+        "text": "朝{あさ}ご飯{はん}を食{た}べ[ながら]新聞{しんぶん}を読{よ}む。",
+        "translation": "I read the paper while eating breakfast."
+      }
+    ]
   },
   {
     "id": "grammar-0024",
     "formation": "た-form + ら",
     "meaning": "Set a condition",
-    "example": "雨が降っ[たら]家にいます。",
-    "translation": "If it rains I’ll stay home."
+    "usage": "Attach ら to the plain past form. The condition can refer to the future even though its form looks past.",
+    "examples": [
+      {
+        "id": "grammar-0024-a",
+        "text": "雨{あめ}が降{ふ}っ[たら]家{いえ}にいます。",
+        "translation": "If it rains I’ll stay home."
+      },
+      {
+        "id": "grammar-0024-b",
+        "text": "駅{えき}に着{つ}い[たら]電話{でんわ}してください。",
+        "translation": "Call me when you arrive at the station."
+      }
+    ]
   },
   {
     "id": "grammar-0025",
     "formation": "た-form + ほうがいい",
     "meaning": "Offer advice",
-    "example": "早く寝[たほうがいい]。",
-    "translation": "You should go to bed early."
+    "usage": "Use the た-form for positive advice about what to do next. For advice against an action use the negative form, as in 行かないほうがいい.",
+    "examples": [
+      {
+        "id": "grammar-0025-a",
+        "text": "早{はや}く寝{ね}[たほうがいい]。",
+        "translation": "You should go to bed early."
+      },
+      {
+        "id": "grammar-0025-b",
+        "text": "病院{びょういん}に行{い}っ[たほうがいい]です。",
+        "translation": "You should go to the hospital."
+      }
+    ]
   },
   {
     "id": "grammar-0026",
     "formation": "Verb without ない + なければならない",
     "meaning": "State an obligation",
-    "example": "もう帰ら[なければならない]。",
-    "translation": "I have to go home now."
+    "usage": "Start with the ない-form and replace ない with なければならない. In conversation the ending is often shortened to なきゃ.",
+    "examples": [
+      {
+        "id": "grammar-0026-a",
+        "text": "もう帰{かえ}ら[なければならない]。",
+        "translation": "I have to go home now."
+      },
+      {
+        "id": "grammar-0026-b",
+        "text": "今日{きょう}中{じゅう}に払{はら}わ[なければならない]。",
+        "translation": "I must pay by the end of today."
+      }
+    ]
   },
   {
     "id": "grammar-0027",
     "formation": "Plain clause + かもしれない",
     "meaning": "Suggest a possibility",
-    "example": "明日は雪が降る[かもしれない]。",
-    "translation": "It might snow tomorrow."
+    "usage": "The speaker leaves room for doubt. A plain past verb allows speculation about a completed event. Omit だ after a noun.",
+    "examples": [
+      {
+        "id": "grammar-0027-a",
+        "text": "明日{あした}は雪{ゆき}が降{ふ}る[かもしれない]。",
+        "translation": "It might snow tomorrow."
+      },
+      {
+        "id": "grammar-0027-b",
+        "text": "彼{かれ}はもう寝{ね}た[かもしれない]。",
+        "translation": "He might already be asleep."
+      }
+    ]
   },
   {
     "id": "grammar-0028",
     "formation": "Verb stem + そうだ",
     "meaning": "Infer an imminent event from appearances",
-    "example": "雨が降り[そうだ]。",
-    "translation": "It looks about to rain."
+    "usage": "Use the ます-stem when visible evidence suggests something is imminent. A plain verb before そうだ reports hearsay instead.",
+    "examples": [
+      {
+        "id": "grammar-0028-a",
+        "text": "雨{あめ}が降{ふ}り[そうだ]。",
+        "translation": "It looks about to rain."
+      },
+      {
+        "id": "grammar-0028-b",
+        "text": "コップが落{お}ち[そうだ]。",
+        "translation": "The glass looks like it’s about to fall."
+      }
+    ]
   },
   {
     "id": "grammar-0029",
     "formation": "Dictionary form + つもりだ",
     "meaning": "State an intention",
-    "example": "来年留学する[つもりだ]。",
-    "translation": "I intend to study abroad next year."
+    "usage": "Use this for a plan already in mind. A negative verb before つもり expresses an intention to avoid an action.",
+    "examples": [
+      {
+        "id": "grammar-0029-a",
+        "text": "来年{らいねん}留学{りゅうがく}する[つもりだ]。",
+        "translation": "I intend to study abroad next year."
+      },
+      {
+        "id": "grammar-0029-b",
+        "text": "週末{しゅうまつ}は家{いえ}で休{やす}む[つもりです]。",
+        "translation": "I plan to rest at home this weekend."
+      }
+    ]
   },
   {
     "id": "grammar-0030",
     "formation": "Passive verb れる／られる",
     "meaning": "Describe receiving an action",
-    "example": "先生に褒め[られた]。",
-    "translation": "I was praised by my teacher."
+    "usage": "The subject receives or is affected by the action. Mark the person doing it with に. The passive can convey inconvenience.",
+    "examples": [
+      {
+        "id": "grammar-0030-a",
+        "text": "先生{せんせい}に褒{ほ}め[られた]。",
+        "translation": "I was praised by my teacher."
+      },
+      {
+        "id": "grammar-0030-b",
+        "text": "弟{おとうと}に日記{にっき}を読{よ}ま[れた]。",
+        "translation": "My brother read my diary, to my annoyance."
+      }
+    ]
   },
   {
     "id": "grammar-0031",
     "formation": "Causative verb せる／させる",
     "meaning": "Make or let someone act",
-    "example": "母は弟に野菜を食べ[させた]。",
-    "translation": "Mom made my brother eat vegetables."
+    "usage": "The subject makes or allows someone else to act. When a direct object already takes を, mark the person acting with に.",
+    "examples": [
+      {
+        "id": "grammar-0031-a",
+        "text": "母{はは}は弟{おとうと}に野菜{やさい}を食{た}べ[させた]。",
+        "translation": "Mom made my brother eat vegetables."
+      },
+      {
+        "id": "grammar-0031-b",
+        "text": "先生{せんせい}は学生{がくせい}に本{ほん}を読{よ}ま[せた]。",
+        "translation": "The teacher had the students read a book."
+      }
+    ]
   },
   {
     "id": "grammar-0032",
     "formation": "Potential verb + ようになる",
     "meaning": "Describe a newly acquired ability",
-    "example": "漢字が読める[ようになった]。",
-    "translation": "I can read kanji now."
+    "usage": "Use a potential verb to describe a newly acquired ability. A regular action verb can describe a change of habit instead.",
+    "examples": [
+      {
+        "id": "grammar-0032-a",
+        "text": "漢字{かんじ}が読{よ}める[ようになった]。",
+        "translation": "I can read kanji now."
+      },
+      {
+        "id": "grammar-0032-b",
+        "text": "一人{ひとり}で泳{およ}げる[ようになりました]。",
+        "translation": "I’ve learned to swim on my own."
+      }
+    ]
   }
 ]

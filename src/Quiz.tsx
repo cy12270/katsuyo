@@ -1,7 +1,7 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { toKana, toRomaji } from 'wanakana';
 import { Keyboard, X } from 'lucide-react';
-import { Example, Note } from './GrammarStudy';
+import { Example, Note } from './GrammarNote';
 import { ProgressBar } from './Controls';
 import { CONJUGATION_INFOS } from './data';
 import grid from './data/hiragana.json';
@@ -74,12 +74,12 @@ export function Quiz({ questions, keyboard, finish, exit }: {
     <div className="panel space-y-5">
       {'topic' in current ? <>
         <h2>{current.topic.level} · What does the highlighted expression do here?</h2>
-        <Example topic={current.topic} />
+        <Example example={current.example} />
         <div className="grid gap-2">
           {current.choices.map(t => <button key={t.id} disabled={!!answer}
-            onClick={() => setAnswer({ correct: current.id === t.id, choice: t.id })}
+            onClick={() => setAnswer({ correct: current.topic.id === t.id, choice: t.id })}
             className={'text-left p-3 border rounded-xl ' + (
-              answer && t.id === current.id ? 'bg-teal-50 border-teal-700' :
+              answer && t.id === current.topic.id ? 'bg-teal-50 border-teal-700' :
               answer?.choice === t.id ? 'bg-red-50 border-red-700' : 'border-stone-200 enabled:hover:bg-stone-50'
             )}>{t.meaning}</button>)}
         </div>
@@ -88,7 +88,7 @@ export function Quiz({ questions, keyboard, finish, exit }: {
       {answer && <>
         <div role="status" className="space-y-3 border-t border-stone-200 pt-4">
           <strong className={answer.correct ? 'text-teal-800' : 'text-red-700'}>{answer.correct ? 'Correct!' : 'Incorrect'}</strong>
-          {'topic' in current ? <Note topic={current.topic} /> : <>
+          {'topic' in current ? <><Note topic={current.topic} example={current.example} /><p>{current.topic.usage}</p></> : <>
             <p><strong className="jp text-xl" lang="ja">{current.correctKanji} · {current.correctHiragana}</strong> · {current.correctRomaji}</p>
             <p>{current.explanation}</p>
           </>}

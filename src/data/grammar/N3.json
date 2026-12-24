@@ -3,112 +3,288 @@
     "id": "grammar-0033",
     "formation": "Dictionary form + ことにする",
     "meaning": "Make a personal decision",
-    "example": "毎朝走る[ことにした]。",
-    "translation": "I decided to run every morning."
+    "usage": "The speaker takes responsibility for a decision. Use ことにしている to describe a personal rule that you keep following.",
+    "examples": [
+      {
+        "id": "grammar-0033-a",
+        "text": "毎朝{まいあさ}走{はし}る[ことにした]。",
+        "translation": "I decided to run every morning."
+      },
+      {
+        "id": "grammar-0033-b",
+        "text": "今夜{こんや}は外{そと}で食{た}べる[ことにしました]。",
+        "translation": "I decided to eat out tonight."
+      }
+    ]
   },
   {
     "id": "grammar-0034",
     "formation": "Dictionary form + ことになる",
     "meaning": "Report an arrangement decided externally",
-    "example": "来月転勤する[ことになった]。",
-    "translation": "It’s been arranged that I transfer next month."
+    "usage": "Focus on the resulting arrangement. This leaves the decision maker in the background, even if you helped decide.",
+    "examples": [
+      {
+        "id": "grammar-0034-a",
+        "text": "来月{らいげつ}転勤{てんきん}する[ことになった]。",
+        "translation": "It’s been arranged that I transfer next month."
+      },
+      {
+        "id": "grammar-0034-b",
+        "text": "来週{らいしゅう}から授業{じゅぎょう}が始{はじ}まる[ことになった]。",
+        "translation": "It’s been decided that classes will start next week."
+      }
+    ]
   },
   {
     "id": "grammar-0035",
     "formation": "Verb + ようにする",
     "meaning": "Make a conscious effort",
-    "example": "毎日歩く[ようにしている]。",
-    "translation": "I make a point of walking every day."
+    "usage": "Use ようにしている for sustained effort. The action may not succeed every time. A negative verb describes a habit you try to avoid.",
+    "examples": [
+      {
+        "id": "grammar-0035-a",
+        "text": "毎日{まいにち}歩{ある}く[ようにしている]。",
+        "translation": "I make a point of walking every day."
+      },
+      {
+        "id": "grammar-0035-b",
+        "text": "夜{よる}はコーヒーを飲{の}まない[ようにしている]。",
+        "translation": "I try to avoid coffee at night."
+      }
+    ]
   },
   {
     "id": "grammar-0036",
     "formation": "た-form + ばかり",
     "meaning": "Present an event as recent",
-    "example": "日本に着い[たばかり]だ。",
-    "translation": "I just arrived in Japan."
+    "usage": "The event feels recent to the speaker. Even a month can count as recent in the right context.",
+    "examples": [
+      {
+        "id": "grammar-0036-a",
+        "text": "日本{にほん}に着{つ}い[たばかり]だ。",
+        "translation": "I just arrived in Japan."
+      },
+      {
+        "id": "grammar-0036-b",
+        "text": "先月{せんげつ}引{ひ}っ越{こ}し[たばかり]です。",
+        "translation": "I only moved last month."
+      }
+    ]
   },
   {
     "id": "grammar-0037",
     "formation": "Dictionary form + ところだ",
     "meaning": "Be about to start",
-    "example": "今出かける[ところだ]。",
-    "translation": "I’m just about to go out."
+    "usage": "A dictionary form places you just before an action. Change it to ている for an action underway or た for one just completed.",
+    "examples": [
+      {
+        "id": "grammar-0037-a",
+        "text": "今{いま}出{で}かける[ところだ]。",
+        "translation": "I’m just about to go out."
+      },
+      {
+        "id": "grammar-0037-b",
+        "text": "これから昼{ひる}ご飯{はん}を食{た}べる[ところです]。",
+        "translation": "I’m about to eat lunch."
+      }
+    ]
   },
   {
     "id": "grammar-0038",
     "formation": "Plain clause + わけではない",
     "meaning": "Reject a blanket conclusion",
-    "example": "甘い物が全部嫌いな[わけではない]。",
-    "translation": "I don’t dislike all sweets."
+    "usage": "Use this to qualify a statement or correct an assumption. With 全部 or 毎日, the negative often leaves some cases open.",
+    "examples": [
+      {
+        "id": "grammar-0038-a",
+        "text": "甘{あま}い物{もの}が全部{ぜんぶ}嫌{きら}いな[わけではない]。",
+        "translation": "I don’t dislike all sweets."
+      },
+      {
+        "id": "grammar-0038-b",
+        "text": "毎日{まいにち}外食{がいしょく}する[わけではない]。",
+        "translation": "I don’t eat out every day."
+      }
+    ]
   },
   {
     "id": "grammar-0039",
     "formation": "Plain verb + はずだ",
     "meaning": "Express a reasoned expectation",
-    "example": "電車はもう着いた[はずだ]。",
-    "translation": "The train should have arrived by now."
+    "usage": "Base the expectation on something you know, such as a schedule. はず describes what you expect to be true and gives no instruction.",
+    "examples": [
+      {
+        "id": "grammar-0039-a",
+        "text": "電車{でんしゃ}はもう着{つ}いた[はずだ]。",
+        "translation": "The train should have arrived by now."
+      },
+      {
+        "id": "grammar-0039-b",
+        "text": "店{みせ}は九時{くじ}に開{あ}く[はずです]。",
+        "translation": "The shop should open at nine."
+      }
+    ]
   },
   {
     "id": "grammar-0040",
     "formation": "Noun + によって",
     "meaning": "Indicate a factor that causes variation",
-    "example": "国[によって]習慣が違う。",
-    "translation": "Customs vary by country."
+    "usage": "In this use the noun identifies what varies. Look for a predicate such as 違う or 変わる that describes the difference.",
+    "examples": [
+      {
+        "id": "grammar-0040-a",
+        "text": "国{くに}[によって]習慣{しゅうかん}が違{ちが}う。",
+        "translation": "Customs vary by country."
+      },
+      {
+        "id": "grammar-0040-b",
+        "text": "季節{きせつ}[によって]値段{ねだん}が変{か}わる。",
+        "translation": "Prices change with the season."
+      }
+    ]
   },
   {
     "id": "grammar-0041",
     "formation": "Noun + に対して",
     "meaning": "Identify the target of an attitude",
-    "example": "客[に対して]丁寧だ。",
-    "translation": "They are polite toward customers."
+    "usage": "The noun receives the attitude or action. To modify a following noun use に対する, as in 客に対する態度.",
+    "examples": [
+      {
+        "id": "grammar-0041-a",
+        "text": "客{きゃく}[に対{たい}して]丁寧{ていねい}だ。",
+        "translation": "They are polite toward customers."
+      },
+      {
+        "id": "grammar-0041-b",
+        "text": "彼{かれ}は自分{じぶん}[に対{たい}して]厳{きび}しい。",
+        "translation": "He’s hard on himself."
+      }
+    ]
   },
   {
     "id": "grammar-0042",
     "formation": "Noun + にとって",
     "meaning": "Specify whose perspective matters",
-    "example": "私[にとって]家族が一番大切だ。",
-    "translation": "For me family matters most."
+    "usage": "Name the person whose standpoint matters, then give an evaluation. Common endings describe importance, ease or difficulty.",
+    "examples": [
+      {
+        "id": "grammar-0042-a",
+        "text": "私{わたし}[にとって]家族{かぞく}が一番{いちばん}大切{たいせつ}だ。",
+        "translation": "For me family matters most."
+      },
+      {
+        "id": "grammar-0042-b",
+        "text": "初心者{しょしんしゃ}[にとって]この本{ほん}は難{むずか}しい。",
+        "translation": "This book is difficult for beginners."
+      }
+    ]
   },
   {
     "id": "grammar-0043",
     "formation": "Clause + おかげで",
     "meaning": "Credit a helpful cause",
-    "example": "手伝ってくれた[おかげで]間に合った。",
-    "translation": "Thanks to your help I made it in time."
+    "usage": "Credit the cause of a welcome result. Use の after a noun. The standalone expression おかげさまで acknowledges someone’s help.",
+    "examples": [
+      {
+        "id": "grammar-0043-a",
+        "text": "手伝{てつだ}ってくれた[おかげで]間{ま}に合{あ}った。",
+        "translation": "Thanks to your help I made it in time."
+      },
+      {
+        "id": "grammar-0043-b",
+        "text": "先生{せんせい}の[おかげで]合格{ごうかく}できた。",
+        "translation": "Thanks to my teacher I was able to pass."
+      }
+    ]
   },
   {
     "id": "grammar-0044",
     "formation": "Clause + せいで",
     "meaning": "Blame an adverse cause",
-    "example": "寝坊した[せいで]遅れた。",
-    "translation": "I was late because I overslept."
+    "usage": "This attributes blame for an unwelcome outcome. Use の after a noun. For a tentative explanation, せいか means “perhaps because”.",
+    "examples": [
+      {
+        "id": "grammar-0044-a",
+        "text": "寝坊{ねぼう}した[せいで]遅{おく}れた。",
+        "translation": "I was late because I overslept."
+      },
+      {
+        "id": "grammar-0044-b",
+        "text": "雨{あめ}の[せいで]試合{しあい}が中止{ちゅうし}になった。",
+        "translation": "The game was cancelled because of the rain."
+      }
+    ]
   },
   {
     "id": "grammar-0045",
     "formation": "Verb + うちに",
     "meaning": "Act before a state changes",
-    "example": "忘れない[うちに]書こう。",
-    "translation": "Let’s write it down before we forget."
+    "usage": "The first clause sets a window of opportunity. With a negative verb, act before that verb becomes true.",
+    "examples": [
+      {
+        "id": "grammar-0045-a",
+        "text": "忘{わす}れない[うちに]書{か}こう。",
+        "translation": "Let’s write it down before we forget."
+      },
+      {
+        "id": "grammar-0045-b",
+        "text": "日本{にほん}にいる[うちに]京都{きょうと}へ行{い}きたい。",
+        "translation": "I want to visit Kyoto while I’m in Japan."
+      }
+    ]
   },
   {
     "id": "grammar-0046",
     "formation": "Dictionary form + たびに",
     "meaning": "Indicate every occurrence",
-    "example": "この曲を聞く[たびに]泣く。",
-    "translation": "I cry every time I hear this song."
+    "usage": "The second event repeats whenever the first happens. Use a dictionary form for an action or の after an event noun.",
+    "examples": [
+      {
+        "id": "grammar-0046-a",
+        "text": "この曲{きょく}を聞{き}く[たびに]泣{な}く。",
+        "translation": "I cry every time I hear this song."
+      },
+      {
+        "id": "grammar-0046-b",
+        "text": "旅行{りょこう}の[たびに]写真{しゃしん}を撮{と}る。",
+        "translation": "I take photos on every trip."
+      }
+    ]
   },
   {
     "id": "grammar-0047",
     "formation": "ば-form + dictionary form + ほど",
     "meaning": "Link two increasing degrees",
-    "example": "読め[ば読むほど]面白い。",
-    "translation": "The more I read the more interesting it gets."
+    "usage": "Repeat the same verb, first in its ば-form and then in its dictionary form. The final clause shows how the result changes.",
+    "examples": [
+      {
+        "id": "grammar-0047-a",
+        "text": "読{よ}め[ば読{よ}むほど]面白{おもしろ}い。",
+        "translation": "The more I read the more interesting it gets."
+      },
+      {
+        "id": "grammar-0047-b",
+        "text": "練習{れんしゅう}すれ[ば練習{れんしゅう}するほど]上手{じょうず}になる。",
+        "translation": "The more you practise, the better you get."
+      }
+    ]
   },
   {
     "id": "grammar-0048",
     "formation": "Noun + だけでなく",
     "meaning": "Add a second item for emphasis",
-    "example": "英語[だけでなく]中国語も話す。",
-    "translation": "She speaks Chinese as well as English."
+    "usage": "Put も after the extra item to emphasise the addition. This pattern can also link two actions or qualities.",
+    "examples": [
+      {
+        "id": "grammar-0048-a",
+        "text": "英語{えいご}[だけでなく]中国語{ちゅうごく}も話{はな}す。",
+        "translation": "She speaks Chinese as well as English."
+      },
+      {
+        "id": "grammar-0048-b",
+        "text": "彼{かれ}は料理{りょうり}[だけでなく]掃除{そうじ}も得意{とくい}だ。",
+        "translation": "He’s good at cleaning as well as cooking."
+      }
+    ]
   }
 ]

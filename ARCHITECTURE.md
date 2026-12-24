@@ -14,7 +14,8 @@ Previously App.tsx built both question sets, and QuizQuestion required a verb, t
 
 Edit JSON in `src/data/`. Vite bundles these files at build time. Rebuild to publish edits.
 
-- Add notes to `grammar/N5.json` through `grammar/N1.json`. Supply a unique, permanent ID, formation, meaning, example and translation. Mark one expression in the example with square brackets. Keep formations unique and use distinct functions within a level. Review distractors in context.
+- Add notes to `grammar/N5.json` through `grammar/N1.json`. Supply a permanent ID, formation, meaning, usage and an examples array. Each example has a unique permanent ID, text and translation. Put square brackets around the focus and kana in braces immediately after each kanji group, as in `私{わたし}[は]学生{がくせい}です。`. Keep okurigana outside the braces. The parser builds both plain and kana search strings.
+- Add a pair of topic IDs and a tip to `grammar/comparisons.json` to suggest a comparison in both directions. URL fragments use the topic IDs. The bookmark list lives in `katsuyo.grammar.bookmarks.v1` separately from preferences and scores.
 - Add dictionary entries to `verbs.json` and reference their IDs in `sentences.json`. Keep IDs stable for review history.
 - Edit form labels and examples in `conjugations.json`. Regular suffixes and explanation templates live in `rules.json`. The engine substitutes {verb} and {stem}. Complete verb-specific forms in `overrides.json` take precedence.
 - Edit keyboard rows in `hiragana.json`.
@@ -25,4 +26,4 @@ Run `node --import tsx --test quiz.test.ts`, `npm run lint` and `npm run build`.
 
 The initial library tests recognition in context. Level assignments are editorial estimates. The [JLPT guidebook, Q7](https://www.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf#page=10) explains why there is no published exhaustive checklist. Choose a reference syllabus and track gaps against that edition before claiming complete coverage.
 
-For additional examples per grammar point, preserve the topic ID and give each example a separate ID. Keep future grammar history independent of verb scheduling.
+For new examples, preserve the topic ID and assign a new example ID. Keep future grammar history independent of verb scheduling.

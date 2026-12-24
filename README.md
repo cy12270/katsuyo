@@ -1,4 +1,4 @@
-﻿# Katsuyō
+# Katsuyō
 
 Katsuyō is a browser-based Japanese study app built with React, TypeScript, Vite and Tailwind CSS. Study grammar by approximate JLPT level, look up verb forms and practise with multiple-choice or typed answers.
 
@@ -17,14 +17,14 @@ Open the local URL printed by Vite. Run `npm test` for the study logic, `npm run
 
 | Phase | Focus | Scope |
 | --- | --- | --- |
-| 1 | Foundation | Responsive navigation, reusable study controls, stable content IDs and local settings |
-| 2 | Grammar learning | Detailed notes, additional examples, furigana, bookmarks and side-by-side comparisons |
+| 1 | Foundation · complete | Responsive navigation, reusable study controls, stable content IDs and local settings |
+| 2 | Grammar learning · implemented | Detailed notes, additional examples, furigana, bookmarks and side-by-side comparisons |
 | 3 | Quiz experience | Custom sets, gap fills, sentence ordering, transformations and explanations for distractors |
 | 4 | Personalised review | Mistake notebook, grammar scheduling, mastery history and daily study plans |
 | 5 | Content expansion | Map coverage to a reference syllabus, expand grammar, add vocabulary, kanji and reading passages |
 | 6 | Advanced practice | Listening, timed mock exams, offline study and optional cross-device sync |
 
-## Phase 1
+## Phase 1 · Foundation
 
 - **Home** shows the selected level, current streak, quiz totals and verb reviews due.
 - **Learn** opens grammar notes or the verb library. Search and filter either collection. A grammar quiz uses the current selection.
@@ -33,6 +33,19 @@ Open the local URL printed by Vite. Run `npm test` for the study logic, `npm run
 - **Settings** saves a target level, question limit, Japanese text size and keyboard preference in this browser. Shorter question pools produce shorter sessions.
 
 Navigation uses URL fragments so links work on static hosting. Quiz sessions are temporary. Leaving a quiz discards the unfinished score. Submitted verb answers update the review schedule immediately. Settings, totals and scheduling data stay in local storage on this device.
+
+## Phase 2 · Grammar learning
+
+Open **Learn → Grammar** to explore 80 grammar guides across N5–N1. Each guide includes the formation, meaning, a usage note and two translated examples. Search includes both sentences, their readings, English translations and usage notes.
+
+1. Choose **Study & compare** on a card to open its guide. Use **Quiz this topic** for a single question.
+2. Turn **Furigana** on to show readings above kanji in grammar examples and quizzes. You can also change this under **Settings**. It starts off for existing and new learners.
+3. Choose **Save** to bookmark a topic. **Bookmarks** opens saved notes across all levels. Narrow them with a level or search term, then choose **Quiz this selection**. Choose **Saved** to remove a bookmark.
+4. Select a second topic in the guide to compare any pair. On smaller screens the guides stack vertically. The 22 suggested pairs also explain the key difference. **Quiz both topics** asks one question per topic.
+
+For example, open `#learn/grammar-0001/grammar-0002` after the site URL to compare は and が. Guide links can be shared. Bookmarks stay in this browser. Restoring default preferences leaves bookmarks and progress intact.
+
+Grammar practice samples one example per selected topic, up to the question limit. Feedback repeats the exact example and explains the usage. The example can change between sessions.
 
 ## Content and development
 

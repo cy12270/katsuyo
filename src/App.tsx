@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { BookOpen, ChartNoAxesColumn, Flame, House, PenLine, RotateCcw, Settings, Trophy } from 'lucide-react';
 import { Home, Practice, Progress, Review } from './Dashboard';
+import { Furigana } from './GrammarNote';
 import { Learn } from './GrammarStudy';
 import { SettingsPage } from './SettingsPage';
 import { readSettings, settingsKey, type Preferences } from './settings';
@@ -14,8 +15,8 @@ const links = [
   ['review', 'Review', RotateCcw], ['progress', 'Progress', ChartNoAxesColumn], ['settings', 'Settings', Settings],
 ] as const;
 
-function pageFromHash() {
-  const hash = location.hash.slice(1);
+function pageFromHash(route: string) {
+  const [hash] = route.split('/');
   return links.find(([name]) => name === hash)?.[0] ?? (hash === 'verbs' ? 'verbs' : 'home');
 }
 
@@ -37,7 +38,8 @@ function Header({ page, streak }: { page: ReturnType<typeof pageFromHash>; strea
 }
 
 export default function App() {
-  const [page, setPage] = useState<ReturnType<typeof pageFromHash>>(pageFromHash);
+  const [route, setRoute] = useState(() => location.hash.slice(1));
+  const page = pageFromHash(route);
   const [progress, setProgress] = useState(loadProgress);
   const [settings, setSettings] = useState(() => readSettings(localStorage.getItem(settingsKey)));
   const [saved, setSaved] = useState(true);
@@ -48,7 +50,7 @@ export default function App() {
 
   useEffect(() => {
     function navigate() {
-      setPage(pageFromHash());
+      setRoute(location.hash.slice(1));
       setQuestions([]);
       setSummary(undefined);
       setEmpty(false);
@@ -90,25 +92,28 @@ export default function App() {
   const busy = questions.length > 0;
   return <div className={settings.largeText ? 'large' : ''}>
     {!busy && !summary && <Header page={page} streak={progress.streak} />}
-    <main className="frame">
-      {busy && <Quiz questions={questions} keyboard={settings.keyboard} finish={finish}
-        exit={() => { setQuestions([]); window.scrollTo(0, 0); }} />}
-      {summary && <section className="panel text-center space-y-5 max-w-lg mx-auto">
-        <Trophy size={38} className="mx-auto text-teal-800" />
-        <h1>Quiz complete</h1>
-        <p className="text-xl">{summary.filter(Boolean).length} of {summary.length} correct</p>
-        <button className="primary" onClick={() => setSummary(undefined)}>Back to {page === 'home' ? 'home' : page}</button>
-      </section>}
-      <div hidden={busy || !!summary}>
-        {empty && <p role="status">No questions available right now.</p>}
-        {page === 'home' && <Home {...actions} />}
-        {(page === 'learn' || page === 'verbs') &&
-          <Learn verbs={page === 'verbs'} initial={settings.level} start={notes => start('grammar', notes)} />}
-        {page === 'practice' && <Practice {...actions} />}
-        {page === 'review' && <Review {...actions} />}
-        {page === 'progress' && <Progress {...actions} />}
-        {page === 'settings' && <SettingsPage value={settings} change={change} saved={saved} />}
-      </div>
-    </main>
+    <Furigana.Provider value={settings.furigana}>
+      <main className="frame">
+        {busy && <Quiz questions={questions} keyboard={settings.keyboard} finish={finish}
+          exit={() => { setQuestions([]); window.scrollTo(0, 0); }} />}
+        {summary && <section className="panel text-center space-y-5 max-w-lg mx-auto">
+          <Trophy size={38} className="mx-auto text-teal-800" />
+          <h1>Quiz complete</h1>
+          <p className="text-xl">{summary.filter(Boolean).length} of {summary.length} correct</p>
+          <button className="primary" onClick={() => setSummary(undefined)}>Back to {page === 'home' ? 'home' : page}</button>
+        </section>}
+        <div hidden={busy || !!summary}>
+          {empty && <p role="status">No questions available right now.</p>}
+          {page === 'home' && <Home {...actions} />}
+          {(page === 'learn' || page === 'verbs') &&
+            <Learn route={route} furigana={settings.furigana} toggleFurigana={() => change({ ...settings, furigana: !settings.furigana })}
+              verbs={page === 'verbs'} initial={settings.level} start={notes => start('grammar', notes)} />}
+          {page === 'practice' && <Practice {...actions} />}
+          {page === 'review' && <Review {...actions} />}
+          {page === 'progress' && <Progress {...actions} />}
+          {page === 'settings' && <SettingsPage value={settings} change={change} saved={saved} />}
+        </div>
+      </main>
+    </Furigana.Provider>
   </div>;
 }

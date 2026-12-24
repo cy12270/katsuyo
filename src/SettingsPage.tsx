@@ -1,4 +1,4 @@
-﻿import { Picker } from './Controls';
+import { Picker } from './Controls';
 import { levels } from './grammar';
 import { limits, defaults, type Preferences } from './settings';
 
@@ -20,6 +20,10 @@ export function SettingsPage({ value, change, saved }: {
         <Picker label="Question limit" options={limits} value={value.limit}
           onChange={limit => change({ ...value, limit })} />
       </div>
+      <label className="flex items-center gap-3">
+        <input type="checkbox" checked={value.furigana} onChange={e => change({ ...value, furigana: e.target.checked })} />
+        Show furigana in grammar examples and quizzes
+      </label>
       <label className="flex items-center gap-3">
         <input type="checkbox" checked={value.largeText} onChange={e => change({ ...value, largeText: e.target.checked })} />
         Larger Japanese examples and answers <span className="jp" lang="ja">日本語</span>

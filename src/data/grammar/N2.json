@@ -3,112 +3,288 @@
     "id": "grammar-0049",
     "formation": "Plain verb + に違いない",
     "meaning": "Express strong conviction",
-    "example": "彼は道に迷った[に違いない]。",
-    "translation": "He must have lost his way."
+    "usage": "Use this for a conclusion you feel strongly about. A noun attaches directly. The certainty belongs to the speaker and may still be mistaken.",
+    "examples": [
+      {
+        "id": "grammar-0049-a",
+        "text": "彼{かれ}は道{みち}に迷{まよ}った[に違{ちが}いない]。",
+        "translation": "He must have lost his way."
+      },
+      {
+        "id": "grammar-0049-b",
+        "text": "これは本物{ほんもの}[に違{ちが}いない]。",
+        "translation": "This must be genuine."
+      }
+    ]
   },
   {
     "id": "grammar-0050",
     "formation": "Plain verb + とは限らない",
     "meaning": "Deny that a rule always holds",
-    "example": "高ければ長持ちする[とは限らない]。",
-    "translation": "Expensive things don’t always last."
+    "usage": "This allows exceptions to a general claim. 必ずしも often appears earlier in the sentence to reinforce the qualification.",
+    "examples": [
+      {
+        "id": "grammar-0050-a",
+        "text": "高{たか}ければ長持{ながも}ちする[とは限{かぎ}らない]。",
+        "translation": "Expensive things don’t always last."
+      },
+      {
+        "id": "grammar-0050-b",
+        "text": "努力{どりょく}すれば必{かなら}ず成功{せいこう}する[とは限{かぎ}らない]。",
+        "translation": "Hard work doesn’t always guarantee success."
+      }
+    ]
   },
   {
     "id": "grammar-0051",
     "formation": "Dictionary form + わけにはいかない",
     "meaning": "Rule out an action for social or moral reasons",
-    "example": "約束したから休む[わけにはいかない]。",
-    "translation": "I promised so I can’t take the day off."
+    "usage": "The action is possible but duty or circumstances make it unacceptable. A negative verb before this pattern reverses the force to “I have to”.",
+    "examples": [
+      {
+        "id": "grammar-0051-a",
+        "text": "約束{やくそく}したから休{やす}む[わけにはいかない]。",
+        "translation": "I promised so I can’t take the day off."
+      },
+      {
+        "id": "grammar-0051-b",
+        "text": "秘密{ひみつ}だから話{はな}す[わけにはいかない]。",
+        "translation": "It’s a secret, so I can’t tell you."
+      }
+    ]
   },
   {
     "id": "grammar-0052",
     "formation": "Negative stem + ざるを得ない",
     "meaning": "Have no choice but to act",
-    "example": "計画を変え[ざるを得ない]。",
-    "translation": "We have no choice but to change the plan."
+    "usage": "Drop ない from the negative form. The exception is する, which becomes せざるを得ない. Often implies reluctance.",
+    "examples": [
+      {
+        "id": "grammar-0052-a",
+        "text": "計画{けいかく}を変{か}え[ざるを得{え}ない]。",
+        "translation": "We have no choice but to change the plan."
+      },
+      {
+        "id": "grammar-0052-b",
+        "text": "今回{こんかい}は断{ことわ}ら[ざるを得{え}なかった]。",
+        "translation": "This time I had no choice but to refuse."
+      }
+    ]
   },
   {
     "id": "grammar-0053",
     "formation": "Verb stem + かねない",
     "meaning": "Warn of a possible bad outcome",
-    "example": "事故が起き[かねない]。",
-    "translation": "An accident could occur."
+    "usage": "Despite the negative ending, this warns that an undesirable event could actually happen. Use the ます-stem.",
+    "examples": [
+      {
+        "id": "grammar-0053-a",
+        "text": "事故{じこ}が起{お}き[かねない]。",
+        "translation": "An accident could occur."
+      },
+      {
+        "id": "grammar-0053-b",
+        "text": "その言葉{ことば}は誤解{ごかい}を招{まね}き[かねない]。",
+        "translation": "Those words could cause a misunderstanding."
+      }
+    ]
   },
   {
     "id": "grammar-0054",
     "formation": "Verb stem + かねる",
     "meaning": "Politely decline as unable to comply",
-    "example": "その質問には答え[かねます]。",
-    "translation": "I’m afraid I can’t answer that question."
+    "usage": "A formal way to decline a request because of policy or circumstances. The polite ending かねます is common in customer service.",
+    "examples": [
+      {
+        "id": "grammar-0054-a",
+        "text": "その質問{しつもん}には答{こた}え[かねます]。",
+        "translation": "I’m afraid I can’t answer that question."
+      },
+      {
+        "id": "grammar-0054-b",
+        "text": "返金{へんきん}はいたし[かねます]。",
+        "translation": "I’m afraid we cannot issue a refund."
+      }
+    ]
   },
   {
     "id": "grammar-0055",
     "formation": "Noun + を問わず",
     "meaning": "Disregard a distinction",
-    "example": "年齢[を問わず]参加できます。",
-    "translation": "Anyone can join regardless of age."
+    "usage": "Often found in notices about eligibility. Put a category or a pair of alternatives before を問わず to say the distinction does not matter.",
+    "examples": [
+      {
+        "id": "grammar-0055-a",
+        "text": "年齢{ねんれい}[を問{と}わず]参加{さんか}できます。",
+        "translation": "Anyone can join regardless of age."
+      },
+      {
+        "id": "grammar-0055-b",
+        "text": "経験{けいけん}の有無{うむ}[を問{と}わず]応募{おうぼ}できます。",
+        "translation": "You can apply with or without experience."
+      }
+    ]
   },
   {
     "id": "grammar-0056",
     "formation": "Noun + に応じて",
     "meaning": "Adapt to a need or condition",
-    "example": "予算[に応じて]選ぶ。",
-    "translation": "Choose according to your budget."
+    "usage": "The action is adjusted to suit the condition. Before a noun use に応じた, as in 能力に応じた仕事.",
+    "examples": [
+      {
+        "id": "grammar-0056-a",
+        "text": "予算{よさん}[に応{おう}じて]選{えら}ぶ。",
+        "translation": "Choose according to your budget."
+      },
+      {
+        "id": "grammar-0056-b",
+        "text": "人数{にんずう}[に応{おう}じて]席{せき}を用意{ようい}します。",
+        "translation": "We’ll arrange seats according to the number of people."
+      }
+    ]
   },
   {
     "id": "grammar-0057",
     "formation": "Noun + に基づいて",
     "meaning": "Specify the basis for a judgment",
-    "example": "事実[に基づいて]判断する。",
-    "translation": "Judge on the basis of facts."
+    "usage": "The noun provides evidence, a rule or a foundation for the action. Use に基づく before a noun such as 計画.",
+    "examples": [
+      {
+        "id": "grammar-0057-a",
+        "text": "事実{じじつ}[に基{もと}づいて]判断{はんだん}する。",
+        "translation": "Judge on the basis of facts."
+      },
+      {
+        "id": "grammar-0057-b",
+        "text": "調査{ちょうさ}結果{けっか}[に基{もと}づいて]報告書{ほうこくしょ}を書{か}いた。",
+        "translation": "I wrote the report based on survey results."
+      }
+    ]
   },
   {
     "id": "grammar-0058",
     "formation": "Noun + を通じて",
     "meaning": "Identify an intermediary",
-    "example": "友人[を通じて]知り合った。",
-    "translation": "We met through a friend."
+    "usage": "The noun names the person or medium that connects two sides. With a time period the phrase can instead mean “throughout”.",
+    "examples": [
+      {
+        "id": "grammar-0058-a",
+        "text": "友人{ゆうじん}[を通{つう}じて]知{し}り合{あ}った。",
+        "translation": "We met through a friend."
+      },
+      {
+        "id": "grammar-0058-b",
+        "text": "新聞{しんぶん}[を通{つう}じて]事件{じけん}を知{し}った。",
+        "translation": "I learned about the incident through the newspaper."
+      }
+    ]
   },
   {
     "id": "grammar-0059",
     "formation": "Dictionary form + につれて",
     "meaning": "Describe a gradual parallel change",
-    "example": "年を取る[につれて]好みが変わった。",
-    "translation": "My tastes changed as I grew older."
+    "usage": "Both clauses describe changes that unfold together. A gradual development fits better here than a one-time command.",
+    "examples": [
+      {
+        "id": "grammar-0059-a",
+        "text": "年{とし}を取{と}る[につれて]好{この}みが変{か}わった。",
+        "translation": "My tastes changed as I grew older."
+      },
+      {
+        "id": "grammar-0059-b",
+        "text": "夜{よる}が更{ふ}ける[につれて]寒{さむ}くなった。",
+        "translation": "It got colder as the night wore on."
+      }
+    ]
   },
   {
     "id": "grammar-0060",
     "formation": "Dictionary form + 一方だ",
     "meaning": "Describe a continuing one-way trend",
-    "example": "物価は上がる[一方だ]。",
-    "translation": "Prices just keep rising."
+    "usage": "Use a verb of change in dictionary form. The trend continues in the same direction, often to the speaker’s concern.",
+    "examples": [
+      {
+        "id": "grammar-0060-a",
+        "text": "物価{ぶっか}は上{あ}がる[一方{いっぽう}だ]。",
+        "translation": "Prices just keep rising."
+      },
+      {
+        "id": "grammar-0060-b",
+        "text": "人口{じんこう}は減{へ}る[一方{いっぽう}です]。",
+        "translation": "The population keeps declining."
+      }
+    ]
   },
   {
     "id": "grammar-0061",
     "formation": "た-form + とたんに",
     "meaning": "Mark a sudden event immediately afterward",
-    "example": "外に出[たとたんに]雨が降り出した。",
-    "translation": "The moment I stepped outside it began to rain."
+    "usage": "The second event usually surprises the speaker. Use this for an observed event and choose 次第 for a planned response.",
+    "examples": [
+      {
+        "id": "grammar-0061-a",
+        "text": "外{そと}に出{で}[たとたんに]雨{あめ}が降{ふ}り出{だ}した。",
+        "translation": "The moment I stepped outside it began to rain."
+      },
+      {
+        "id": "grammar-0061-b",
+        "text": "窓{まど}を開{あ}け[たとたんに]鳥{とり}が飛{と}び込{こ}んできた。",
+        "translation": "The moment I opened the window a bird flew in."
+      }
+    ]
   },
   {
     "id": "grammar-0062",
     "formation": "Verb stem + 次第",
     "meaning": "Promise action as soon as something happens",
-    "example": "着き[次第]連絡します。",
-    "translation": "I’ll contact you as soon as I arrive."
+    "usage": "A formal way to announce what will happen once a condition is met. Use the verb stem even when the first action is still in the future.",
+    "examples": [
+      {
+        "id": "grammar-0062-a",
+        "text": "着{つ}き[次第{しだい}]連絡{れんらく}します。",
+        "translation": "I’ll contact you as soon as I arrive."
+      },
+      {
+        "id": "grammar-0062-b",
+        "text": "準備{じゅんび}ができ[次第{しだい}]出発{しゅっぱつ}します。",
+        "translation": "We’ll leave as soon as we’re ready."
+      }
+    ]
   },
   {
     "id": "grammar-0063",
     "formation": "Clause + ものの",
     "meaning": "Concede a fact before an unexpected contrast",
-    "example": "買った[ものの]使っていない。",
-    "translation": "Although I bought it I haven’t used it."
+    "usage": "Acknowledge a fact, then explain why the expected outcome did not follow. Common in reflective or written accounts.",
+    "examples": [
+      {
+        "id": "grammar-0063-a",
+        "text": "買{か}った[ものの]使{つか}っていない。",
+        "translation": "Although I bought it I haven’t used it."
+      },
+      {
+        "id": "grammar-0063-b",
+        "text": "説明{せつめい}を聞{き}いた[ものの]、まだ分{わ}からない。",
+        "translation": "I heard the explanation but still don’t understand."
+      }
+    ]
   },
   {
     "id": "grammar-0064",
     "formation": "Noun + に加えて",
     "meaning": "Add a further factor",
-    "example": "雨[に加えて]風も強い。",
-    "translation": "On top of the rain there are strong winds."
+    "usage": "The first item forms a base and the second adds to it. Use も to draw attention to the extra factor.",
+    "examples": [
+      {
+        "id": "grammar-0064-a",
+        "text": "雨{あめ}[に加{くわ}えて]風{かぜ}も強{つよ}い。",
+        "translation": "On top of the rain there are strong winds."
+      },
+      {
+        "id": "grammar-0064-b",
+        "text": "家賃{やちん}[に加{くわ}えて]管理費{かんりひ}も払{はら}う。",
+        "translation": "I pay a maintenance fee in addition to rent."
+      }
+    ]
   }
 ]

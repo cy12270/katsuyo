@@ -1,4 +1,4 @@
-﻿@import "tailwindcss";
+@import "tailwindcss";
 
 @layer base {
   body { background: #f7f7f2; color: #192f38; font-family: system-ui, sans-serif; }
@@ -57,3 +57,8 @@ main { padding-block: 2rem 7rem; }
   .hero p { max-width: 24ch; }
   .large h1.jp { font-size: 1.9rem; }
 }
+
+
+.jp rt { font-size: .57em; font-weight: 500; }
+.jp ruby { ruby-align: center; }
+.jp:has(ruby) { line-height: 2.25; }

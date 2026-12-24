@@ -1,0 +1,156 @@
+[
+  {
+    "ids": [
+      "grammar-0001",
+      "grammar-0002"
+    ],
+    "tip": "Use は to set the topic. Use が to identify who or what fits the description, especially when answering a question with 誰."
+  },
+  {
+    "ids": [
+      "grammar-0004",
+      "grammar-0009"
+    ],
+    "tip": "Choose で for an activity at a place. With いる, use に for the location of a person or animal."
+  },
+  {
+    "ids": [
+      "grammar-0009",
+      "grammar-0010"
+    ],
+    "tip": "Use いる for people and animals. Use ある for objects and plants, even living trees."
+  },
+  {
+    "ids": [
+      "grammar-0012",
+      "grammar-0013"
+    ],
+    "tip": "Ask the listener to act with てください. Invite them to join you with ましょう."
+  },
+  {
+    "ids": [
+      "grammar-0018",
+      "grammar-0019"
+    ],
+    "tip": "Try an action to see what happens with てみる. Do something ahead of time with ておく."
+  },
+  {
+    "ids": [
+      "grammar-0021",
+      "grammar-0022"
+    ],
+    "tip": "もいい grants permission. はいけない states a prohibition. Pay attention to the particle just after the て-form."
+  },
+  {
+    "ids": [
+      "grammar-0025",
+      "grammar-0026"
+    ],
+    "tip": "たほうがいい recommends an action. なければならない makes it an obligation."
+  },
+  {
+    "ids": [
+      "grammar-0027",
+      "grammar-0039"
+    ],
+    "tip": "かもしれない leaves a possibility open. はずだ signals an expectation supported by what you know."
+  },
+  {
+    "ids": [
+      "grammar-0030",
+      "grammar-0031"
+    ],
+    "tip": "In a passive sentence the subject is affected. In a causative sentence the subject directs or allows someone else to act."
+  },
+  {
+    "ids": [
+      "grammar-0032",
+      "grammar-0035"
+    ],
+    "tip": "なる describes a change that has occurred. する emphasises the effort to make something happen."
+  },
+  {
+    "ids": [
+      "grammar-0033",
+      "grammar-0034"
+    ],
+    "tip": "ことにする identifies a choice you make. ことになる presents an arrangement without focusing on who decided."
+  },
+  {
+    "ids": [
+      "grammar-0036",
+      "grammar-0037"
+    ],
+    "tip": "たばかり looks back at something that feels recent. A dictionary form with ところだ looks ahead to the next moment."
+  },
+  {
+    "ids": [
+      "grammar-0038",
+      "grammar-0050"
+    ],
+    "tip": "わけではない qualifies a conclusion in context. とは限らない points out that a general rule has exceptions."
+  },
+  {
+    "ids": [
+      "grammar-0041",
+      "grammar-0042"
+    ],
+    "tip": "に対して identifies the target of an action or attitude. にとって identifies whose viewpoint shapes an evaluation."
+  },
+  {
+    "ids": [
+      "grammar-0043",
+      "grammar-0044"
+    ],
+    "tip": "Both give a cause. おかげで credits a helpful one, while せいで assigns blame."
+  },
+  {
+    "ids": [
+      "grammar-0048",
+      "grammar-0064"
+    ],
+    "tip": "だけでなく expands the listener’s expectation. に加えて builds a list of factors, often in a more formal register."
+  },
+  {
+    "ids": [
+      "grammar-0051",
+      "grammar-0052"
+    ],
+    "tip": "わけにはいかない rules out doing something. ざるを得ない leaves no choice except to do it."
+  },
+  {
+    "ids": [
+      "grammar-0053",
+      "grammar-0054"
+    ],
+    "tip": "かねない warns of a bad possibility. Without ない, かねる can politely communicate that you cannot comply."
+  },
+  {
+    "ids": [
+      "grammar-0059",
+      "grammar-0060"
+    ],
+    "tip": "につれて links two changes. 一方だ follows a single trend that keeps moving in one direction."
+  },
+  {
+    "ids": [
+      "grammar-0061",
+      "grammar-0062"
+    ],
+    "tip": "たとたんに describes a sudden event you observed. 次第 introduces a planned next step."
+  },
+  {
+    "ids": [
+      "grammar-0074",
+      "grammar-0075"
+    ],
+    "tip": "をよそに often criticises disregard for others. をものともせず often praises persistence in the face of difficulty."
+  },
+  {
+    "ids": [
+      "grammar-0078",
+      "grammar-0080"
+    ],
+    "tip": "までもない says there is no need to act. ようがない says there is no way to act."
+  }
+]
