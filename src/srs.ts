@@ -1,4 +1,5 @@
-import { SRSData, UserProgress, Verb, ConjugationType } from './types';
+import { shuffle } from './shuffle';
+import { SRSData, UserProgress, ConjugationType } from './types';
 import { VERBS, CONJUGATION_INFOS } from './data';
 
 const SRS_KEY = 'jp_conjugation_srs_data';
@@ -97,42 +98,33 @@ export function updateSRSProgress(verbId: string, conjugationType: ConjugationTy
   saveSRSData(srsMap);
 }
 
-export function generateDailyQuiz(questionCount = 10): { verbId: string; type: ConjugationType }[] {
-  const srsMap = loadSRSData();
-  const now = new Date();
-  
-  const dueItems: { verbId: string; type: ConjugationType }[] = [];
-  
-  // 1. Gather all due items
-  Object.values(srsMap).forEach(item => {
-    if (new Date(item.nextReviewDate) <= now) {
-      dueItems.push({ verbId: item.verbId, type: item.conjugationType });
-    }
-  });
+const combinations = VERBS.flatMap(verb =>
+  CONJUGATION_INFOS.map(({ type }) => ({ verbId: verb.id, type }))
+);
 
-  // Shuffle due items
-  dueItems.sort(() => Math.random() - 0.5);
-
-  const quizPool = dueItems.slice(0, questionCount);
-
-  // 2. If we need more items to fill the quiz, pick random unseen combinations
-  const allConjugations = CONJUGATION_INFOS.map(c => c.type);
-  
-  let attempts = 0;
-  while (quizPool.length < questionCount && attempts < 100) {
-    attempts++;
-    const randomVerb = VERBS[Math.floor(Math.random() * VERBS.length)];
-    const randomType = allConjugations[Math.floor(Math.random() * allConjugations.length)];
-    const key = getSRSKey(randomVerb.id, randomType);
-    
-    // If not in SRS map at all, it's new
-    if (!srsMap[key]) {
-      const exists = quizPool.find(q => q.verbId === randomVerb.id && q.type === randomType);
-      if (!exists) {
-        quizPool.push({ verbId: randomVerb.id, type: randomType });
-      }
-    }
+export function reviewPool(data = loadSRSData(), now = new Date()) {
+  const due: typeof combinations = [];
+  const unseen: typeof combinations = [];
+  for (const item of combinations) {
+    const record = data[getSRSKey(item.verbId, item.type)];
+    if (!record) unseen.push(item);
+    else if (new Date(record.nextReviewDate) <= now) due.push(item);
   }
+  return { due, unseen, total: combinations.length };
+}
 
-  return quizPool;
+export function generateDailyQuiz(limit = 10, dueOnly = false) {
+  const { due, unseen } = reviewPool();
+  return [...shuffle(due), ...(dueOnly ? [] : shuffle(unseen))].slice(0, limit);
+}
+
+export function completeSession(progress: UserProgress, scores: boolean[], now = new Date()): UserProgress {
+  const last = progress.lastActiveDate && new Date(progress.lastActiveDate);
+  const sameDay = last && last.toDateString() === now.toDateString();
+  return {
+    lastActiveDate: now.toISOString(),
+    streak: sameDay ? progress.streak : progress.streak + 1,
+    totalAnswered: progress.totalAnswered + scores.length,
+    totalCorrect: progress.totalCorrect + scores.filter(Boolean).length,
+  };
 }

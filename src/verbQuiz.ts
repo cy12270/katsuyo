@@ -1,57 +1,36 @@
-import { generateDailyQuiz } from './srs';
-import { VERBS, CONJUGATION_INFOS, SENTENCE_QUESTIONS } from './data';
+﻿import { generateDailyQuiz, getSRSKey } from './srs';
+import { VERBS, SENTENCE_QUESTIONS, CONJUGATION_INFOS } from './data';
 import { conjugate } from './conjugationEngine';
 import type { QuizQuestion } from './types';
+import { shuffle } from './shuffle';
 
-export function verbQuiz(mode: 'standard' | 'sentence'): QuizQuestion[] {
-  let questions: QuizQuestion[] = [];
+export type VerbMode = 'standard' | 'sentence' | 'review';
 
-  if (mode === 'standard') {
-    const dailyItems = generateDailyQuiz(10);
-    questions = dailyItems.map(({ verbId, type }, idx) => {
-      const verb = VERBS.find(v => v.id === verbId)!;
-      const conjInfo = CONJUGATION_INFOS.find(c => c.type === type)!;
-      const correctAnswer = conjugate(verb, type);
-      
-      return {
-        id: `q_${idx}`,
-        verb,
-        conjugationType: type,
-        prompt: `Conjugate ${verb.kanji} (${verb.meaning}) to ${conjInfo.name} (${conjInfo.romajiLabel})`,
-        correctKanji: correctAnswer.kanji,
-        correctHiragana: correctAnswer.hiragana,
-        correctRomaji: correctAnswer.romaji,
-        explanation: correctAnswer.explanation,
-        options: [],
-        isSentenceMode: false
-      };
-    });
-  } else {
-    // Sentence Mode: shuffle SENTENCE_QUESTIONS and pick up to 10
-    const shuffled = [...SENTENCE_QUESTIONS].sort(() => Math.random() - 0.5);
-    const chosen = shuffled.slice(0, 10);
-    questions = chosen.map((sq, idx) => {
-      const verb = VERBS.find(v => v.id === sq.verbId)!;
-      const conjInfo = CONJUGATION_INFOS.find(c => c.type === sq.conjugationType)!;
-      const correctAnswer = conjugate(verb, sq.conjugationType);
+export function verbQuiz(mode: VerbMode, limit = 10): QuizQuestion[] {
+  const items = mode === 'sentence'
+    ? shuffle(SENTENCE_QUESTIONS).slice(0, limit)
+    : generateDailyQuiz(limit, mode === 'review');
 
-      return {
-        id: `sq_${idx}`,
-        verb,
-        conjugationType: sq.conjugationType,
-        prompt: `Fill in the blank with the correct form of ${verb.kanji} (${sq.contextHint})`,
-        correctKanji: correctAnswer.kanji,
-        correctHiragana: correctAnswer.hiragana,
-        correctRomaji: correctAnswer.romaji,
-        explanation: `In this sentence, the verb "${verb.kanji}" (${verb.meaning}) is conjugated to the ${conjInfo.name} form ("${correctAnswer.kanji}").\nFull Sentence: ${sq.preText}${correctAnswer.kanji}${sq.postText}\nTranslation: ${sq.translation}`,
-        options: [],
-        isSentenceMode: true,
-        sentencePreText: sq.preText,
-        sentencePostText: sq.postText,
-        sentenceTranslation: sq.translation
-      };
-    });
-  }
-
-  return questions;
+  return items.map(item => {
+    const verb = VERBS.find(v => v.id === item.verbId)!;
+    const sentence = 'conjugationType' in item ? item : undefined;
+    const type = 'type' in item ? item.type : item.conjugationType;
+    const form = CONJUGATION_INFOS.find(c => c.type === type)!;
+    const answer = conjugate(verb, type);
+    return {
+      id: sentence?.id ?? getSRSKey(verb.id, type),
+      verb,
+      conjugationType: type,
+      prompt: sentence?.contextHint ?? form.name,
+      correctKanji: answer.kanji,
+      correctHiragana: answer.hiragana,
+      correctRomaji: answer.romaji,
+      explanation: answer.explanation,
+      options: [],
+      isSentenceMode: !!sentence,
+      sentencePreText: sentence?.preText,
+      sentencePostText: sentence?.postText,
+      sentenceTranslation: sentence?.translation,
+    };
+  });
 }

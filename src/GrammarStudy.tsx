@@ -1,87 +1,85 @@
-﻿import { useState } from 'react';
-import { grammarQuiz, levels, topics, type Topic } from './grammar';
+import { useState } from 'react';
+import { CONJUGATION_INFOS, VERBS } from './data';
+import { conjugate } from './conjugationEngine';
+import { levels, topics, type Level, type Topic } from './grammar';
+import { Picker, SearchField } from './Controls';
 
-const primary = 'rounded-xl px-5 py-3 font-semibold bg-slate-900 text-white hover:bg-indigo-800 disabled:opacity-40';
-
-function Example({ topic }: { topic: Topic }) {
-  return <p lang="ja" className="text-xl leading-loose">
-    {topic.before}<mark className="bg-indigo-100 text-indigo-900 font-bold rounded px-1">{topic.focus}</mark>{topic.after}
+export function Example({ topic }: { topic: Topic }) {
+  return <p lang="ja" className="jp text-xl leading-loose">
+    {topic.before}<mark>{topic.focus}</mark>{topic.after}
   </p>;
 }
 
-function Note({ topic }: { topic: Topic }) {
-  return <div className="space-y-1">
-    <p className="text-indigo-700 font-semibold">{topic.level} · {topic.formation}</p>
+export function Note({ topic }: { topic: Topic }) {
+  return <div className="space-y-2">
+    <h3 className="font-semibold text-teal-800">{topic.level} · {topic.formation}</h3>
     <p>{topic.meaning}</p>
     <Example topic={topic} />
-    <p className="text-slate-600">{topic.translation}</p>
+    <p className="text-sm text-slate-600">{topic.translation}</p>
   </div>;
 }
 
-export function Grammar({ onFinish, onExit }: {
-  onFinish: (results: boolean[]) => void;
-  onExit: () => void;
-}) {
-  const [level, setLevel] = useState<string>('N5');
+function matches(query: string, ...fields: string[]) {
+  return fields.some(field => field.toLowerCase().includes(query.trim().toLowerCase()));
+}
+
+function GrammarLibrary({ initial, start }: { initial: Level; start: (selection: Topic[]) => void }) {
+  const [level, setLevel] = useState<Level | 'All'>(initial);
   const [query, setQuery] = useState('');
-  const [questions, setQuestions] = useState<ReturnType<typeof grammarQuiz>>([]);
-  const [results, setResults] = useState<boolean[]>([]);
-  const [answer, setAnswer] = useState<Topic>();
-  const current = questions[results.length];
-  const selection = topics.filter(t =>
-    (level === 'All' || t.level === level) &&
-    [t.formation, t.meaning, t.before + t.focus + t.after, t.translation]
-      .some(value => value.toLowerCase().includes(query.trim().toLowerCase()))
-  );
+  const notes = topics.filter(t => (level === 'All' || t.level === level) &&
+    matches(query, t.formation, t.meaning, t.before + t.focus + t.after, t.translation));
 
-  if (current) {
-    const { topic, choices } = current;
-    function next() {
-      const updated = [...results, answer === topic];
-      if (updated.length === questions.length) return onFinish(updated);
-      setResults(updated);
-      setAnswer(undefined);
-    }
-    return <section className="max-w-xl mx-auto bg-white rounded-3xl p-6 space-y-5">
-      <div className="flex justify-between text-sm">
-        <span>{topic.level} · Question {results.length + 1} of {questions.length}</span>
-        <button onClick={() => { setQuestions([]); setResults([]); setAnswer(undefined); }}>Quit quiz</button>
-      </div>
-      <h2 className="font-bold">What does the highlighted expression do here?</h2>
-      <Example topic={topic} />
-      <div className="grid gap-2">
-        {choices.map(choice => <button key={choice.meaning} disabled={!!answer}
-          onClick={() => setAnswer(choice)}
-          className={'text-left border p-3 rounded-xl ' + (
-            answer && choice === topic ? 'bg-green-50 border-green-600' :
-            answer === choice ? 'bg-red-50 border-red-600' : 'border-slate-200 enabled:hover:bg-indigo-50'
-          )}>{choice.meaning}</button>)}
-      </div>
-      {answer && <div role="status" className="space-y-4">
-        <strong>{answer === topic ? 'Correct!' : 'Review the correct usage below.'}</strong>
-        <Note topic={topic} />
-        <button className={primary} onClick={next}>{results.length + 1 === questions.length ? 'Finish quiz' : 'Next question'}</button>
-      </div>}
-    </section>;
-  }
-
-  return <section className="space-y-5">
-    <button onClick={onExit} className="text-indigo-700">← Dashboard</button>
-    <h2 className="text-3xl font-bold">JLPT grammar</h2>
-    <p className="text-slate-600">Explore {topics.length} study notes. Levels are approximate. Each quiz draws up to ten questions from your selection.</p>
-    <div className="flex flex-wrap gap-2">
-      {['All', ...levels].map(item => <button key={item} aria-pressed={level === item}
-        onClick={() => setLevel(item)}
-        className="rounded-lg bg-white border border-slate-200 px-3 py-2 aria-pressed:bg-indigo-700 aria-pressed:text-white">{item}</button>)}
-    </div>
-    <input type="search" aria-label="Search grammar notes" placeholder="Search Japanese or English"
-      className="w-full rounded-xl p-3 bg-white border border-slate-200" value={query} onChange={e => setQuery(e.target.value)} />
-    <div className="flex items-center justify-between">
-      <span>{selection.length} matching notes</span>
-      <button disabled={!selection.length} className={primary} onClick={() => {setQuestions(grammarQuiz(selection)); window.scrollTo(0,0);}}>Start quiz</button>
+  return <>
+    <SearchField label="Search grammar in Japanese or English" value={query} onChange={setQuery} />
+    <Picker<Level | 'All'> label="JLPT level" options={['All', ...levels] as const} value={level} onChange={setLevel} />
+    <div className="flex items-center justify-between flex-wrap gap-3">
+      <p>{notes.length} notes · Approximate levels</p>
+      <button className="primary" disabled={!notes.length} onClick={() => start(notes)}>Quiz this selection</button>
     </div>
     <div className="grid md:grid-cols-2 gap-4">
-      {selection.map(topic => <article key={topic.formation} className="bg-white rounded-2xl p-5 border border-slate-100"><Note topic={topic} /></article>)}
+      {notes.map(t => <article key={t.id} className="panel"><Note topic={t} /></article>)}
     </div>
+  </>;
+}
+
+function VerbLibrary() {
+  const [group, setGroup] = useState<string>('All');
+  const [query, setQuery] = useState('');
+  const verbs = VERBS.filter(v => (group === 'All' || v.group === group) &&
+    matches(query, v.kanji, v.hiragana, v.romaji, v.meaning));
+
+  return <>
+    <SearchField label="Search verbs in Japanese, romaji or English" value={query} onChange={setQuery} />
+    <Picker<string> label="Verb group" options={['All', 'Godan', 'Ichidan', 'Irregular']} value={group} onChange={setGroup} />
+    <p>{verbs.length} verbs · Select a verb to see its forms</p>
+    {verbs.map(v => <details className="panel" key={v.id}>
+      <summary className="cursor-pointer">
+        <strong className="jp text-xl" lang="ja">{v.kanji}</strong>
+        <span className="jp mx-2" lang="ja">{v.hiragana}</span>
+        {v.meaning} <span className="text-sm text-teal-800"> · {v.group}</span>
+      </summary>
+      {v.notes && <p className="mt-3">{v.notes}</p>}
+      <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3 mt-4">
+        {CONJUGATION_INFOS.map(form => {
+          const answer = conjugate(v, form.type);
+          return <div key={form.type} className="bg-stone-50 p-3 rounded-lg">
+            <p className="text-sm">{form.name}</p>
+            <strong className="jp text-xl" lang="ja">{answer.kanji}</strong>
+            <p className="text-slate-600"><span className="jp" lang="ja">{answer.hiragana}</span> · {answer.romaji}</p>
+          </div>;
+        })}
+      </div>
+    </details>)}
+  </>;
+}
+
+export function Learn({ verbs, ...props }: { verbs: boolean; initial: Level; start: (selection: Topic[]) => void }) {
+  return <section className="space-y-5">
+    <h1>Learn</h1>
+    <div className="flex gap-6 border-b border-stone-200">
+      <a className="tab" href="#learn" aria-current={!verbs ? 'page' : undefined}>Grammar</a>
+      <a className="tab" href="#verbs" aria-current={verbs ? 'page' : undefined}>Verb library</a>
+    </div>
+    {verbs ? <VerbLibrary /> : <GrammarLibrary {...props} />}
   </section>;
 }
