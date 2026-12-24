@@ -1,8 +1,9 @@
 import { useState, useEffect, useRef, ChangeEvent } from 'react';
 import * as wanakana from 'wanakana';
-import { generateDailyQuiz, loadProgress, saveProgress, updateSRSProgress } from './srs';
+import { loadProgress, saveProgress, updateSRSProgress } from './srs';
 import { VERBS, CONJUGATION_INFOS } from './verbsData';
-import { SENTENCE_QUESTIONS } from './sentencesData';
+import { Grammar } from './GrammarStudy';
+import { verbQuiz } from './verbQuiz';
 import { conjugate } from './conjugationEngine';
 import { QuizQuestion, UserProgress } from './types';
 import { Brain, Flame, Trophy, MoveRight, ArrowRight, Activity, BookOpen, CheckCircle, XCircle, Keyboard as KeyboardIcon, MessageSquare } from 'lucide-react';
@@ -19,7 +20,7 @@ const HIRAGANA_GRID = [
 ];
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState<'dashboard' | 'quiz' | 'summary'>('dashboard');
+  const [activeTab, setActiveTab] = useState<'dashboard' | 'grammar' | 'quiz' | 'summary'>('dashboard');
   const [quizQuestions, setQuizQuestions] = useState<QuizQuestion[]>([]);
   const [currentQuestionIdx, setCurrentQuestionIdx] = useState(0);
   const [inputText, setInputText] = useState<string>('');
@@ -48,56 +49,7 @@ export default function App() {
   }, [currentQuestionIdx, isAnswered, activeTab]);
 
   const startQuiz = (mode: 'standard' | 'sentence' = 'standard') => {
-    let questions: QuizQuestion[] = [];
-
-    if (mode === 'standard') {
-      const dailyItems = generateDailyQuiz(10);
-      questions = dailyItems.map(({ verbId, type }, idx) => {
-        const verb = VERBS.find(v => v.id === verbId)!;
-        const conjInfo = CONJUGATION_INFOS.find(c => c.type === type)!;
-        const correctAnswer = conjugate(verb, type);
-        
-        return {
-          id: `q_${idx}`,
-          verb,
-          conjugationType: type,
-          prompt: `Conjugate ${verb.kanji} (${verb.meaning}) to ${conjInfo.name} (${conjInfo.romajiLabel})`,
-          correctKanji: correctAnswer.kanji,
-          correctHiragana: correctAnswer.hiragana,
-          correctRomaji: correctAnswer.romaji,
-          explanation: correctAnswer.explanation,
-          options: [],
-          isSentenceMode: false
-        };
-      });
-    } else {
-      // Sentence Mode: shuffle SENTENCE_QUESTIONS and pick up to 10
-      const shuffled = [...SENTENCE_QUESTIONS].sort(() => Math.random() - 0.5);
-      const chosen = shuffled.slice(0, 10);
-      questions = chosen.map((sq, idx) => {
-        const verb = VERBS.find(v => v.id === sq.verbId)!;
-        const conjInfo = CONJUGATION_INFOS.find(c => c.type === sq.conjugationType)!;
-        const correctAnswer = conjugate(verb, sq.conjugationType);
-
-        return {
-          id: `sq_${idx}`,
-          verb,
-          conjugationType: sq.conjugationType,
-          prompt: `Fill in the blank with the correct form of ${verb.kanji} (${sq.contextHint})`,
-          correctKanji: correctAnswer.kanji,
-          correctHiragana: correctAnswer.hiragana,
-          correctRomaji: correctAnswer.romaji,
-          explanation: `In this sentence, the verb "${verb.kanji}" (${verb.meaning}) is conjugated to the ${conjInfo.name} form ("${correctAnswer.kanji}").\nFull Sentence: ${sq.preText}${correctAnswer.kanji}${sq.postText}\nTranslation: ${sq.translation}`,
-          options: [],
-          isSentenceMode: true,
-          sentencePreText: sq.preText,
-          sentencePostText: sq.postText,
-          sentenceTranslation: sq.translation
-        };
-      });
-    }
-
-    setQuizQuestions(questions);
+    setQuizQuestions(verbQuiz(mode));
     setCurrentQuestionIdx(0);
     setQuizResults([]);
     setInputText('');
@@ -141,14 +93,15 @@ export default function App() {
       setInputText('');
       setIsAnswered(false);
     } else {
-      finishQuiz();
+      finishQuiz(quizResults);
     }
   };
 
-  const finishQuiz = () => {
+  const finishQuiz = (results: { isCorrect: boolean }[]) => {
+    setQuizResults(results);
     const updatedProgress = { ...progress };
-    updatedProgress.totalAnswered += quizQuestions.length;
-    updatedProgress.totalCorrect += quizResults.filter(r => r.isCorrect).length;
+    updatedProgress.totalAnswered += results.length;
+    updatedProgress.totalCorrect += results.filter(r => r.isCorrect).length;
     
     const now = new Date();
     if (!updatedProgress.lastActiveDate) {
@@ -184,15 +137,27 @@ export default function App() {
       </header>
 
       <main className="max-w-4xl mx-auto p-6 md:p-10 w-full">
+        {activeTab === 'grammar' && (
+          <Grammar onExit={() => setActiveTab('dashboard')}
+            onFinish={scores => finishQuiz(scores.map(isCorrect => ({ isCorrect })))} />
+        )}
         {activeTab === 'dashboard' && (
           <div className="space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-500">
             
             <section className="bg-white p-8 md:p-10 rounded-3xl shadow-sm border border-slate-100">
               <div className="text-center max-w-2xl mx-auto mb-10">
                 <h2 className="text-3xl font-bold text-slate-900 mb-4">Ready for Japanese practice?</h2>
-                <p className="text-slate-500 text-lg">Master Japanese verb conjugations. Select a study mode below to start. Romaji inputs automatically convert to Hiragana as you type!</p>
+                <p className="text-slate-500 text-lg">Study JLPT grammar or practise verb forms. In verb quizzes, romaji converts to hiragana as you type.</p>
               </div>
 
+              <button onClick={() => setActiveTab('grammar')}
+                className="w-full text-left flex items-center gap-4 bg-indigo-700 hover:bg-indigo-800 text-white rounded-2xl p-6 mb-6">
+                <BookOpen className="shrink-0" />
+                <span className="flex-1"><strong className="block text-lg">JLPT Grammar · N5–N1</strong>
+                  <span className="text-indigo-100 text-sm">Browse study notes and take a quiz by level or topic</span>
+                </span>
+                <ArrowRight className="shrink-0" />
+              </button>
               <div className="grid sm:grid-cols-2 gap-6">
                 <div className="border border-slate-100 hover:border-slate-200 bg-slate-50/50 hover:bg-slate-50 p-6 rounded-2xl flex flex-col justify-between transition-all group">
                   <div>
@@ -549,13 +514,13 @@ export default function App() {
                 <Trophy size={48} />
               </div>
               <h2 className="text-3xl font-black mb-2">Quiz Complete!</h2>
-              <p className="text-slate-500 text-lg mb-8">You finished your daily review.</p>
+              <p className="text-slate-500 text-lg mb-8">Review complete.</p>
               
               <div className="grid grid-cols-2 gap-4 mb-8">
                 <div className="bg-slate-50 p-6 rounded-2xl">
                   <div className="text-sm font-bold text-slate-400 uppercase tracking-wider mb-2">Score</div>
                   <div className="text-4xl font-extrabold text-slate-900">
-                    {quizResults.filter(r => r.isCorrect).length} <span className="text-2xl text-slate-400">/ {quizQuestions.length}</span>
+                    {quizResults.filter(r => r.isCorrect).length} <span className="text-2xl text-slate-400">/ {quizResults.length}</span>
                   </div>
                 </div>
                 <div className="bg-orange-50 p-6 rounded-2xl text-orange-600">
@@ -579,4 +544,3 @@ export default function App() {
     </div>
   );
 }
-
