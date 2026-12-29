@@ -1,0 +1,132 @@
+[
+  {
+    "id": "kaku",
+    "kanji": "書く",
+    "hiragana": "かく",
+    "romaji": "kaku",
+    "meaning": "to write",
+    "group": "Godan"
+  },
+  {
+    "id": "iku",
+    "kanji": "行く",
+    "hiragana": "いく",
+    "romaji": "iku",
+    "meaning": "to go",
+    "group": "Godan",
+    "notes": "Irregular Te/Ta form shifts from standard -ku endings."
+  },
+  {
+    "id": "nomu",
+    "kanji": "飲む",
+    "hiragana": "のむ",
+    "romaji": "nomu",
+    "meaning": "to drink",
+    "group": "Godan"
+  },
+  {
+    "id": "hanasu",
+    "kanji": "話す",
+    "hiragana": "はなす",
+    "romaji": "hanasu",
+    "meaning": "to speak/talk",
+    "group": "Godan"
+  },
+  {
+    "id": "matsu",
+    "kanji": "待つ",
+    "hiragana": "まつ",
+    "romaji": "matsu",
+    "meaning": "to wait",
+    "group": "Godan"
+  },
+  {
+    "id": "oyogu",
+    "kanji": "泳ぐ",
+    "hiragana": "およぐ",
+    "romaji": "oyogu",
+    "meaning": "to swim",
+    "group": "Godan"
+  },
+  {
+    "id": "asobu",
+    "kanji": "遊ぶ",
+    "hiragana": "あそぶ",
+    "romaji": "asobu",
+    "meaning": "to play",
+    "group": "Godan"
+  },
+  {
+    "id": "kau",
+    "kanji": "買う",
+    "hiragana": "かう",
+    "romaji": "kau",
+    "meaning": "to buy",
+    "group": "Godan"
+  },
+  {
+    "id": "kaeru",
+    "kanji": "帰る",
+    "hiragana": "かえる",
+    "romaji": "kaeru",
+    "meaning": "to return home",
+    "group": "Godan",
+    "notes": "Often mistaken for an Ichidan (Ru) verb, but conjugates strictly as a Godan (U) verb."
+  },
+  {
+    "id": "shinu",
+    "kanji": "死ぬ",
+    "hiragana": "しぬ",
+    "romaji": "shinu",
+    "meaning": "to die",
+    "group": "Godan"
+  },
+  {
+    "id": "taberu",
+    "kanji": "食べる",
+    "hiragana": "たべる",
+    "romaji": "taberu",
+    "meaning": "to eat",
+    "group": "Ichidan"
+  },
+  {
+    "id": "miru",
+    "kanji": "見る",
+    "hiragana": "みる",
+    "romaji": "miru",
+    "meaning": "to see/watch",
+    "group": "Ichidan"
+  },
+  {
+    "id": "akeru",
+    "kanji": "開ける",
+    "hiragana": "あける",
+    "romaji": "akeru",
+    "meaning": "to open",
+    "group": "Ichidan"
+  },
+  {
+    "id": "okiru",
+    "kanji": "起きる",
+    "hiragana": "おきる",
+    "romaji": "okiru",
+    "meaning": "to wake up/get up",
+    "group": "Ichidan"
+  },
+  {
+    "id": "suru",
+    "kanji": "する",
+    "hiragana": "する",
+    "romaji": "suru",
+    "meaning": "to do",
+    "group": "Irregular"
+  },
+  {
+    "id": "kuru",
+    "kanji": "来る",
+    "hiragana": "くる",
+    "romaji": "kuru",
+    "meaning": "to come",
+    "group": "Irregular"
+  }
+]

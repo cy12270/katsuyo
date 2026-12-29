@@ -1,0 +1,31 @@
+import { createContext, useContext } from 'react';
+import type { Topic, GrammarExample } from './grammar';
+
+export const Furigana = createContext(false);
+
+function Japanese({ parts }: { parts: GrammarExample['before'] }) {
+  const enabled = useContext(Furigana);
+  return <>{parts.map(({ base, reading }, i) => enabled && reading
+    ? <ruby key={i}>{base}<rt>{reading}</rt></ruby>
+    : base)}</>;
+}
+
+export function Example({ example }: { example: GrammarExample }) {
+  return <p lang="ja" className="jp text-xl leading-loose">
+    <Japanese parts={example.before} /><mark><Japanese parts={example.focus} /></mark><Japanese parts={example.after} />
+  </p>;
+}
+
+export function Note({ topic, detailed, example = topic.examples[0] }: {
+  topic: Topic; detailed?: boolean; example?: GrammarExample;
+}) {
+  return <div className="space-y-3">
+    <h3 className="font-semibold text-teal-800">{topic.level} · {topic.formation}</h3>
+    <p className="font-medium">{topic.meaning}</p>
+    {detailed && <p className="text-slate-700 leading-relaxed">{topic.usage}</p>}
+    {(detailed ? topic.examples : [example]).map(item => <div key={item.id} className="space-y-1">
+      <Example example={item} />
+      <p className="text-sm text-slate-600">{item.translation}</p>
+    </div>)}
+  </div>;
+}

@@ -1,0 +1,134 @@
+{
+  "iku": {
+    "polite_present": {
+      "kanji": "行きます",
+      "hiragana": "いきます",
+      "romaji": "ikimasu",
+      "explanation": "行く (iku) conjugates with an i-sound shift: く (ku) turns into き (ki), then add ます (masu)."
+    },
+    "polite_past": {
+      "kanji": "行きました",
+      "hiragana": "いきました",
+      "romaji": "ikimashita",
+      "explanation": "行く (iku) polite past format is 行きました (ikimashita)."
+    },
+    "plain_negative": {
+      "kanji": "行かない",
+      "hiragana": "いかない",
+      "romaji": "ikanai",
+      "explanation": "行く (iku) negative form shifts ending tone く (ku) to column-A か (ka), adding ない (nai)."
+    },
+    "te_form": {
+      "kanji": "行って",
+      "hiragana": "いって",
+      "romaji": "itte",
+      "explanation": "IRREGULAR EXCEPTION: Although 行く ends in く (ku), it conjugates like a tsu/u/ru verb for Te-form, becoming 行っ (itt) + て (te) -> 行って (itte) instead of \"iite\"."
+    },
+    "plain_past": {
+      "kanji": "行った",
+      "hiragana": "いった",
+      "romaji": "itta",
+      "explanation": "IRREGULAR EXCEPTION: Similar to Te-form, the casual past form of 行く (iku) is 行った (itta) instead of \"iita\"."
+    },
+    "potential": {
+      "kanji": "行ける",
+      "hiragana": "いける",
+      "romaji": "ikeru",
+      "explanation": "行く (iku) potential form shifts the dictionary ending く (ku) to matching column-E け (ke), adding る (ru)."
+    },
+    "volitional": {
+      "kanji": "行こう",
+      "hiragana": "いこう",
+      "romaji": "ikō",
+      "explanation": "行く (iku) volitional suggestion form shifts dictionary く (ku) to column-O こ (ko), adding う (u)."
+    }
+  },
+  "suru": {
+    "polite_present": {
+      "kanji": "します",
+      "hiragana": "します",
+      "romaji": "shimasu",
+      "explanation": "する (suru) is a highly irregular verb. Its polite non-past (Masu-form) becomes します (shimasu)."
+    },
+    "polite_past": {
+      "kanji": "しました",
+      "hiragana": "しました",
+      "romaji": "shimashita",
+      "explanation": "する (suru) past polite form (Mashita-form) is しました (shimashita)."
+    },
+    "plain_negative": {
+      "kanji": "しない",
+      "hiragana": "しない",
+      "romaji": "shinai",
+      "explanation": "する (suru) has an irregular plain negative form, which is しない (shinai)."
+    },
+    "te_form": {
+      "kanji": "して",
+      "hiragana": "して",
+      "romaji": "shite",
+      "explanation": "する (suru) irregular Te-form is して (shite), used for requests or connecting sentences."
+    },
+    "plain_past": {
+      "kanji": "した",
+      "hiragana": "した",
+      "romaji": "shita",
+      "explanation": "する (suru) casual past (Ta-form) is した (shita)."
+    },
+    "potential": {
+      "kanji": "できる",
+      "hiragana": "できる",
+      "romaji": "dekiru",
+      "explanation": "The potential form (expressing capacity) of する is completely irregular: できる (dekiru, to be able to do)."
+    },
+    "volitional": {
+      "kanji": "しよう",
+      "hiragana": "しよう",
+      "romaji": "shiyō",
+      "explanation": "The volitional form (\"let's do\") of する is しよう (shiyō)."
+    }
+  },
+  "kuru": {
+    "polite_present": {
+      "kanji": "来ます",
+      "hiragana": "きます",
+      "romaji": "kimasu",
+      "explanation": "来る/くる (kuru) is irregular. In polite present form, the vowel of the stem shifts from \"ku\" to \"ki\", becoming 来ます (kimasu, きます)."
+    },
+    "polite_past": {
+      "kanji": "来ました",
+      "hiragana": "きました",
+      "romaji": "kimashita",
+      "explanation": "来る/くる (kuru) past polite form shifts vowel to \"ki\", becoming 来ました (kimashita, きました)."
+    },
+    "plain_negative": {
+      "kanji": "来ない",
+      "hiragana": "こない",
+      "romaji": "konai",
+      "explanation": "来る/くる (kuru) plain negative shifts vowel to \"ko\", becoming 来ない (konai, こない)."
+    },
+    "te_form": {
+      "kanji": "来て",
+      "hiragana": "きて",
+      "romaji": "kite",
+      "explanation": "来る/くる (kuru) Te-form shifts vowel to \"ki\", becoming 来て (kite, きて)."
+    },
+    "plain_past": {
+      "kanji": "来た",
+      "hiragana": "きた",
+      "romaji": "kita",
+      "explanation": "来る/くる (kuru) plain past shifts vowel to \"ki\", becoming 来た (kita, きた)."
+    },
+    "potential": {
+      "kanji": "来られる",
+      "hiragana": "こられる",
+      "romaji": "korareru",
+      "explanation": "The potential form (\"can come\") of 来る is 来られる (korareru, こられる)."
+    },
+    "volitional": {
+      "kanji": "来よう",
+      "hiragana": "こよう",
+      "romaji": "koyō",
+      "explanation": "The volitional form (\"let's come\") of 来る is 来よう (koyō, こよう)."
+    }
+  }
+}
