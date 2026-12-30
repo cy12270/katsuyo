@@ -2,6 +2,8 @@
 
 Katsuyō is a browser-based Japanese study app built with React, TypeScript, Vite and Tailwind CSS. Study grammar by approximate JLPT level, look up verb forms and practise with multiple-choice or typed answers.
 
+[Open Katsuyō on GitHub Pages](https://cy12270.github.io/katsuyo/). Pushes to `main` run the tests and publish the Vite build at `/katsuyo/` through GitHub Actions.
+
 ## Run locally
 
 Use Node.js 22.12+ and npm. No API key or backend is required.
