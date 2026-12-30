@@ -204,6 +204,28 @@ test('comparisons reference distinct topics and bookmarks tolerate stale data', 
 
 
 
+test('both libraries link to the grammar systems note, with optional readings and no quiz', () => {
+  function render(route: string, furigana = false) {
+    return renderToStaticMarkup(createElement(Furigana.Provider, { value: furigana }, createElement(Learn, {
+      verbs: route === 'verbs', route, initial: 'N5',
+      start: () => {}, toggleFurigana: () => {}, furigana,
+    })));
+  }
+  for (const route of ['learn', 'verbs']) {
+    assert.match(render(route), /href="#learn\/grammar-systems"/);
+  }
+  const note = render('learn/grammar-systems');
+  assert.match(note, /学校文法/);
+  assert.match(note, /教育文法/);
+  assert.match(note, /書い \+ て/);
+  assert.match(note, /書いて/);
+  assert.match(note, /食べない/);
+  assert.doesNotMatch(note, /<ruby>|[{}]|Quiz this/);
+  const annotated = render('learn/grammar-systems', true);
+  assert.match(annotated, /<ruby>連用形<rt>れんようけい<\/rt><\/ruby>/);
+  assert.doesNotMatch(annotated, /[{}]/);
+});
+
 test('comparison links show both guides and the quiz renders one question per selected topic', () => {
   const { ids } = pairs[0];
   const selection = ids.map(id => topicById.get(id)!);
