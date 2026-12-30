@@ -5,37 +5,37 @@
       "polite_present": {
         "suffix": "います",
         "romaji": "imasu",
-        "explanation": "Godan verb polite present form: shift the final dictionary syllable (う) of the basic form to its corresponding \"i-vowel\" level (い), then append \"ます\" (masu)."
+        "explanation": "Change the final う in {verb} to い, then add ます to make {stem}います."
       },
       "polite_past": {
         "suffix": "いました",
         "romaji": "imashita",
-        "explanation": "Godan verb polite past form: shift the final dictionary vowel (う) to its \"i-vowel\" level (い), then add the polite past suffix \"ました\" (mashita)."
+        "explanation": "Change the final う in {verb} to い, then add ました to make {stem}いました."
       },
       "plain_negative": {
         "suffix": "わない",
         "romaji": "wanai",
-        "explanation": "Godan verb plain negative: shift the final dictionary syllable (う) to its matching \"a-vowel\" level (わ), and add \"ない\" (nai). Note that \"う\" (u) shifts to \"わ\" (wa)."
+        "explanation": "Change the final う in {verb} to わ, then add ない to make {stem}わない."
       },
       "te_form": {
         "suffix": "って",
         "romaji": "tte",
-        "explanation": "Godan verb Te-form rules: Verbs ending in う, つ, or る convert their trailing syllable into \"って\" (tte)."
+        "explanation": "Godan verbs ending in う, つ or る take って in the て-form. Replace the final う in {verb} with って to get {stem}って."
       },
       "plain_past": {
         "suffix": "った",
         "romaji": "tta",
-        "explanation": "Godan verb standard plain past (Ta-form) matches its Te-form changes replacing the final tone with \"かった\" (tta) or \"んだ\" (nda), etc: Verbs ending in う, つ, or る convert their trailing syllable into \"った\" (tta)."
+        "explanation": "Godan verbs ending in う, つ or る take った in the plain past. Replace the final う in {verb} with った to get {stem}った."
       },
       "potential": {
         "suffix": "える",
         "romaji": "eru",
-        "explanation": "Godan potential form: shift the final dictionary syllable (う) to its corresponding \"e-vowel\" row syllable (え), and add \"る\" (ru). This represents capability (\"can do\")."
+        "explanation": "Change the final う in {verb} to え, then add る to make {stem}える."
       },
       "volitional": {
         "suffix": "おう",
-        "romaji": "oō",
-        "explanation": "Godan volitional form: shift the final syllable (う) to its \"o-vowel\" level (お) and add the elongated suffix sound \"う\" (u) or \"ō\" in Romaji."
+        "romaji": "ō",
+        "explanation": "Change the final う in {verb} to お, then add う to make {stem}おう."
       }
     }
   },
@@ -45,37 +45,37 @@
       "polite_present": {
         "suffix": "ちます",
         "romaji": "chimasu",
-        "explanation": "Godan verb polite present form: shift the final dictionary syllable (つ) of the basic form to its corresponding \"i-vowel\" level (ち), then append \"ます\" (masu)."
+        "explanation": "Change the final つ in {verb} to ち, then add ます to make {stem}ちます."
       },
       "polite_past": {
         "suffix": "ちました",
         "romaji": "chimashita",
-        "explanation": "Godan verb polite past form: shift the final dictionary vowel (つ) to its \"i-vowel\" level (ち), then add the polite past suffix \"ました\" (mashita)."
+        "explanation": "Change the final つ in {verb} to ち, then add ました to make {stem}ちました."
       },
       "plain_negative": {
         "suffix": "たない",
         "romaji": "tanai",
-        "explanation": "Godan verb plain negative: shift the final dictionary syllable (つ) to its matching \"a-vowel\" level (た), and add \"ない\" (nai). Note that \"う\" (u) shifts to \"わ\" (wa)."
+        "explanation": "Change the final つ in {verb} to た, then add ない to make {stem}たない."
       },
       "te_form": {
         "suffix": "って",
         "romaji": "tte",
-        "explanation": "Godan verb Te-form rules: Verbs ending in う, つ, or る convert their trailing syllable into \"って\" (tte)."
+        "explanation": "Godan verbs ending in う, つ or る take って in the て-form. Replace the final つ in {verb} with って to get {stem}って."
       },
       "plain_past": {
         "suffix": "った",
         "romaji": "tta",
-        "explanation": "Godan verb standard plain past (Ta-form) matches its Te-form changes replacing the final tone with \"かった\" (tta) or \"んだ\" (nda), etc: Verbs ending in う, つ, or る convert their trailing syllable into \"った\" (tta)."
+        "explanation": "Godan verbs ending in う, つ or る take った in the plain past. Replace the final つ in {verb} with った to get {stem}った."
       },
       "potential": {
         "suffix": "てる",
         "romaji": "teru",
-        "explanation": "Godan potential form: shift the final dictionary syllable (つ) to its corresponding \"e-vowel\" row syllable (て), and add \"る\" (ru). This represents capability (\"can do\")."
+        "explanation": "Change the final つ in {verb} to て, then add る to make {stem}てる."
       },
       "volitional": {
         "suffix": "とう",
-        "romaji": "toō",
-        "explanation": "Godan volitional form: shift the final syllable (つ) to its \"o-vowel\" level (と) and add the elongated suffix sound \"う\" (u) or \"ō\" in Romaji."
+        "romaji": "tō",
+        "explanation": "Change the final つ in {verb} to と, then add う to make {stem}とう."
       }
     }
   },
@@ -85,37 +85,37 @@
       "polite_present": {
         "suffix": "ります",
         "romaji": "rimasu",
-        "explanation": "Godan verb polite present form: shift the final dictionary syllable (る) of the basic form to its corresponding \"i-vowel\" level (り), then append \"ます\" (masu)."
+        "explanation": "Change the final る in {verb} to り, then add ます to make {stem}ります."
       },
       "polite_past": {
         "suffix": "りました",
         "romaji": "rimashita",
-        "explanation": "Godan verb polite past form: shift the final dictionary vowel (る) to its \"i-vowel\" level (り), then add the polite past suffix \"ました\" (mashita)."
+        "explanation": "Change the final る in {verb} to り, then add ました to make {stem}りました."
       },
       "plain_negative": {
         "suffix": "らない",
         "romaji": "ranai",
-        "explanation": "Godan verb plain negative: shift the final dictionary syllable (る) to its matching \"a-vowel\" level (ら), and add \"ない\" (nai). Note that \"う\" (u) shifts to \"わ\" (wa)."
+        "explanation": "Change the final る in {verb} to ら, then add ない to make {stem}らない."
       },
       "te_form": {
         "suffix": "って",
         "romaji": "tte",
-        "explanation": "Godan verb Te-form rules: Verbs ending in う, つ, or る convert their trailing syllable into \"って\" (tte)."
+        "explanation": "Godan verbs ending in う, つ or る take って in the て-form. Replace the final る in {verb} with って to get {stem}って."
       },
       "plain_past": {
         "suffix": "った",
         "romaji": "tta",
-        "explanation": "Godan verb standard plain past (Ta-form) matches its Te-form changes replacing the final tone with \"かった\" (tta) or \"んだ\" (nda), etc: Verbs ending in う, つ, or る convert their trailing syllable into \"った\" (tta)."
+        "explanation": "Godan verbs ending in う, つ or る take った in the plain past. Replace the final る in {verb} with った to get {stem}った."
       },
       "potential": {
         "suffix": "れる",
         "romaji": "reru",
-        "explanation": "Godan potential form: shift the final dictionary syllable (る) to its corresponding \"e-vowel\" row syllable (れ), and add \"る\" (ru). This represents capability (\"can do\")."
+        "explanation": "Change the final る in {verb} to れ, then add る to make {stem}れる."
       },
       "volitional": {
         "suffix": "ろう",
-        "romaji": "roō",
-        "explanation": "Godan volitional form: shift the final syllable (る) to its \"o-vowel\" level (ろ) and add the elongated suffix sound \"う\" (u) or \"ō\" in Romaji."
+        "romaji": "rō",
+        "explanation": "Change the final る in {verb} to ろ, then add う to make {stem}ろう."
       }
     }
   },
@@ -125,37 +125,37 @@
       "polite_present": {
         "suffix": "みます",
         "romaji": "mimasu",
-        "explanation": "Godan verb polite present form: shift the final dictionary syllable (む) of the basic form to its corresponding \"i-vowel\" level (み), then append \"ます\" (masu)."
+        "explanation": "Change the final む in {verb} to み, then add ます to make {stem}みます."
       },
       "polite_past": {
         "suffix": "みました",
         "romaji": "mimashita",
-        "explanation": "Godan verb polite past form: shift the final dictionary vowel (む) to its \"i-vowel\" level (み), then add the polite past suffix \"ました\" (mashita)."
+        "explanation": "Change the final む in {verb} to み, then add ました to make {stem}みました."
       },
       "plain_negative": {
         "suffix": "まない",
         "romaji": "manai",
-        "explanation": "Godan verb plain negative: shift the final dictionary syllable (む) to its matching \"a-vowel\" level (ま), and add \"ない\" (nai). Note that \"う\" (u) shifts to \"わ\" (wa)."
+        "explanation": "Change the final む in {verb} to ま, then add ない to make {stem}まない."
       },
       "te_form": {
         "suffix": "んで",
         "romaji": "nde",
-        "explanation": "Godan verb Te-form rules: Verbs ending in む, ぶ, or ぬ convert their trailing syllable into \"んで\" (nde)."
+        "explanation": "Godan verbs ending in む, ぶ or ぬ take んで in the て-form. Replace the final む in {verb} with んで to get {stem}んで."
       },
       "plain_past": {
         "suffix": "んだ",
         "romaji": "nda",
-        "explanation": "Godan verb standard plain past (Ta-form) matches its Te-form changes replacing the final tone with \"かった\" (tta) or \"んだ\" (nda), etc: Verbs ending in む, ぶ, or ぬ convert their trailing syllable into \"んだ\" (nda)."
+        "explanation": "Godan verbs ending in む, ぶ or ぬ take んだ in the plain past. Replace the final む in {verb} with んだ to get {stem}んだ."
       },
       "potential": {
         "suffix": "める",
         "romaji": "meru",
-        "explanation": "Godan potential form: shift the final dictionary syllable (む) to its corresponding \"e-vowel\" row syllable (め), and add \"る\" (ru). This represents capability (\"can do\")."
+        "explanation": "Change the final む in {verb} to め, then add る to make {stem}める."
       },
       "volitional": {
         "suffix": "もう",
-        "romaji": "moō",
-        "explanation": "Godan volitional form: shift the final syllable (む) to its \"o-vowel\" level (も) and add the elongated suffix sound \"う\" (u) or \"ō\" in Romaji."
+        "romaji": "mō",
+        "explanation": "Change the final む in {verb} to も, then add う to make {stem}もう."
       }
     }
   },
@@ -165,37 +165,37 @@
       "polite_present": {
         "suffix": "びます",
         "romaji": "bimasu",
-        "explanation": "Godan verb polite present form: shift the final dictionary syllable (ぶ) of the basic form to its corresponding \"i-vowel\" level (び), then append \"ます\" (masu)."
+        "explanation": "Change the final ぶ in {verb} to び, then add ます to make {stem}びます."
       },
       "polite_past": {
         "suffix": "びました",
         "romaji": "bimashita",
-        "explanation": "Godan verb polite past form: shift the final dictionary vowel (ぶ) to its \"i-vowel\" level (び), then add the polite past suffix \"ました\" (mashita)."
+        "explanation": "Change the final ぶ in {verb} to び, then add ました to make {stem}びました."
       },
       "plain_negative": {
         "suffix": "ばない",
         "romaji": "banai",
-        "explanation": "Godan verb plain negative: shift the final dictionary syllable (ぶ) to its matching \"a-vowel\" level (ば), and add \"ない\" (nai). Note that \"う\" (u) shifts to \"わ\" (wa)."
+        "explanation": "Change the final ぶ in {verb} to ば, then add ない to make {stem}ばない."
       },
       "te_form": {
         "suffix": "んで",
         "romaji": "nde",
-        "explanation": "Godan verb Te-form rules: Verbs ending in む, ぶ, or ぬ convert their trailing syllable into \"んで\" (nde)."
+        "explanation": "Godan verbs ending in む, ぶ or ぬ take んで in the て-form. Replace the final ぶ in {verb} with んで to get {stem}んで."
       },
       "plain_past": {
         "suffix": "んだ",
         "romaji": "nda",
-        "explanation": "Godan verb standard plain past (Ta-form) matches its Te-form changes replacing the final tone with \"かった\" (tta) or \"んだ\" (nda), etc: Verbs ending in む, ぶ, or ぬ convert their trailing syllable into \"んだ\" (nda)."
+        "explanation": "Godan verbs ending in む, ぶ or ぬ take んだ in the plain past. Replace the final ぶ in {verb} with んだ to get {stem}んだ."
       },
       "potential": {
         "suffix": "べる",
         "romaji": "beru",
-        "explanation": "Godan potential form: shift the final dictionary syllable (ぶ) to its corresponding \"e-vowel\" row syllable (べ), and add \"る\" (ru). This represents capability (\"can do\")."
+        "explanation": "Change the final ぶ in {verb} to べ, then add る to make {stem}べる."
       },
       "volitional": {
         "suffix": "ぼう",
-        "romaji": "boō",
-        "explanation": "Godan volitional form: shift the final syllable (ぶ) to its \"o-vowel\" level (ぼ) and add the elongated suffix sound \"う\" (u) or \"ō\" in Romaji."
+        "romaji": "bō",
+        "explanation": "Change the final ぶ in {verb} to ぼ, then add う to make {stem}ぼう."
       }
     }
   },
@@ -205,37 +205,37 @@
       "polite_present": {
         "suffix": "にます",
         "romaji": "nimasu",
-        "explanation": "Godan verb polite present form: shift the final dictionary syllable (ぬ) of the basic form to its corresponding \"i-vowel\" level (に), then append \"ます\" (masu)."
+        "explanation": "Change the final ぬ in {verb} to に, then add ます to make {stem}にます."
       },
       "polite_past": {
         "suffix": "にました",
         "romaji": "nimashita",
-        "explanation": "Godan verb polite past form: shift the final dictionary vowel (ぬ) to its \"i-vowel\" level (に), then add the polite past suffix \"ました\" (mashita)."
+        "explanation": "Change the final ぬ in {verb} to に, then add ました to make {stem}にました."
       },
       "plain_negative": {
         "suffix": "なない",
         "romaji": "nanai",
-        "explanation": "Godan verb plain negative: shift the final dictionary syllable (ぬ) to its matching \"a-vowel\" level (な), and add \"ない\" (nai). Note that \"う\" (u) shifts to \"わ\" (wa)."
+        "explanation": "Change the final ぬ in {verb} to な, then add ない to make {stem}なない."
       },
       "te_form": {
         "suffix": "んで",
         "romaji": "nde",
-        "explanation": "Godan verb Te-form rules: Verbs ending in む, ぶ, or ぬ convert their trailing syllable into \"んで\" (nde)."
+        "explanation": "Godan verbs ending in む, ぶ or ぬ take んで in the て-form. Replace the final ぬ in {verb} with んで to get {stem}んで."
       },
       "plain_past": {
         "suffix": "んだ",
         "romaji": "nda",
-        "explanation": "Godan verb standard plain past (Ta-form) matches its Te-form changes replacing the final tone with \"かった\" (tta) or \"んだ\" (nda), etc: Verbs ending in む, ぶ, or ぬ convert their trailing syllable into \"んだ\" (nda)."
+        "explanation": "Godan verbs ending in む, ぶ or ぬ take んだ in the plain past. Replace the final ぬ in {verb} with んだ to get {stem}んだ."
       },
       "potential": {
         "suffix": "ねる",
         "romaji": "neru",
-        "explanation": "Godan potential form: shift the final dictionary syllable (ぬ) to its corresponding \"e-vowel\" row syllable (ね), and add \"る\" (ru). This represents capability (\"can do\")."
+        "explanation": "Change the final ぬ in {verb} to ね, then add る to make {stem}ねる."
       },
       "volitional": {
         "suffix": "のう",
-        "romaji": "noō",
-        "explanation": "Godan volitional form: shift the final syllable (ぬ) to its \"o-vowel\" level (の) and add the elongated suffix sound \"う\" (u) or \"ō\" in Romaji."
+        "romaji": "nō",
+        "explanation": "Change the final ぬ in {verb} to の, then add う to make {stem}のう."
       }
     }
   },
@@ -245,37 +245,37 @@
       "polite_present": {
         "suffix": "きます",
         "romaji": "kimasu",
-        "explanation": "Godan verb polite present form: shift the final dictionary syllable (く) of the basic form to its corresponding \"i-vowel\" level (き), then append \"ます\" (masu)."
+        "explanation": "Change the final く in {verb} to き, then add ます to make {stem}きます."
       },
       "polite_past": {
         "suffix": "きました",
         "romaji": "kimashita",
-        "explanation": "Godan verb polite past form: shift the final dictionary vowel (く) to its \"i-vowel\" level (き), then add the polite past suffix \"ました\" (mashita)."
+        "explanation": "Change the final く in {verb} to き, then add ました to make {stem}きました."
       },
       "plain_negative": {
         "suffix": "かない",
         "romaji": "kanai",
-        "explanation": "Godan verb plain negative: shift the final dictionary syllable (く) to its matching \"a-vowel\" level (か), and add \"ない\" (nai). Note that \"う\" (u) shifts to \"わ\" (wa)."
+        "explanation": "Change the final く in {verb} to か, then add ない to make {stem}かない."
       },
       "te_form": {
         "suffix": "いて",
         "romaji": "ite",
-        "explanation": "Godan verb Te-form rules: Verbs ending in く convert their trailing syllable into \"いて\" (ite)."
+        "explanation": "Replace the final く in {verb} with いて to get {stem}いて."
       },
       "plain_past": {
         "suffix": "いた",
         "romaji": "ita",
-        "explanation": "Godan verb standard plain past (Ta-form) matches its Te-form changes replacing the final tone with \"かった\" (tta) or \"んだ\" (nda), etc: Verbs ending in く convert their trailing syllable into \"いた\" (ita)."
+        "explanation": "Replace the final く in {verb} with いた to get {stem}いた."
       },
       "potential": {
         "suffix": "ける",
         "romaji": "keru",
-        "explanation": "Godan potential form: shift the final dictionary syllable (く) to its corresponding \"e-vowel\" row syllable (け), and add \"る\" (ru). This represents capability (\"can do\")."
+        "explanation": "Change the final く in {verb} to け, then add る to make {stem}ける."
       },
       "volitional": {
         "suffix": "こう",
-        "romaji": "koō",
-        "explanation": "Godan volitional form: shift the final syllable (く) to its \"o-vowel\" level (こ) and add the elongated suffix sound \"う\" (u) or \"ō\" in Romaji."
+        "romaji": "kō",
+        "explanation": "Change the final く in {verb} to こ, then add う to make {stem}こう."
       }
     }
   },
@@ -285,37 +285,37 @@
       "polite_present": {
         "suffix": "ぎます",
         "romaji": "gimasu",
-        "explanation": "Godan verb polite present form: shift the final dictionary syllable (ぐ) of the basic form to its corresponding \"i-vowel\" level (ぎ), then append \"ます\" (masu)."
+        "explanation": "Change the final ぐ in {verb} to ぎ, then add ます to make {stem}ぎます."
       },
       "polite_past": {
         "suffix": "ぎました",
         "romaji": "gimashita",
-        "explanation": "Godan verb polite past form: shift the final dictionary vowel (ぐ) to its \"i-vowel\" level (ぎ), then add the polite past suffix \"ました\" (mashita)."
+        "explanation": "Change the final ぐ in {verb} to ぎ, then add ました to make {stem}ぎました."
       },
       "plain_negative": {
         "suffix": "がない",
         "romaji": "ganai",
-        "explanation": "Godan verb plain negative: shift the final dictionary syllable (ぐ) to its matching \"a-vowel\" level (が), and add \"ない\" (nai). Note that \"う\" (u) shifts to \"わ\" (wa)."
+        "explanation": "Change the final ぐ in {verb} to が, then add ない to make {stem}がない."
       },
       "te_form": {
         "suffix": "いで",
         "romaji": "ide",
-        "explanation": "Godan verb Te-form rules: Verbs ending in ぐ convert their trailing syllable into \"いで\" (ide)."
+        "explanation": "Replace the final ぐ in {verb} with いで to get {stem}いで."
       },
       "plain_past": {
         "suffix": "いだ",
         "romaji": "ida",
-        "explanation": "Godan verb standard plain past (Ta-form) matches its Te-form changes replacing the final tone with \"かった\" (tta) or \"んだ\" (nda), etc: Verbs ending in ぐ convert their trailing syllable into \"いだ\" (ida)."
+        "explanation": "Replace the final ぐ in {verb} with いだ to get {stem}いだ."
       },
       "potential": {
         "suffix": "げる",
         "romaji": "geru",
-        "explanation": "Godan potential form: shift the final dictionary syllable (ぐ) to its corresponding \"e-vowel\" row syllable (げ), and add \"る\" (ru). This represents capability (\"can do\")."
+        "explanation": "Change the final ぐ in {verb} to げ, then add る to make {stem}げる."
       },
       "volitional": {
         "suffix": "ごう",
-        "romaji": "goō",
-        "explanation": "Godan volitional form: shift the final syllable (ぐ) to its \"o-vowel\" level (ご) and add the elongated suffix sound \"う\" (u) or \"ō\" in Romaji."
+        "romaji": "gō",
+        "explanation": "Change the final ぐ in {verb} to ご, then add う to make {stem}ごう."
       }
     }
   },
@@ -325,37 +325,37 @@
       "polite_present": {
         "suffix": "します",
         "romaji": "shimasu",
-        "explanation": "Godan verb polite present form: shift the final dictionary syllable (す) of the basic form to its corresponding \"i-vowel\" level (し), then append \"ます\" (masu)."
+        "explanation": "Change the final す in {verb} to し, then add ます to make {stem}します."
       },
       "polite_past": {
         "suffix": "しました",
         "romaji": "shimashita",
-        "explanation": "Godan verb polite past form: shift the final dictionary vowel (す) to its \"i-vowel\" level (し), then add the polite past suffix \"ました\" (mashita)."
+        "explanation": "Change the final す in {verb} to し, then add ました to make {stem}しました."
       },
       "plain_negative": {
         "suffix": "さない",
         "romaji": "sanai",
-        "explanation": "Godan verb plain negative: shift the final dictionary syllable (す) to its matching \"a-vowel\" level (さ), and add \"ない\" (nai). Note that \"う\" (u) shifts to \"わ\" (wa)."
+        "explanation": "Change the final す in {verb} to さ, then add ない to make {stem}さない."
       },
       "te_form": {
         "suffix": "して",
         "romaji": "shite",
-        "explanation": "Godan verb Te-form rules: Verbs ending in す convert their trailing syllable into \"して\" (shite)."
+        "explanation": "Replace the final す in {verb} with して to get {stem}して."
       },
       "plain_past": {
         "suffix": "した",
         "romaji": "shita",
-        "explanation": "Godan verb standard plain past (Ta-form) matches its Te-form changes replacing the final tone with \"かった\" (tta) or \"んだ\" (nda), etc: Verbs ending in す convert their trailing syllable into \"した\" (shita)."
+        "explanation": "Replace the final す in {verb} with した to get {stem}した."
       },
       "potential": {
         "suffix": "せる",
         "romaji": "seru",
-        "explanation": "Godan potential form: shift the final dictionary syllable (す) to its corresponding \"e-vowel\" row syllable (せ), and add \"る\" (ru). This represents capability (\"can do\")."
+        "explanation": "Change the final す in {verb} to せ, then add る to make {stem}せる."
       },
       "volitional": {
         "suffix": "そう",
-        "romaji": "soō",
-        "explanation": "Godan volitional form: shift the final syllable (す) to its \"o-vowel\" level (そ) and add the elongated suffix sound \"う\" (u) or \"ō\" in Romaji."
+        "romaji": "sō",
+        "explanation": "Change the final す in {verb} to そ, then add う to make {stem}そう."
       }
     }
   },
@@ -365,37 +365,37 @@
       "polite_present": {
         "suffix": "ます",
         "romaji": "masu",
-        "explanation": "For Ichidan verbs like {verb}, drop the final \"ru\" to get the root stem ({stem}), then add the polite suffix \"ます\" (masu)."
+        "explanation": "For the Ichidan verb {verb}, drop る to get {stem}. Add ます to make {stem}ます."
       },
       "polite_past": {
         "suffix": "ました",
         "romaji": "mashita",
-        "explanation": "For Ichidan verbs like {verb}, drop the final \"ru\" to get the root stem ({stem}), then add the polite past suffix \"ました\" (mashita)."
+        "explanation": "For the Ichidan verb {verb}, drop る to get {stem}. Add ました to make {stem}ました."
       },
       "plain_negative": {
         "suffix": "ない",
         "romaji": "nai",
-        "explanation": "For Ichidan verbs like {verb}, drop the final \"ru\" to get the root stem ({stem}), then add the negative suffix \"ない\" (nai)."
+        "explanation": "For the Ichidan verb {verb}, drop る to get {stem}. Add ない to make {stem}ない."
       },
       "te_form": {
         "suffix": "て",
         "romaji": "te",
-        "explanation": "For Ichidan verbs like {verb}, drop the final \"ru\" to get the root stem ({stem}), then add the conjunctive suffix \"て\" (te)."
+        "explanation": "For the Ichidan verb {verb}, drop る to get {stem}. Add て to make {stem}て."
       },
       "plain_past": {
         "suffix": "た",
         "romaji": "ta",
-        "explanation": "For Ichidan verbs like {verb}, drop the final \"ru\" to get the root stem ({stem}), then add the plain past suffix \"た\" (ta)."
+        "explanation": "For the Ichidan verb {verb}, drop る to get {stem}. Add た to make {stem}た."
       },
       "potential": {
         "suffix": "られる",
         "romaji": "rareru",
-        "explanation": "For Ichidan verbs like {verb}, drop the final \"ru\" to get the root stem ({stem}), then add the potential suffix \"られる\" (rareru)."
+        "explanation": "For the Ichidan verb {verb}, drop る to get {stem}. Add られる to make {stem}られる."
       },
       "volitional": {
         "suffix": "よう",
         "romaji": "yō",
-        "explanation": "For Ichidan verbs like {verb}, drop the final \"ru\" to get the root stem ({stem}), then add the volitional suffix \"よう\" (yō)."
+        "explanation": "For the Ichidan verb {verb}, drop る to get {stem}. Add よう to make {stem}よう."
       }
     }
   }

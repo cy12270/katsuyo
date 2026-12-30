@@ -4,7 +4,8 @@ import { CONJUGATION_INFOS, VERBS } from './data';
 import { conjugate } from './conjugationEngine';
 import { levels, topics, pairs, topicById, readBookmarks, type Level, type Topic } from './grammar';
 import { Picker, SearchField } from './Controls';
-import { Note } from './GrammarNote';
+import { JapaneseText, Note } from './GrammarNote';
+import { GrammarSystemsNote } from './GrammarSystemsNote';
 
 function matches(query: string, ...fields: string[]) {
   return fields.some(field => field.toLowerCase().includes(query.trim().toLowerCase()));
@@ -53,6 +54,14 @@ function GrammarLibrary({ initial, start, route, furigana, toggleFurigana }: Lib
     Furigana {furigana ? 'on' : 'off'}
   </button>;
   const warning = failed && <p role="alert">Couldn’t save bookmarks. Check your browser’s storage permissions.</p>;
+  const noteControls = <div className="flex items-center justify-between gap-2 flex-wrap">
+    <a href="#learn" className="link">← All notes</a>
+    {reading}
+  </div>;
+
+  if (firstId === 'grammar-systems') {
+    return <>{noteControls}<GrammarSystemsNote /></>;
+  }
 
   if (first) {
     const selected = second ? [first, second] : [first];
@@ -60,10 +69,7 @@ function GrammarLibrary({ initial, start, route, furigana, toggleFurigana }: Lib
     const tip = second && related.find(pair => pair.ids.includes(second.id))?.tip;
     const base = '#learn/' + first.id;
     return <>
-      <div className="flex items-center justify-between gap-2 flex-wrap">
-        <a href="#learn" className="link">← All notes</a>
-        {reading}
-      </div>
+      {noteControls}
       {warning}
       <h2>{second ? 'Compare grammar' : 'Grammar guide'}</h2>
       <div className="flex items-center flex-wrap gap-3">
@@ -168,6 +174,12 @@ export function Learn({ verbs, ...props }: LibraryProps & { verbs: boolean }) {
       <a className="tab" href="#learn" aria-current={!verbs ? 'page' : undefined}>Grammar</a>
       <a className="tab" href="#verbs" aria-current={verbs ? 'page' : undefined}>Verb library</a>
     </div>
+    {!props.route.includes('/') && <a href="#learn/grammar-systems"
+      className="flex items-center justify-between gap-3 rounded-xl bg-teal-50 px-4 py-3 link">
+      <span>Study note · <JapaneseText>{'学校文法{がっこうぶんぽう}'}</JapaneseText> and{' '}
+        <JapaneseText>{'教育文法{きょういくぶんぽう}'}</JapaneseText> explained</span>
+      <ChevronRight size={18} className="shrink-0" aria-hidden />
+    </a>}
     {verbs ? <VerbLibrary /> : <GrammarLibrary {...props} />}
   </section>;
 }

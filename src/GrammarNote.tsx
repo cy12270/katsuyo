@@ -1,5 +1,5 @@
 import { createContext, useContext } from 'react';
-import type { Topic, GrammarExample } from './grammar';
+import { parseJapanese, type Topic, type GrammarExample } from './grammar';
 
 export const Furigana = createContext(false);
 
@@ -8,6 +8,10 @@ function Japanese({ parts }: { parts: GrammarExample['before'] }) {
   return <>{parts.map(({ base, reading }, i) => enabled && reading
     ? <ruby key={i}>{base}<rt>{reading}</rt></ruby>
     : base)}</>;
+}
+
+export function JapaneseText({ children }: { children: string }) {
+  return <span className="jp" lang="ja"><Japanese parts={parseJapanese(children)} /></span>;
 }
 
 export function Example({ example }: { example: GrammarExample }) {
