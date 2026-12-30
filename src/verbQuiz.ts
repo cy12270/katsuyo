@@ -3,8 +3,14 @@ import { VERBS, SENTENCE_QUESTIONS, CONJUGATION_INFOS } from './data';
 import { conjugate } from './conjugationEngine';
 import type { QuizQuestion } from './types';
 import { shuffle } from './shuffle';
+import { toHiragana } from 'wanakana';
 
 export type VerbMode = 'standard' | 'sentence' | 'review';
+
+export function verbInput(text: string) {
+  // The library displays long o as ō. Accept both kakō and kakou as かこう.
+  return toHiragana(text.normalize().replace(/ō/gi, 'ou'), { IMEMode: true });
+}
 
 export function verbQuiz(mode: VerbMode, limit = 10): QuizQuestion[] {
   const items = mode === 'sentence'
@@ -21,11 +27,11 @@ export function verbQuiz(mode: VerbMode, limit = 10): QuizQuestion[] {
       id: sentence?.id ?? getSRSKey(verb.id, type),
       verb,
       conjugationType: type,
-      prompt: sentence?.contextHint ?? form.name,
+      prompt: form.name,
       correctKanji: answer.kanji,
       correctHiragana: answer.hiragana,
       correctRomaji: answer.romaji,
-      explanation: answer.explanation,
+      explanation: answer.explanation + ' ' + (sentence?.contextHint ?? form.jpDescription),
       options: [],
       isSentenceMode: !!sentence,
       sentencePreText: sentence?.preText,

@@ -6,7 +6,7 @@
     "preText": "私は明日、京都へ",
     "postText": "。",
     "translation": "I will go to Kyoto tomorrow.",
-    "contextHint": "to go (Polite Present)"
+    "contextHint": "明日 means “tomorrow”, so 行きます refers to a future trip."
   },
   {
     "id": "s_taberu_te_form",
@@ -15,7 +15,7 @@
     "preText": "朝ご飯を",
     "postText": "から、学校へ行きます。",
     "translation": "After eating breakfast, I will go to school.",
-    "contextHint": "to eat (Te-Form)"
+    "contextHint": "The て-form followed by から means “after”. Breakfast comes before going to school."
   },
   {
     "id": "s_nomu_polite_past",
@@ -24,16 +24,16 @@
     "preText": "昨日、喫茶店で美味しいコーヒーを",
     "postText": "。",
     "translation": "Yesterday, I drank delicious coffee at a cafe.",
-    "contextHint": "to drink (Polite Past)"
+    "contextHint": "昨日 means “yesterday”. The speaker uses ました to describe the past action politely."
   },
   {
     "id": "s_miru_potential",
     "verbId": "miru",
     "conjugationType": "potential",
-    "preText": "ここから綺麗な富士山が",
+    "preText": "この映画はネットで",
     "postText": "。",
-    "translation": "You can see beautiful Mt. Fuji from here.",
-    "contextHint": "to see (Potential)"
+    "translation": "You can watch this film online.",
+    "contextHint": "見られる means the film is available to watch. The potential form expresses an opportunity here."
   },
   {
     "id": "s_kuru_polite_present",
@@ -42,7 +42,7 @@
     "preText": "友達が私の家に",
     "postText": "。",
     "translation": "My friend is coming to my house.",
-    "contextHint": "to come (Polite Present)"
+    "contextHint": "来ます describes a planned visit. The polite non-past can refer to a future event."
   },
   {
     "id": "s_suru_volitional",
@@ -51,7 +51,7 @@
     "preText": "一緒に日本語を勉強",
     "postText": "！",
     "translation": "Let's study Japanese together!",
-    "contextHint": "to do (Volitional / Let's do)"
+    "contextHint": "一緒に means “together”. The speaker uses 勉強しよう to invite a friend to study."
   },
   {
     "id": "s_hanasu_plain_negative",
@@ -60,7 +60,7 @@
     "preText": "彼は英語を全く",
     "postText": "。",
     "translation": "He does not speak English at all.",
-    "contextHint": "to speak (Plain Negative)"
+    "contextHint": "全く with a negative verb means “not at all”."
   },
   {
     "id": "s_kaeru_te_form",
@@ -69,7 +69,7 @@
     "preText": "早く家に",
     "postText": "、宿題をします。",
     "translation": "I will return home early and do my homework.",
-    "contextHint": "to return home (Te-Form)"
+    "contextHint": "The て-form links two actions in order. The speaker goes home first and then does homework."
   },
   {
     "id": "s_kaku_plain_past",
@@ -78,7 +78,7 @@
     "preText": "昨日、先生に手紙を",
     "postText": "。",
     "translation": "Yesterday, I wrote a letter to the teacher.",
-    "contextHint": "to write (Plain Past)"
+    "contextHint": "昨日 places the action in the past. 書いた is the casual way to say “wrote”."
   },
   {
     "id": "s_akeru_te_form",
@@ -87,7 +87,7 @@
     "preText": "窓を",
     "postText": "ください。",
     "translation": "Please open the window.",
-    "contextHint": "to open (Te-Form)"
+    "contextHint": "Adding ください to 開けて turns it into a polite request to open the window."
   },
   {
     "id": "s_kau_polite_past",
@@ -96,7 +96,7 @@
     "preText": "新しい靴を",
     "postText": "。",
     "translation": "I bought new shoes.",
-    "contextHint": "to buy (Polite Past)"
+    "contextHint": "The purchase is complete. 買いました is the polite way to say “bought”."
   },
   {
     "id": "s_matsu_te_form",
@@ -105,6 +105,6 @@
     "preText": "少々",
     "postText": "ください。",
     "translation": "Please wait a moment.",
-    "contextHint": "to wait (Te-Form)"
+    "contextHint": "待ってください means “please wait”. 少々 tells the listener the wait will be brief."
   }
 ]

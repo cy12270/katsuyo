@@ -4,43 +4,43 @@
       "kanji": "行きます",
       "hiragana": "いきます",
       "romaji": "ikimasu",
-      "explanation": "行く (iku) conjugates with an i-sound shift: く (ku) turns into き (ki), then add ます (masu)."
+      "explanation": "Change the final く in 行く to き, then add ます to make 行きます."
     },
     "polite_past": {
       "kanji": "行きました",
       "hiragana": "いきました",
       "romaji": "ikimashita",
-      "explanation": "行く (iku) polite past format is 行きました (ikimashita)."
+      "explanation": "Change the final く in 行く to き, then add ました to make 行きました."
     },
     "plain_negative": {
       "kanji": "行かない",
       "hiragana": "いかない",
       "romaji": "ikanai",
-      "explanation": "行く (iku) negative form shifts ending tone く (ku) to column-A か (ka), adding ない (nai)."
+      "explanation": "Change the final く in 行く to か, then add ない to make 行かない."
     },
     "te_form": {
       "kanji": "行って",
       "hiragana": "いって",
       "romaji": "itte",
-      "explanation": "IRREGULAR EXCEPTION: Although 行く ends in く (ku), it conjugates like a tsu/u/ru verb for Te-form, becoming 行っ (itt) + て (te) -> 行って (itte) instead of \"iite\"."
+      "explanation": "行く is an exception. Most Godan verbs ending in く take いて, but 行く takes って to make 行って."
     },
     "plain_past": {
       "kanji": "行った",
       "hiragana": "いった",
       "romaji": "itta",
-      "explanation": "IRREGULAR EXCEPTION: Similar to Te-form, the casual past form of 行く (iku) is 行った (itta) instead of \"iita\"."
+      "explanation": "行く is an exception. Keep the small っ from 行って and change て to た to get 行った."
     },
     "potential": {
       "kanji": "行ける",
       "hiragana": "いける",
       "romaji": "ikeru",
-      "explanation": "行く (iku) potential form shifts the dictionary ending く (ku) to matching column-E け (ke), adding る (ru)."
+      "explanation": "Change the final く in 行く to け, then add る to make 行ける."
     },
     "volitional": {
       "kanji": "行こう",
       "hiragana": "いこう",
       "romaji": "ikō",
-      "explanation": "行く (iku) volitional suggestion form shifts dictionary く (ku) to column-O こ (ko), adding う (u)."
+      "explanation": "Change the final く in 行く to こ, then add う to make 行こう."
     }
   },
   "suru": {
@@ -48,43 +48,43 @@
       "kanji": "します",
       "hiragana": "します",
       "romaji": "shimasu",
-      "explanation": "する (suru) is a highly irregular verb. Its polite non-past (Masu-form) becomes します (shimasu)."
+      "explanation": "する is irregular. Use the stem し and add ます to make します."
     },
     "polite_past": {
       "kanji": "しました",
       "hiragana": "しました",
       "romaji": "shimashita",
-      "explanation": "する (suru) past polite form (Mashita-form) is しました (shimashita)."
+      "explanation": "する is irregular. Use the stem し and add ました to make しました."
     },
     "plain_negative": {
       "kanji": "しない",
       "hiragana": "しない",
       "romaji": "shinai",
-      "explanation": "する (suru) has an irregular plain negative form, which is しない (shinai)."
+      "explanation": "する is irregular. Use the stem し and add ない to make しない."
     },
     "te_form": {
       "kanji": "して",
       "hiragana": "して",
       "romaji": "shite",
-      "explanation": "する (suru) irregular Te-form is して (shite), used for requests or connecting sentences."
+      "explanation": "する is irregular. Use the stem し and add て to make して."
     },
     "plain_past": {
       "kanji": "した",
       "hiragana": "した",
       "romaji": "shita",
-      "explanation": "する (suru) casual past (Ta-form) is した (shita)."
+      "explanation": "する is irregular. Use the stem し and add た to make した."
     },
     "potential": {
       "kanji": "できる",
       "hiragana": "できる",
       "romaji": "dekiru",
-      "explanation": "The potential form (expressing capacity) of する is completely irregular: できる (dekiru, to be able to do)."
+      "explanation": "する has the irregular potential form できる. For example, 勉強する becomes 勉強できる (“can study”)."
     },
     "volitional": {
       "kanji": "しよう",
       "hiragana": "しよう",
       "romaji": "shiyō",
-      "explanation": "The volitional form (\"let's do\") of する is しよう (shiyō)."
+      "explanation": "する is irregular. Use the stem し and add よう to make しよう."
     }
   },
   "kuru": {
@@ -92,43 +92,43 @@
       "kanji": "来ます",
       "hiragana": "きます",
       "romaji": "kimasu",
-      "explanation": "来る/くる (kuru) is irregular. In polite present form, the vowel of the stem shifts from \"ku\" to \"ki\", becoming 来ます (kimasu, きます)."
+      "explanation": "来る is irregular. Read 来 as き here and add ます to make 来ます (きます)."
     },
     "polite_past": {
       "kanji": "来ました",
       "hiragana": "きました",
       "romaji": "kimashita",
-      "explanation": "来る/くる (kuru) past polite form shifts vowel to \"ki\", becoming 来ました (kimashita, きました)."
+      "explanation": "来る is irregular. Read 来 as き here and add ました to make 来ました (きました)."
     },
     "plain_negative": {
       "kanji": "来ない",
       "hiragana": "こない",
       "romaji": "konai",
-      "explanation": "来る/くる (kuru) plain negative shifts vowel to \"ko\", becoming 来ない (konai, こない)."
+      "explanation": "来る is irregular. Read 来 as こ here and add ない to make 来ない (こない)."
     },
     "te_form": {
       "kanji": "来て",
       "hiragana": "きて",
       "romaji": "kite",
-      "explanation": "来る/くる (kuru) Te-form shifts vowel to \"ki\", becoming 来て (kite, きて)."
+      "explanation": "来る is irregular. Read 来 as き here and add て to make 来て (きて)."
     },
     "plain_past": {
       "kanji": "来た",
       "hiragana": "きた",
       "romaji": "kita",
-      "explanation": "来る/くる (kuru) plain past shifts vowel to \"ki\", becoming 来た (kita, きた)."
+      "explanation": "来る is irregular. Read 来 as き here and add た to make 来た (きた)."
     },
     "potential": {
       "kanji": "来られる",
       "hiragana": "こられる",
       "romaji": "korareru",
-      "explanation": "The potential form (\"can come\") of 来る is 来られる (korareru, こられる)."
+      "explanation": "来る is irregular. Read 来 as こ here and add られる to make 来られる (こられる)."
     },
     "volitional": {
       "kanji": "来よう",
       "hiragana": "こよう",
       "romaji": "koyō",
-      "explanation": "The volitional form (\"let's come\") of 来る is 来よう (koyō, こよう)."
+      "explanation": "来る is irregular. Read 来 as こ here and add よう to make 来よう (こよう)."
     }
   }
 }

@@ -8,7 +8,7 @@ import { Furigana, Note } from './src/GrammarNote';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { grammarQuiz, topics, levels, pairs, topicById, readBookmarks } from './src/grammar';
-import { verbQuiz } from './src/verbQuiz';
+import { verbInput, verbQuiz } from './src/verbQuiz';
 import { VERBS, SENTENCE_QUESTIONS, CONJUGATION_INFOS } from './src/data';
 import { conjugate } from './src/conjugationEngine';
 
@@ -30,6 +30,62 @@ test('sentences reference known verbs and every form has a kana reading', () => 
       assert.ok(form.kanji && form.romaji && form.explanation);
     }
   }
+});
+
+test('each conjugation explains its own answer and accepts its displayed romaji', () => {
+  for (const verb of VERBS) {
+    for (const { type } of CONJUGATION_INFOS) {
+      const form = conjugate(verb, type);
+      assert.ok(form.explanation.includes(form.kanji), form.explanation);
+      assert.doesNotMatch(form.explanation, /[{}]/);
+      const typed = [...form.romaji].reduce((text, key) => verbInput(text + key), '');
+      assert.equal(typed, form.hiragana, form.romaji);
+      assert.equal(verbInput(form.romaji.replace('ō', 'ou')), form.hiragana, form.romaji);
+    }
+  }
+  assert.equal(verbInput('KAKŌ'), 'かこう');
+  assert.equal(verbInput('書こう'), '書こう');
+  assert.notEqual(verbInput('kakoō'), 'かこう');
+});
+
+test('て-form, plain past and volitional cover every Godan ending and the exceptions', () => {
+  const examples = [
+    ['買う', '買って', '買った', 'kaō'],
+    ['待つ', '待って', '待った', 'matō'],
+    ['帰る', '帰って', '帰った', 'kaerō'],
+    ['飲む', '飲んで', '飲んだ', 'nomō'],
+    ['遊ぶ', '遊んで', '遊んだ', 'asobō'],
+    ['死ぬ', '死んで', '死んだ', 'shinō'],
+    ['書く', '書いて', '書いた', 'kakō'],
+    ['泳ぐ', '泳いで', '泳いだ', 'oyogō'],
+    ['話す', '話して', '話した', 'hanasō'],
+    ['行く', '行って', '行った', 'ikō'],
+    ['食べる', '食べて', '食べた', 'tabeyō'],
+    ['する', 'して', 'した', 'shiyō'],
+    ['来る', '来て', '来た', 'koyō'],
+  ];
+  for (const [dictionary, te, past, volitional] of examples) {
+    const verb = VERBS.find(v => v.kanji === dictionary)!;
+    assert.equal(conjugate(verb, 'te_form').kanji, te);
+    const answer = conjugate(verb, 'plain_past');
+    assert.equal(answer.kanji, past);
+    assert.doesNotMatch(answer.explanation, /かった/);
+    assert.equal(conjugate(verb, 'volitional').romaji, volitional);
+  }
+});
+
+test('sentence quizzes explain the context only in feedback and keep existing review keys', () => {
+  const questions = verbQuiz('sentence', SENTENCE_QUESTIONS.length);
+  for (const sentence of SENTENCE_QUESTIONS) {
+    const q = questions.find(item => item.id === sentence.id)!;
+    assert.ok(q.explanation.includes(sentence.contextHint));
+    assert.ok(!q.prompt.includes(sentence.contextHint));
+  }
+  const trip = questions.find(q => q.id === 's_iku_polite_present')!;
+  assert.equal(getSRSKey(trip.verb.id, trip.conjugationType), 'iku_polite_present');
+  assert.match(trip.prompt, /Non-past/);
+  assert.match(trip.explanation, /明日.*future/);
+  assert.equal(trip.correctKanji, '行きます');
 });
 
 test('every note generates four distinct choices without access to verb storage', () => {

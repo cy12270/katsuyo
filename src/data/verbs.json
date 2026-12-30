@@ -14,7 +14,7 @@
     "romaji": "iku",
     "meaning": "to go",
     "group": "Godan",
-    "notes": "Irregular Te/Ta form shifts from standard -ku endings."
+    "notes": "行く follows the regular Godan pattern except in the て-form (行って) and plain past (行った)."
   },
   {
     "id": "nomu",
@@ -71,7 +71,7 @@
     "romaji": "kaeru",
     "meaning": "to return home",
     "group": "Godan",
-    "notes": "Often mistaken for an Ichidan (Ru) verb, but conjugates strictly as a Godan (U) verb."
+    "notes": "帰る is a Godan verb even though it ends in える. Its て-form is 帰って."
   },
   {
     "id": "shinu",

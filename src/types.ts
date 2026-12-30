@@ -19,7 +19,7 @@ export type ConjugationType =
 
 export interface ConjugationInfo {
   type: ConjugationType;
-  name: string; // e.g. "Polite Present"
+  name: string; // e.g. "Polite Non-past (Present/Future)"
   furigana: string; // e.g. ます形
   romajiLabel: string; // e.g. Masu Form
   jpDescription: string; // e.g. Polite non-past statement format (~masu).
@@ -41,7 +41,7 @@ export interface QuizQuestion {
   id: string;
   verb: Verb;
   conjugationType: ConjugationType;
-  prompt: string; // e.g. "Conjugate 食べる (to eat) to Polite Present (Masu Form)"
+  prompt: string; // The requested form, shown before answering.
   correctKanji: string;
   correctHiragana: string;
   correctRomaji: string;
@@ -71,5 +71,5 @@ export interface SentenceQuestion {
   preText: string;
   postText: string;
   translation: string;
-  contextHint: string;
+  contextHint: string; // Explains the form in this sentence after submission.
 }

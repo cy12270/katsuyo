@@ -1,9 +1,9 @@
 import { useState } from 'react';
-import { toKana, toRomaji } from 'wanakana';
+import { toRomaji } from 'wanakana';
 import { Keyboard, X } from 'lucide-react';
 import { Example, Note } from './GrammarNote';
 import { ProgressBar } from './Controls';
-import { CONJUGATION_INFOS } from './data';
+import { verbInput } from './verbQuiz';
 import grid from './data/hiragana.json';
 import type { grammarQuiz } from './grammar';
 import type { QuizQuestion } from './types';
@@ -16,7 +16,6 @@ function VerbPrompt({ question: q, keyboard, answered, submit }: {
 }) {
   const [text, setText] = useState('');
   const [show, setShow] = useState(keyboard);
-  const form = CONJUGATION_INFOS.find(c => c.type === q.conjugationType)!;
   function check() {
     const value = text.trim().toLowerCase();
     if (!value || answered) return;
@@ -29,13 +28,13 @@ function VerbPrompt({ question: q, keyboard, answered, submit }: {
       <p lang="ja" className="jp text-2xl leading-relaxed">{q.sentencePreText}<mark>{answered ? q.correctKanji : text || '＿＿'}</mark>{q.sentencePostText}</p>
       <p>{q.sentenceTranslation}</p>
     </>}
-    <h2><span className="jp" lang="ja">{q.verb.kanji}</span> ({q.verb.meaning}) → {form.name}</h2>
+    <h2><span className="jp" lang="ja">{q.verb.kanji}</span> ({q.verb.meaning}) → {q.prompt}</h2>
     <form className="space-y-4" onSubmit={event => { event.preventDefault(); check(); }}>
       <div className="flex gap-2">
         <input autoFocus className="jp text-xl min-w-0 flex-1 border border-stone-300 rounded-xl p-3"
           aria-label="Your answer" placeholder="Romaji or kana" value={text} disabled={answered}
           autoCapitalize="none" autoComplete="off" spellCheck={false}
-          onChange={event => setText(toKana(event.target.value, { IMEMode: true }))} />
+          onChange={event => setText(verbInput(event.target.value))} />
         <button type="button" className="chip" aria-label="Kana keyboard" aria-expanded={show}
           disabled={answered} onClick={() => setShow(!show)}><Keyboard /></button>
       </div>
