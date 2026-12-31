@@ -78,7 +78,8 @@ export function Practice({ settings, start, pool }: Actions) {
         detail={available ? 'Type the requested verb form. Reviews come first.' : 'All caught up. Come back when a form is due.'} />
       <StudyCard title="Sentences" icon={MessageSquareText} detail={'Fill in the missing verb in context. ' + SENTENCE_QUESTIONS.length + ' available.'} action={() => start('sentence')} />
     </div>
-    <p>Romaji converts to kana as you type. For a specific grammar topic, <a className="link" href="#learn">filter the notes</a>.</p>
+    <p>Rōmaji converts to kana as you type. Both <strong>kakō</strong> and <strong>kakou</strong> give かこう.
+      For a specific grammar topic, <a className="link" href="#learn">filter the notes</a>.</p>
   </section>;
 }
 

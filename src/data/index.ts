@@ -2,6 +2,7 @@
 import conjugations from './conjugations.json';
 import sentences from './sentences.json';
 import rules from './rules.json';
+import { displayRomaji } from '../romaji';
 import type { Verb, ConjugationInfo, SentenceQuestion, ConjugationType } from '../types';
 
 function isGroup(value: string): value is Verb['group'] {
@@ -17,7 +18,9 @@ function checkedType(value: string): ConjugationType {
 
 export const VERBS: Verb[] = verbs.map(verb => {
   if (!isGroup(verb.group)) throw new Error('Unknown verb group: ' + verb.group);
-  return { ...verb, group: verb.group };
+  // The final う in a verb like 思う (omou) is a separate ending.
+  const romaji = displayRomaji(verb.hiragana.slice(0, -1)) + displayRomaji(verb.hiragana.slice(-1));
+  return { ...verb, group: verb.group, romaji };
 });
 
 export const CONJUGATION_INFOS: ConjugationInfo[] = conjugations.map(info => ({

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { toKana, toRomaji } from 'wanakana';
+import { matchesAnswer, quizInput } from './romaji';
 import { Keyboard, X } from 'lucide-react';
 import { Example, Note } from './GrammarNote';
 import { ProgressBar } from './Controls';
@@ -18,9 +18,8 @@ function VerbPrompt({ question: q, keyboard, answered, submit }: {
   const [show, setShow] = useState(keyboard);
   const form = CONJUGATION_INFOS.find(c => c.type === q.conjugationType)!;
   function check() {
-    const value = text.trim().toLowerCase();
-    if (!value || answered) return;
-    const correct = value === q.correctKanji || value === q.correctHiragana || toRomaji(value) === q.correctRomaji;
+    if (!text.trim() || answered) return;
+    const correct = matchesAnswer(text, q.correctKanji, q.correctHiragana);
     updateSRSProgress(q.verb.id, q.conjugationType, correct);
     submit(correct);
   }
@@ -33,12 +32,13 @@ function VerbPrompt({ question: q, keyboard, answered, submit }: {
     <form className="space-y-4" onSubmit={event => { event.preventDefault(); check(); }}>
       <div className="flex gap-2">
         <input autoFocus className="jp text-xl min-w-0 flex-1 border border-stone-300 rounded-xl p-3"
-          aria-label="Your answer" placeholder="Romaji or kana" value={text} disabled={answered}
+          aria-label="Your answer" placeholder="Rōmaji or kana" value={text} disabled={answered}
           autoCapitalize="none" autoComplete="off" spellCheck={false}
-          onChange={event => setText(toKana(event.target.value, { IMEMode: true }))} />
+          onChange={event => setText(quizInput(event.target.value, q.correctHiragana))} />
         <button type="button" className="chip" aria-label="Kana keyboard" aria-expanded={show}
           disabled={answered} onClick={() => setShow(!show)}><Keyboard /></button>
       </div>
+      {!answered && <p className="text-sm text-slate-600">For long vowels, type a macron or the kana spelling, such as ō or ou for おう.</p>}
       {!answered && show && <div className="grid grid-cols-10 gap-0.5 sm:gap-1" lang="ja">
         {grid.flat().map((char, i) => char
           ? <button key={i} type="button" className="rounded bg-stone-100 hover:bg-teal-100 py-2"

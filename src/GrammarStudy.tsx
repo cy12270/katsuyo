@@ -2,12 +2,14 @@ import { useState } from 'react';
 import { Bookmark, ChevronRight } from 'lucide-react';
 import { CONJUGATION_INFOS, VERBS } from './data';
 import { conjugate } from './conjugationEngine';
+import { keyboardRomaji } from './romaji';
 import { levels, topics, pairs, topicById, readBookmarks, type Level, type Topic } from './grammar';
 import { Picker, SearchField } from './Controls';
 import { Note } from './GrammarNote';
 
 function matches(query: string, ...fields: string[]) {
-  return fields.some(field => field.toLowerCase().includes(query.trim().toLowerCase()));
+  const term = query.trim().normalize().toLowerCase();
+  return fields.some(field => field.toLowerCase().includes(term));
 }
 
 interface LibraryProps {
@@ -130,17 +132,24 @@ function GrammarLibrary({ initial, start, route, furigana, toggleFurigana }: Lib
   </>;
 }
 
+const verbEntries = VERBS.map(verb => {
+  const forms = CONJUGATION_INFOS.map(({ name, type }) => ({ name, type, ...conjugate(verb, type) }));
+  const fields = [verb.meaning, ...[verb, ...forms].flatMap(form =>
+    [form.kanji, form.hiragana, form.romaji, keyboardRomaji(form.hiragana)])];
+  return { verb, forms, fields };
+});
+
 function VerbLibrary() {
   const [group, setGroup] = useState<string>('All');
   const [query, setQuery] = useState('');
-  const verbs = VERBS.filter(v => (group === 'All' || v.group === group) &&
-    matches(query, v.kanji, v.hiragana, v.romaji, v.meaning));
+  const verbs = verbEntries.filter(({ verb, fields }) =>
+    (group === 'All' || verb.group === group) && matches(query, ...fields));
 
   return <>
-    <SearchField label="Search verbs in Japanese, romaji or English" value={query} onChange={setQuery} />
+    <SearchField label="Search verbs and forms in Japanese, rōmaji or English" value={query} onChange={setQuery} />
     <Picker<string> label="Verb group" options={['All', 'Godan', 'Ichidan', 'Irregular']} value={group} onChange={setGroup} />
-    <p>{verbs.length} verbs · Select a verb to see its forms</p>
-    {verbs.map(v => <details className="panel" key={v.id}>
+    <p>{verbs.length} {verbs.length === 1 ? 'verb' : 'verbs'} · Select a verb to see its forms</p>
+    {verbs.map(({ verb: v, forms }) => <details className="panel" key={v.id}>
       <summary className="cursor-pointer">
         <strong className="jp text-xl" lang="ja">{v.kanji}</strong>
         <span className="jp mx-2" lang="ja">{v.hiragana}</span>
@@ -148,14 +157,11 @@ function VerbLibrary() {
       </summary>
       {v.notes && <p className="mt-3">{v.notes}</p>}
       <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3 mt-4">
-        {CONJUGATION_INFOS.map(form => {
-          const answer = conjugate(v, form.type);
-          return <div key={form.type} className="bg-stone-50 p-3 rounded-lg">
-            <p className="text-sm">{form.name}</p>
-            <strong className="jp text-xl" lang="ja">{answer.kanji}</strong>
-            <p className="text-slate-600"><span className="jp" lang="ja">{answer.hiragana}</span> · {answer.romaji}</p>
-          </div>;
-        })}
+        {forms.map(form => <div key={form.type} className="bg-stone-50 p-3 rounded-lg">
+          <p className="text-sm">{form.name}</p>
+          <strong className="jp text-xl" lang="ja">{form.kanji}</strong>
+          <p className="text-slate-600"><span className="jp" lang="ja">{form.hiragana}</span> · {form.romaji}</p>
+        </div>)}
       </div>
     </details>)}
   </>;

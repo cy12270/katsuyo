@@ -34,6 +34,21 @@ Open the local URL printed by Vite. Run `npm test` for the study logic, `npm run
 
 Navigation uses URL fragments so links work on static hosting. Quiz sessions are temporary. Leaving a quiz discards the unfinished score. Submitted verb answers update the review schedule immediately. Settings, totals and scheduling data stay in local storage on this device.
 
+## Long vowels in rōmaji
+
+The verb library and quiz feedback show long vowels with macrons. In quizzes and verb search, use either the displayed spelling or the spelling you would type on a kana keyboard. For example, both `kakō` and `kakou` give かこう. Keep the vowel length when typing.
+
+| Kana | Display | Keyboard |
+| --- | --- | --- |
+| おかあさん | okāsan | okaasan |
+| おにいさん | oniisan | oniisan |
+| くうき | kūki | kuuki |
+| おねえさん | onēsan | oneesan |
+| せんせい | sensei | sensei |
+| おおきい | ōkii | ookii |
+| とうきょう | tōkyō | toukyou |
+| コーヒー | kōhī | ko-hi- |
+
 ## Phase 2 · Grammar learning
 
 Open **Learn → Grammar** to explore 80 grammar guides across N5–N1. Each guide includes the formation, meaning, a usage note and two translated examples. Search includes both sentences, their readings, English translations and usage notes.
