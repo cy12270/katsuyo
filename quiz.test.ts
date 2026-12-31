@@ -4,10 +4,12 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { Quiz } from './src/Quiz';
 import { Learn } from './src/GrammarStudy';
+import { chant, godanVerbs, memoryRound, vowels, vowelStep } from './src/memoryPractice';
+import { ConjugationFlow } from './src/ConjugationGuide';
 import { Furigana, Note } from './src/GrammarNote';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { grammarQuiz, topics, levels, pairs, topicById, readBookmarks } from './src/grammar';
+import { grammarQuiz, parseExample, topics, levels, pairs, topicById, readBookmarks } from './src/grammar';
 import { verbQuiz } from './src/verbQuiz';
 import { VERBS, SENTENCE_QUESTIONS, CONJUGATION_INFOS } from './src/data';
 import { conjugate } from './src/conjugationEngine';
@@ -63,7 +65,7 @@ test('volitional forms use a single long ō in the library and quizzes', () => {
     taberu: 'tabeyō', miru: 'miyō', akeru: 'akeyō', okiru: 'okiyō', suru: 'shiyō', kuru: 'koyō',
   };
   const library = renderToStaticMarkup(createElement(Learn, {
-    verbs: true, route: 'verbs', initial: 'N5', start: () => {}, toggleFurigana: () => {}, furigana: false,
+    verbs: true, route: 'verbs', initial: 'N5', start: () => {}, practiseForm: () => {}, toggleFurigana: () => {}, furigana: false,
   }));
   for (const [id, spelling] of Object.entries(expected)) {
     assert.equal(conjugate(VERBS.find(v => v.id === id)!, 'volitional').romaji, spelling);
@@ -98,6 +100,120 @@ test('quiz inputs preserve length and spelling', () => {
   assert.ok(!matchesAnswer('sensē', '先生', 'せんせい'));
   assert.ok(!matchesAnswer('obasan', 'お婆さん', 'おばあさん'));
   assert.ok(!matchesAnswer('obāsan', '叔母さん', 'おばさん'));
+});
+
+test('Learn shows the conjugation guide with all groups and translated form lessons', () => {
+  const html = renderToStaticMarkup(createElement(Furigana.Provider, { value: true },
+    createElement(Learn, {
+      verbs: false, route: 'learn/conjugation', initial: 'N5', start: () => {}, practiseForm: () => {},
+      toggleFurigana: () => {}, furigana: true,
+    })));
+  assert.match(html, /href="#learn\/conjugation" aria-current="page"/);
+  assert.match(html, /<ruby>/);
+  for (const label of ['Target form', 'Practise this form', 'Godan example', 'Ichidan example', 'Irregular', 'shimasu', 'kimasu']) {
+    assert.ok(html.includes(label), label);
+  }
+  for (const form of CONJUGATION_INFOS) {
+    assert.ok(html.includes(form.name) && form.jpDescription && form.translation);
+    const example = parseExample({ id: form.type, text: form.example, translation: form.translation });
+    assert.doesNotMatch(example.kana, /[\p{Script=Han}{}]/u);
+    const focus = example.focus.map(s => s.base).join('');
+    assert.ok(VERBS.some(verb => conjugate(verb, form.type).kanji === focus), focus);
+  }
+});
+
+test('form practice uses only the selected form, without repeats, up to the quiz limit', () => {
+  for (const { type, name } of CONJUGATION_INFOS) {
+    for (const limit of [5, 50]) {
+      const questions = verbQuiz({ form: type }, limit);
+      assert.equal(questions.length, Math.min(limit, VERBS.length));
+      assert.equal(new Set(questions.map(q => q.verb.id)).size, questions.length);
+      for (const q of questions) {
+        assert.equal(q.conjugationType, type);
+        assert.equal(q.id, getSRSKey(q.verb.id, type));
+        assert.equal(q.prompt, name);
+        assert.equal(q.isSentenceMode, false);
+        assert.equal(q.correctHiragana, conjugate(q.verb, type).hiragana);
+      }
+    }
+  }
+});
+
+test('diagram matches every conjugation and highlights exactly one Godan pattern', () => {
+  for (const verb of VERBS) {
+    for (const { type } of CONJUGATION_INFOS) {
+      const html = renderToStaticMarkup(createElement(ConjugationFlow, { verb, type }));
+      const text = html.replace(/<[^>]*>/g, '');
+      const form = conjugate(verb, type);
+      assert.ok(text.includes(verb.kanji + verb.romaji), verb.id);
+      assert.ok(text.includes(form.kanji + form.romaji), form.kanji);
+      assert.doesNotMatch(text, /undefined/);
+      if (verb.group !== 'Godan') continue;
+      const selected = [...html.matchAll(/<li aria-current="true"[^>]*>(.*?)<\/li>/g)];
+      assert.equal(selected.length, 1, form.kanji);
+      const pattern = selected[0][1].replace(/<[^>]*>/g, '');
+      const suffix = form.kanji.slice(verb.kanji.length - 1);
+      if (type === 'te_form' || type === 'plain_past') {
+        assert.ok(pattern.endsWith('→ ' + (verb.id === 'iku' ? form.kanji : suffix)), pattern);
+      } else {
+        assert.ok(pattern.startsWith(suffix[0]), pattern);
+      }
+    }
+  }
+});
+
+test('each memorisation activity is reachable from Learn', () => {
+  for (const [suffix, title] of [
+    ['', 'Godan vowel chart'], ['/chant', 'て-form memory chant'],
+    ['/ladder', 'Conjugation ladder'], ['/challenges', 'Which group'],
+    ['/challenges/vowels', 'Which kana'],
+  ]) {
+    const html = renderToStaticMarkup(createElement(Learn, {
+      verbs: false, route: 'learn/memorisation' + suffix, initial: 'N5', keyboard: true,
+      start: () => {}, practiseForm: () => {}, toggleFurigana: () => {}, furigana: false,
+    }));
+    assert.ok(html.includes('href="#learn/memorisation" aria-current="page"'));
+    assert.ok(html.includes(title), title);
+    if (suffix === '/ladder') {
+      assert.ok(html.includes('Backspace') && html.includes('Reveal answer'));
+      for (const form of CONJUGATION_INFOS) assert.ok(html.includes(form.name));
+    }
+  }
+});
+
+test('Godan chart and chant cover all endings and the 行く exception', () => {
+  assert.deepEqual(chant.map(row => row.cue + '→' + row.answer), [
+    'う・つ・る→って', 'む・ぶ・ぬ→んで', 'く→いて', 'ぐ→いで', 'す→して', '行く→って',
+  ]);
+  for (const verb of godanVerbs) {
+    const steps = vowels.map(v => vowelStep(verb, v));
+    assert.equal(new Set(steps.map(s => s.kana)).size, 5);
+    assert.equal(steps[2].result.kanji, verb.kanji);
+    for (const step of steps) {
+      assert.equal(step.result.kanji, verb.kanji.slice(0, -1) + step.kana + step.suffix);
+      assert.ok(step.gloss);
+    }
+    const line = chant.find(l => verb.id === 'iku' ? l.cue === '行く' : l.cue.includes(verb.hiragana.slice(-1)))!;
+    assert.equal(verb.kanji.slice(0, -1) + line.answer, conjugate(verb, 'te_form').kanji);
+    assert.ok(line.spoken.includes(line.form.hiragana));
+  }
+});
+
+test('memory rounds have distinct cues, one correct choice and meaningful feedback', () => {
+  for (const mode of ['Chant recall', 'Vowel shifts', 'Reverse conjugation', 'Verb groups'] as const) {
+    const cards = memoryRound(mode);
+    assert.equal(cards.length, mode === 'Chant recall' ? chant.length : 5);
+    assert.equal(new Set(cards.map(c => c.cue)).size, cards.length);
+    for (const c of cards) {
+      assert.ok(c.prompt && c.feedback && c.answer);
+      assert.equal(c.options.length, new Set(c.options).size);
+      assert.ok(c.options.includes(c.answer));
+      if (mode === 'Reverse conjugation') {
+        const verb = VERBS.find(v => v.kanji === c.answer)!;
+        assert.ok(CONJUGATION_INFOS.some(f => conjugate(verb, f.type).hiragana === c.cue));
+      }
+    }
+  }
 });
 
 test('every note generates four distinct choices without access to verb storage', () => {
@@ -221,7 +337,7 @@ test('comparison links show both guides and the quiz renders one question per se
   const selection = ids.map(id => topicById.get(id)!);
   const html = renderToStaticMarkup(createElement(Learn, {
     verbs: false, route: 'learn/' + ids.join('/'), initial: 'N5',
-    start: () => {}, toggleFurigana: () => {}, furigana: false,
+    start: () => {}, practiseForm: () => {}, toggleFurigana: () => {}, furigana: false,
   }));
   assert.match(html, /Key difference/);
   assert.match(html, /Quiz both topics/);

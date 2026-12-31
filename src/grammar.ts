@@ -17,7 +17,7 @@ export function parseJapanese(text: string) {
   });
 }
 
-function parseExample({ id, text, translation }: { id: string; text: string; translation: string }) {
+export function parseExample({ id, text, translation }: { id: string; text: string; translation: string }) {
   const [before, focus, after] = text.split(/[\[\]]/).map(parseJapanese);
   const segments = [...before, ...focus, ...after];
   const sentence = segments.map(s => s.base).join('');

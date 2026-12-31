@@ -100,14 +100,14 @@ export default function App() {
           <Trophy size={38} className="mx-auto text-teal-800" />
           <h1>Quiz complete</h1>
           <p className="text-xl">{summary.filter(Boolean).length} of {summary.length} correct</p>
-          <button className="primary" onClick={() => setSummary(undefined)}>Back to {page === 'home' ? 'home' : page}</button>
+          <button className="primary" onClick={() => setSummary(undefined)}>Back to {route === 'learn/conjugation' ? 'conjugation' : page}</button>
         </section>}
         <div hidden={busy || !!summary}>
           {empty && <p role="status">No questions available right now.</p>}
           {page === 'home' && <Home {...actions} />}
           {(page === 'learn' || page === 'verbs') &&
-            <Learn route={route} furigana={settings.furigana} toggleFurigana={() => change({ ...settings, furigana: !settings.furigana })}
-              verbs={page === 'verbs'} initial={settings.level} start={notes => start('grammar', notes)} />}
+            <Learn keyboard={settings.keyboard} route={route} furigana={settings.furigana} toggleFurigana={() => change({ ...settings, furigana: !settings.furigana })}
+              verbs={page === 'verbs'} practiseForm={form => start({ form })} initial={settings.level} start={notes => start('grammar', notes)} />}
           {page === 'practice' && <Practice {...actions} />}
           {page === 'review' && <Review {...actions} />}
           {page === 'progress' && <Progress {...actions} />}

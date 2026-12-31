@@ -1,0 +1,95 @@
+import { CONJUGATION_INFOS, VERBS } from './data';
+import { conjugate } from './conjugationEngine';
+import { godanPatterns, meaning, rows } from './verbPatterns';
+import { shuffle } from './shuffle';
+import type { Verb } from './types';
+
+export const godanVerbs = VERBS.filter(v => v.group === 'Godan');
+export const vowels = [
+  { letter: 'A', label: 'Negative', type: 'plain_negative' },
+  { letter: 'I', label: 'Polite', type: 'polite_present' },
+  { letter: 'U', label: 'Dictionary', type: null },
+  { letter: 'E', label: 'Potential', type: 'potential' },
+  { letter: 'O', label: 'Volitional', type: 'volitional' },
+] as const;
+
+export function vowelStep(verb: Verb, column: typeof vowels[number]) {
+  const end = verb.hiragana.slice(-1);
+  const result = column.type ? conjugate(verb, column.type) : verb;
+  const kana = result.hiragana[verb.hiragana.length - 1];
+  const suffix = result.hiragana.slice(verb.hiragana.length);
+  const gloss = column.type ? meaning(verb, column.type) : verb.meaning;
+  return { ...column, result, end, kana, suffix, gloss };
+}
+
+function chantLine(verb: Verb, cue: string) {
+  const form = conjugate(verb, 'te_form');
+  const answer = form.hiragana.slice(verb.hiragana.length - 1);
+  const spoken = verb.id === 'iku' ? 'いく、いって。'
+    : cue.replaceAll('・', '、') + '、' + answer + '。' + verb.hiragana + '、' + form.hiragana + '。';
+  return { cue, answer, verb, form, spoken };
+}
+
+export const chant = [...godanPatterns('te_form').values()].map(endings => {
+  const example = godanVerbs.find(v => v.id !== 'iku' && v.hiragana.endsWith(endings[0]))!;
+  return chantLine(example, endings.join('・'));
+});
+chant.push(chantLine(godanVerbs.find(v => v.id === 'iku')!, '行く'));
+
+export type Challenge = 'Verb groups' | 'Vowel shifts' | 'Reverse conjugation' | 'Chant recall';
+export type Card = {
+  prompt: string;
+  cue: string;
+  reading?: string;
+  options: string[];
+  answer: string;
+  feedback: string;
+};
+
+function choices(pool: string[], answer: string) {
+  return shuffle([answer, ...shuffle(pool.filter(choice => choice !== answer)).slice(0, 3)]);
+}
+
+export function memoryRound(mode: Challenge): Card[] {
+  if (mode === 'Chant recall') {
+    const endings = [...new Set(chant.map(line => line.answer))];
+    return shuffle(chant).map(({ cue, answer, verb, form }) => ({
+      prompt: 'Which て-form ending completes the chant?',
+      cue, answer, options: choices(endings, answer),
+      feedback: verb.kanji + ' → ' + form.kanji + ' · ' + form.romaji,
+    }));
+  }
+  if (mode === 'Vowel shifts') {
+    const targets = shuffle(vowels.filter(v => v.type));
+    return shuffle(godanVerbs).slice(0, 5).map((verb, i) => {
+      const step = vowelStep(verb, targets[i % targets.length]);
+      return {
+        prompt: 'Which kana comes before ' + step.suffix + ' in the ' + step.label.toLowerCase() + ' form?',
+        cue: verb.kanji, reading: verb.romaji, answer: step.kana,
+        options: [...rows[step.end]],
+        feedback: step.end + ' → ' + step.kana + ' + ' + step.suffix + ' · ' + step.result.kanji + ' (' + step.result.romaji + ')',
+      };
+    });
+  }
+  if (mode === 'Verb groups') {
+    const options = ['Godan', 'Ichidan', 'Irregular'];
+    const samples = options.map(group => shuffle(VERBS.filter(v => v.group === group))[0]);
+    const extra = shuffle(VERBS.filter(v => !samples.includes(v))).slice(0, 2);
+    return shuffle([...samples, ...extra]).map(verb => ({
+      prompt: 'Which group does this verb belong to?',
+      cue: verb.kanji, reading: verb.romaji, options, answer: verb.group,
+      feedback: verb.kanji + ' → ' + conjugate(verb, 'polite_present').kanji + ' · ' + verb.meaning,
+    }));
+  }
+  const forms = shuffle(CONJUGATION_INFOS);
+  return shuffle(VERBS).slice(0, 5).map((verb, i) => {
+    const form = forms[i];
+    const result = conjugate(verb, form.type);
+    return {
+      prompt: form.name + ' · Which dictionary form does this come from?',
+      cue: result.hiragana, reading: result.romaji, answer: verb.kanji,
+      options: choices(VERBS.map(v => v.kanji), verb.kanji),
+      feedback: verb.kanji + ' → ' + result.kanji + ' · ' + verb.meaning,
+    };
+  });
+}

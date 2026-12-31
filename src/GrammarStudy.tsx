@@ -6,6 +6,9 @@ import { keyboardRomaji } from './romaji';
 import { levels, topics, pairs, topicById, readBookmarks, type Level, type Topic } from './grammar';
 import { Picker, SearchField } from './Controls';
 import { Note } from './GrammarNote';
+import { Memorisation } from './Memorisation';
+import { ConjugationGuide } from './ConjugationGuide';
+import type { ConjugationType } from './types';
 
 function matches(query: string, ...fields: string[]) {
   const term = query.trim().normalize().toLowerCase();
@@ -167,13 +170,23 @@ function VerbLibrary() {
   </>;
 }
 
-export function Learn({ verbs, ...props }: LibraryProps & { verbs: boolean }) {
+export function Learn({ verbs, practiseForm, keyboard = false, ...props }: LibraryProps & {
+  verbs: boolean;
+  keyboard?: boolean;
+  practiseForm: (form: ConjugationType) => void;
+}) {
+  const [, section, ...activity] = props.route.split('/');
+  const memory = section === 'memorisation';
+  const diagram = props.route === 'learn/conjugation';
   return <section className="space-y-5">
     <h1>Learn</h1>
-    <div className="flex gap-6 border-b border-stone-200">
-      <a className="tab" href="#learn" aria-current={!verbs ? 'page' : undefined}>Grammar</a>
+    <div className="learn-tabs flex gap-x-6 border-b border-stone-200">
+      <a className="tab" href="#learn" aria-current={!verbs && !diagram && !memory ? 'page' : undefined}>Grammar</a>
       <a className="tab" href="#verbs" aria-current={verbs ? 'page' : undefined}>Verb library</a>
+      <a className="tab" href="#learn/conjugation" aria-current={diagram ? 'page' : undefined}>Conjugation</a>
+      <a className="tab" href="#learn/memorisation" aria-current={memory ? 'page' : undefined}>Memorisation</a>
     </div>
-    {verbs ? <VerbLibrary /> : <GrammarLibrary {...props} />}
+    {memory ? <Memorisation activity={activity.join('/')} keyboard={keyboard} />
+      : diagram ? <ConjugationGuide practiseForm={practiseForm} /> : verbs ? <VerbLibrary /> : <GrammarLibrary {...props} />}
   </section>;
 }

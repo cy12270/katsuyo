@@ -4,6 +4,7 @@
     "kanji": "書く",
     "hiragana": "かく",
     "meaning": "to write",
+    "pastMeaning": "wrote",
     "group": "Godan"
   },
   {
@@ -11,6 +12,7 @@
     "kanji": "行く",
     "hiragana": "いく",
     "meaning": "to go",
+    "pastMeaning": "went",
     "group": "Godan",
     "notes": "Irregular Te/Ta form shifts from standard -ku endings."
   },
@@ -19,6 +21,7 @@
     "kanji": "飲む",
     "hiragana": "のむ",
     "meaning": "to drink",
+    "pastMeaning": "drank",
     "group": "Godan"
   },
   {
@@ -26,6 +29,7 @@
     "kanji": "話す",
     "hiragana": "はなす",
     "meaning": "to speak/talk",
+    "pastMeaning": "spoke",
     "group": "Godan"
   },
   {
@@ -33,6 +37,7 @@
     "kanji": "待つ",
     "hiragana": "まつ",
     "meaning": "to wait",
+    "pastMeaning": "waited",
     "group": "Godan"
   },
   {
@@ -40,6 +45,7 @@
     "kanji": "泳ぐ",
     "hiragana": "およぐ",
     "meaning": "to swim",
+    "pastMeaning": "swam",
     "group": "Godan"
   },
   {
@@ -47,6 +53,7 @@
     "kanji": "遊ぶ",
     "hiragana": "あそぶ",
     "meaning": "to play",
+    "pastMeaning": "played",
     "group": "Godan"
   },
   {
@@ -54,6 +61,7 @@
     "kanji": "買う",
     "hiragana": "かう",
     "meaning": "to buy",
+    "pastMeaning": "bought",
     "group": "Godan"
   },
   {
@@ -61,6 +69,7 @@
     "kanji": "帰る",
     "hiragana": "かえる",
     "meaning": "to return home",
+    "pastMeaning": "returned home",
     "group": "Godan",
     "notes": "Often mistaken for an Ichidan (Ru) verb, but conjugates strictly as a Godan (U) verb."
   },
@@ -69,6 +78,7 @@
     "kanji": "死ぬ",
     "hiragana": "しぬ",
     "meaning": "to die",
+    "pastMeaning": "died",
     "group": "Godan"
   },
   {
@@ -76,6 +86,7 @@
     "kanji": "食べる",
     "hiragana": "たべる",
     "meaning": "to eat",
+    "pastMeaning": "ate",
     "group": "Ichidan"
   },
   {
@@ -83,6 +94,7 @@
     "kanji": "見る",
     "hiragana": "みる",
     "meaning": "to see/watch",
+    "pastMeaning": "saw",
     "group": "Ichidan"
   },
   {
@@ -90,6 +102,7 @@
     "kanji": "開ける",
     "hiragana": "あける",
     "meaning": "to open",
+    "pastMeaning": "opened",
     "group": "Ichidan"
   },
   {
@@ -97,6 +110,7 @@
     "kanji": "起きる",
     "hiragana": "おきる",
     "meaning": "to wake up/get up",
+    "pastMeaning": "woke up",
     "group": "Ichidan"
   },
   {
@@ -104,6 +118,7 @@
     "kanji": "する",
     "hiragana": "する",
     "meaning": "to do",
+    "pastMeaning": "did",
     "group": "Irregular"
   },
   {
@@ -111,6 +126,7 @@
     "kanji": "来る",
     "hiragana": "くる",
     "meaning": "to come",
+    "pastMeaning": "came",
     "group": "Irregular"
   }
 ]

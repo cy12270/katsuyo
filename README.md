@@ -27,12 +27,29 @@ Open the local URL printed by Vite. Run `npm test` for the study logic, `npm run
 ## Phase 1 · Foundation
 
 - **Home** shows the selected level, current streak, quiz totals and verb reviews due.
-- **Learn** opens grammar notes or the verb library. Search and filter either collection. A grammar quiz uses the current selection.
+- **Learn** opens grammar notes, the verb library or the interactive conjugation guide. Search and filter either collection. A grammar quiz uses the current selection.
 - **Practice** offers grammar recognition, typed conjugation and sentence completion. The conjugation drill prioritises scheduled reviews, then unseen forms.
 - **Review** practises only due verb forms. **Progress** shows completed-quiz totals and the verb schedule.
 - **Settings** saves a target level, question limit, Japanese text size and keyboard preference in this browser. Shorter question pools produce shorter sessions.
 
 Navigation uses URL fragments so links work on static hosting. Quiz sessions are temporary. Leaving a quiz discards the unfinished score. Submitted verb answers update the review schedule immediately. Settings, totals and scheduling data stay in local storage on this device.
+
+## Verb conjugation
+
+Open **Learn → Conjugation** (`#learn/conjugation`) and choose a target form. Each of the seven forms has a usage note and a translated sentence. Compare Godan and Ichidan examples with する and 来る. Change either example to see how the ending works with a different verb. The て-form and plain past show sound changes, including the exception for 行く.
+
+**Practise this form** starts a typed quiz for the selected form across the full verb library, even when reviews are up to date. Each verb appears at most once per session, up to the question limit. Answers update the usual review schedule.
+
+## Memorisation
+
+Under **Learn → Memorisation** (`#learn/memorisation`), choose one of four activities.
+
+- **Vowel chart** shows the dictionary form of a Godan verb in the U column. Choose a vowel to see the sound shift, suffix, conjugated form and meaning. **Test my vowel shifts** opens a short quiz.
+- **て-form chant** plays the five Godan ending patterns and the exception 行く → 行って. Select a row to repeat it. Speech uses a Japanese voice available to the browser. Without one, the rows light up in sequence for reading aloud. **Test my recall** hides the answers.
+- **Conjugation ladder** covers all seven forms of one verb. Type in rōmaji, kana or kanji, or reveal a form. Retry missed and revealed steps after finishing.
+- **Memory challenges** offers five-question rounds on verb groups, vowel shifts and reverse conjugation. Each round includes feedback and a chance to retry misses.
+
+These are self-study activities. Scores last for the current activity and leave the review schedule and quiz totals unchanged.
 
 ## Long vowels in rōmaji
 

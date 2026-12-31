@@ -1,15 +1,18 @@
 ﻿import { generateDailyQuiz, getSRSKey } from './srs';
 import { VERBS, SENTENCE_QUESTIONS, CONJUGATION_INFOS } from './data';
 import { conjugate } from './conjugationEngine';
-import type { QuizQuestion } from './types';
+import type { ConjugationType, QuizQuestion } from './types';
 import { shuffle } from './shuffle';
 
-export type VerbMode = 'standard' | 'sentence' | 'review';
+export type VerbMode = 'standard' | 'sentence' | 'review' | { form: ConjugationType };
 
 export function verbQuiz(mode: VerbMode, limit = 10): QuizQuestion[] {
-  const items = mode === 'sentence'
-    ? shuffle(SENTENCE_QUESTIONS).slice(0, limit)
-    : generateDailyQuiz(limit, mode === 'review');
+  // A learner can revisit the diagram's form even when no daily reviews are due.
+  const items = typeof mode === 'object'
+    ? shuffle(VERBS).slice(0, limit).map(verb => ({ verbId: verb.id, type: mode.form }))
+    : mode === 'sentence'
+      ? shuffle(SENTENCE_QUESTIONS).slice(0, limit)
+      : generateDailyQuiz(limit, mode === 'review');
 
   return items.map(item => {
     const verb = VERBS.find(v => v.id === item.verbId)!;

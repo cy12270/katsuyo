@@ -7,6 +7,7 @@ Previously App.tsx built both question sets, and QuizQuestion required a verb, t
 - src/verbQuiz.ts builds the typed drills from the existing verb engine, sentence bank and daily schedule.
 - src/grammar.ts owns the level catalog and pure question generator. Each entry supplies both the note and the quiz prompt. The generator samples without replacement and draws distractors from the same level, even when a search matches just one note.
 - src/GrammarStudy.tsx handles search, filtering and the two libraries. src/Quiz.tsx presents both question types in one session and reports a list of scores.
+- src/Memorisation.tsx selects the activity under #learn/memorisation. src/memoryPractice.ts prepares examples and practice rounds. src/verbPatterns.ts shares Godan sound patterns with the conjugation guide. src/KanaInput.tsx handles typing for both the ladder and scheduled quizzes.
 - src/App.tsx manages hash navigation, preferences and session completion. src/Dashboard.tsx renders the home, practice, review and progress views. src/Controls.tsx supplies shared controls.
 - src/srs.ts updates verb scheduling on submission and totals at completion. The existing browser keys are unchanged. Preferences use katsuyo.preferences.v1.
 
@@ -16,8 +17,8 @@ Edit JSON in `src/data/`. Vite bundles these files at build time. Rebuild to pub
 
 - Add notes to `grammar/N5.json` through `grammar/N1.json`. Supply a permanent ID, formation, meaning, usage and an examples array. Each example has a unique permanent ID, text and translation. Put square brackets around the focus and kana in braces immediately after each kanji group, as in `私{わたし}[は]学生{がくせい}です。`. Keep okurigana outside the braces. The parser builds both plain and kana search strings.
 - Add a pair of topic IDs and a tip to `grammar/comparisons.json` to suggest a comparison in both directions. URL fragments use the topic IDs. The bookmark list lives in `katsuyo.grammar.bookmarks.v1` separately from preferences and scores.
-- Add dictionary entries to `verbs.json` and reference their IDs in `sentences.json`. Keep IDs stable for review history.
-- Edit form labels and examples in `conjugations.json`. Regular suffixes and explanation templates live in `rules.json`. The engine substitutes {verb} and {stem}. Complete verb-specific forms in `overrides.json` take precedence. Supply kana readings and suffixes once. `src/romaji.ts` derives the displayed and keyboard spellings from kana. The engine romanizes the stem and ending separately so a vowel at the start of an ending does not lengthen the stem.
+- Add dictionary entries with English infinitive and past meanings (`meaning` and `pastMeaning`) to `verbs.json` and reference their IDs in `sentences.json`. Keep IDs stable for review history.
+- Edit form labels, usage notes and translated examples in `conjugations.json`. The guide uses the grammar example syntax for highlighting and furigana. Regular suffixes and explanation templates live in `rules.json`. The engine substitutes {verb} and {stem}. Complete verb-specific forms in `overrides.json` take precedence. Supply kana readings and suffixes once. `src/romaji.ts` derives the displayed and keyboard spellings from kana. The engine romanizes the stem and ending separately so a vowel at the start of an ending does not lengthen the stem.
 - Edit keyboard rows in `hiragana.json`.
 
 Run `node --import tsx --test quiz.test.ts`, `npm run lint` and `npm run build`. Also check a single search match, empty search results, quitting mid-session and finishing a short session after a ten-question verb quiz in a browser.

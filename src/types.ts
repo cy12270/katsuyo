@@ -4,6 +4,7 @@ export interface Verb {
   hiragana: string; // e.g. いく, たべる
   romaji: string; // e.g. iku, taberu
   meaning: string;
+  pastMeaning: string;
   group: 'Godan' | 'Ichidan' | 'Irregular'; // Godan (U-verb), Ichidan (Ru-verb), or Irregular
   notes?: string; // e.g. "Special Godan (irregular Te/Ta)"
 }
@@ -23,7 +24,8 @@ export interface ConjugationInfo {
   furigana: string; // e.g. ます形
   romajiLabel: string; // e.g. Masu Form
   jpDescription: string; // e.g. Polite non-past statement format (~masu).
-  example: string; // e.g. 行きます
+  example: string; // Japanese sentence with the conjugated verb in brackets
+  translation: string;
 }
 
 export interface SRSData {
