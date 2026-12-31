@@ -1,6 +1,6 @@
 import { Pitch } from './Pitch';
 import { useState } from 'react';
-import { ArrowRight, AudioLines, Brain, ChartNoAxesGantt, Grid2X2 } from 'lucide-react';
+import { ArrowRight, AudioLines, Brain, ChartNoAxesGantt, Columns2, Grid2X2 } from 'lucide-react';
 import { Picker } from './Controls';
 import { CONJUGATION_INFOS, VERBS } from './data';
 import { conjugate } from './conjugationEngine';
@@ -8,6 +8,8 @@ import { KanaInput } from './KanaInput';
 import { matchesAnswer } from './romaji';
 import { godanVerbs, vowels, vowelStep } from './memoryPractice';
 import { TeChant } from './TeChant';
+import { minimalPairs } from './minimalPairs';
+import { PairComparison } from './PairComparison';
 import { MemoryRound } from './MemoryRound';
 import type { Verb } from './types';
 
@@ -151,9 +153,30 @@ function Challenges({ initial }: { initial: typeof modes[number] }) {
   </section>;
 }
 
+const pairReadings = minimalPairs.map(pair => pair.verbs[0].hiragana);
+
+function MinimalPairs() {
+  const [reading, setReading] = useState(pairReadings[0]);
+  const [practising, setPractising] = useState(false);
+  return <section className="panel space-y-4">
+    <div className="memory-heading">
+      <h2>Pitch Accent Minimal Pairs</h2>
+      <button className={practising ? 'chip' : 'primary'} onClick={() => setPractising(!practising)}>
+        {practising ? 'Back to pairs' : 'Practise pairs'}
+      </button>
+    </div>
+    {practising ? <MemoryRound mode="Minimal pairs" /> : <>
+      <p>Choose a reading. Follow the dots as you say each verb aloud. Where does the pitch drop?</p>
+      <Picker<string> label="Pair reading" options={pairReadings} value={reading} onChange={setReading} />
+      <PairComparison key={reading} pair={minimalPairs[pairReadings.indexOf(reading)]} expanded />
+    </>}
+  </section>;
+}
+
 const activities = [
   ['', 'Vowel chart', Grid2X2], ['chant', 'て-form chant', AudioLines],
   ['ladder', 'Conjugation ladder', ChartNoAxesGantt], ['challenges', 'Memory challenges', Brain],
+  ['minimal-pairs', 'Pitch Accent Minimal Pairs', Columns2],
 ] as const;
 
 export function Memorisation({ activity = '', keyboard }: { activity?: string; keyboard: boolean }) {
@@ -165,6 +188,7 @@ export function Memorisation({ activity = '', keyboard }: { activity?: string; k
     </div>
     {page === 'chant' ? <TeChant />
       : page === 'ladder' ? <Ladder keyboard={keyboard} />
+      : page === 'minimal-pairs' ? <MinimalPairs />
       : page === 'challenges' ? <Challenges key={mode} initial={mode === 'vowels' ? 'Vowel shifts' : 'Verb groups'} />
       : <VowelChart />}
   </div>;

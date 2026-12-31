@@ -5,6 +5,8 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { Quiz } from './src/Quiz';
 import { Learn } from './src/GrammarStudy';
 import { chant, godanVerbs, memoryRound, vowels, vowelStep } from './src/memoryPractice';
+import { minimalPairs } from './src/minimalPairs';
+import { PairComparison } from './src/PairComparison';
 import { pitchAccent, pitchBeats } from './src/pitchAccent';
 import { ConjugationFlow } from './src/ConjugationGuide';
 import { Furigana, Note } from './src/GrammarNote';
@@ -212,7 +214,7 @@ test('each memorisation activity is reachable from Learn', () => {
   for (const [suffix, title] of [
     ['', 'Godan vowel chart'], ['/chant', 'て-form memory chant'],
     ['/ladder', 'Conjugation ladder'], ['/challenges', 'Which group'],
-    ['/challenges/vowels', 'Which kana'],
+    ['/challenges/vowels', 'Which kana'], ['/minimal-pairs', 'Compare conjugations'],
   ]) {
     const html = renderToStaticMarkup(createElement(Learn, {
       verbs: false, route: 'learn/memorisation' + suffix, initial: 'N5', keyboard: true,
@@ -224,6 +226,52 @@ test('each memorisation activity is reachable from Learn', () => {
       assert.ok(html.includes('Backspace') && html.includes('Reveal answer'));
       for (const form of CONJUGATION_INFOS) assert.ok(html.includes(form.name));
     }
+  }
+});
+
+test('minimal pairs compare the same reading across all available forms without altering the library', () => {
+  const expected = [
+    ['帰る', '変える', 1, 0], ['切る', '着る', 1, 0], ['練る', '寝る', 1, 0],
+    ['買う', '飼う', 0, 1], ['減る', '経る', 0, 1], ['要る', '居る', 0, 0],
+  ];
+  assert.equal(VERBS.length, 16);
+  assert.deepEqual(minimalPairs.map(({ verbs: [a, b] }) =>
+    [a.kanji, b.kanji, pitchAccent(a), pitchAccent(b)]), expected);
+  for (const pair of minimalPairs) {
+    const [a, b] = pair.verbs;
+    assert.equal(a.hiragana, b.hiragana);
+    assert.equal(a.romaji, b.romaji);
+    const html = renderToStaticMarkup(createElement(PairComparison, { pair, expanded: true }));
+    assert.equal(html.match(/scope="row"/g)?.length, 7);
+    for (const verb of pair.verbs) {
+      assert.ok(html.includes(verb.meaning));
+      for (const { type } of CONJUGATION_INFOS) {
+        const result = conjugate(verb, type);
+        const drop = pitchAccent(verb, type);
+        if (type === 'potential' && ['減る', '経る', '要る'].includes(verb.kanji)) {
+          assert.equal(drop, null);
+          assert.ok(html.includes('Unlisted in OJAD') && !html.includes(result.kanji));
+          continue;
+        }
+        assert.ok(Number.isInteger(drop) && drop >= 0 && drop < pitchBeats(result.hiragana, drop).length);
+        assert.ok(html.includes(result.kanji) && html.includes(result.romaji), result.kanji);
+        assert.ok(html.includes('aria-label="' + result.hiragana + ' · Tokyo pitch'));
+      }
+    }
+  }
+});
+
+test('minimal pair rounds ask both sides exactly once and exclude identical pitches', () => {
+  const cards = memoryRound('Minimal pairs');
+  assert.equal(cards.length, 10);
+  assert.equal(new Set(cards.map(c => c.pitch.verb.id)).size, 10);
+  for (const { pair, cue, options, answer, pitch } of cards) {
+    const [a, b] = pair!.verbs;
+    assert.equal(a.hiragana, cue);
+    assert.equal(b.hiragana, cue);
+    assert.notEqual(pitchAccent(a), pitchAccent(b));
+    assert.equal(answer, pitch.verb.kanji + ' · ' + pitch.verb.meaning);
+    assert.deepEqual(new Set(options), new Set([a, b].map(v => v.kanji + ' · ' + v.meaning)));
   }
 });
 

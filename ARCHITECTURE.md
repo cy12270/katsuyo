@@ -31,6 +31,12 @@ Run `node --import tsx --test quiz.test.ts`, `npm run lint` and `npm run build`.
 - OJAD's word table omits ました. The [University of Tokyo OJAD workshop, 動詞のアクセント](https://www.gavo.t.u-tokyo.ac.jp/~mine/japanese/acoustics/OJAD_Edinburgh_1up_light.pdf#page=20) places the drop after ま in both ます and ました across verb accent classes. The two forms share a drop position.
 - Add a row and update the reference tests in `quiz.test.ts` when adding a verb. The app draws diagrams locally and makes no dictionary requests.
 
+### Pitch Accent Minimal Pairs
+
+`#learn/memorisation/minimal-pairs` uses the same conjugation and pitch functions as the library. The extra verbs in `src/minimalPairs.ts` stay outside the main review pool. Each pair shares a dictionary reading. A practice round tests both verbs once if their dictionary drops differ. The いる pair has identical pitch, so it appears only in the comparison view.
+
+The [OJAD comparison entries](https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/display:print/limit:50/word:帰る%20変える%20切る%20着る%20練る%20寝る%20買う%20飼う%20減る%20経る%20要る%20居る) omit the potential for 減る, 経る and 要る. These use `null` so the activity leaves those cells unlisted. For 居る, use the いる entry paired with 居ます.
+
 ## Coverage and next steps
 
 The initial library tests recognition in context. Level assignments are editorial estimates. The [JLPT guidebook, Q7](https://www.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf#page=10) explains why there is no published exhaustive checklist. Choose a reference syllabus and track gaps against that edition before claiming complete coverage.

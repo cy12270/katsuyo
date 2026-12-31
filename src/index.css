@@ -118,7 +118,7 @@ main { padding-block: 2rem 7rem; }
   .vowel-row { gap: .25rem; }
 }
 
-.memory-links { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: .6rem; }
+.memory-links { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: .6rem; }
 .memory-links a, .memory-choice, .vowel-key {
   background: white; color: #184b48; border: 1px solid #d8dfdc; border-radius: .8rem;
   padding: .85rem .55rem; font-weight: 600; text-align: center;
@@ -163,6 +163,7 @@ main { padding-block: 2rem 7rem; }
 .ladder-steps [aria-current] .step-number { background: #105b55; color: white; }
 @media (max-width: 850px) {
   .memory-links { grid-template-columns: 1fr 1fr; }
+  .memory-links a:last-child { grid-column: 1 / -1; flex-direction: row; }
   .ladder-layout { grid-template-columns: minmax(0,1fr); }
   .ladder-layout .memory-focus { grid-row: 1; }
 }
@@ -209,4 +210,24 @@ main { padding-block: 2rem 7rem; }
   .verb-flow { grid-template-columns: minmax(0,1fr) minmax(0,1fr) minmax(0,1.35fr); }
   .verb-flow .pitch { flex-direction: column; gap: .125rem; }
   .verb-flow .pitch svg { max-width: 100%; }
+}
+
+.pair-word { border-radius: 1rem; padding: 1rem .45rem; background: #e9f4ee; }
+.pair-word + .pair-word { background: #f8f2e9; }
+.pair-word .pitch { margin-block: .6rem .3rem; }
+.pair-word .pitch svg { font-size: 1.8rem; }
+.pair-prompt .pitch svg { font-size: 2.4rem; }
+.pair-table { width: 100%; table-layout: fixed; text-align: center; }
+.pair-table :is(th,td) { padding: .75rem .25rem; }
+.pair-table th { font-size: .875rem; color: #345853; }
+.pair-table th:first-child { width: 22%; text-align: left; }
+.pair-table tr { border-bottom: 1px solid #e3e6df; }
+.pair-table .pitch { margin-block: .35rem; }
+@media (max-width: 600px) {
+  .pair-table, .pair-table :is(thead,tbody) { display: block; }
+  .pair-table tr { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .pair-table th:first-child { width: auto; grid-column: 1 / -1; text-align: center; background: #f7f8f5; padding: .4rem; }
+  .pair-table thead th:first-child { display: none; }
+  .pair-table .pitch { flex-direction: column; }
+  .pair-table .pitch svg { max-width: 100%; }
 }

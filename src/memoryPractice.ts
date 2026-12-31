@@ -1,6 +1,7 @@
 import { CONJUGATION_INFOS, VERBS } from './data';
 import { conjugate } from './conjugationEngine';
 import { godanPatterns, meaning, rows } from './verbPatterns';
+import { minimalPairs, type VerbPair } from './minimalPairs';
 import { shuffle } from './shuffle';
 import type { Verb } from './types';
 import { pitchAccent, pitchBeats, type PitchTarget } from './pitchAccent';
@@ -37,7 +38,7 @@ export const chant = [...godanPatterns('te_form').values()].map(endings => {
 });
 chant.push(chantLine(godanVerbs.find(v => v.id === 'iku')!, '行く'));
 
-export type Challenge = 'Verb groups' | 'Vowel shifts' | 'Reverse conjugation' | 'Chant recall' | 'Pitch accent';
+export type Challenge = 'Verb groups' | 'Vowel shifts' | 'Reverse conjugation' | 'Chant recall' | 'Pitch accent' | 'Minimal pairs';
 export type Card = {
   prompt: string;
   cue: string;
@@ -46,6 +47,7 @@ export type Card = {
   answer: string;
   feedback: string;
   pitch: PitchTarget;
+  pair?: VerbPair;
 };
 
 function choices(pool: string[], answer: string) {
@@ -53,6 +55,16 @@ function choices(pool: string[], answer: string) {
 }
 
 export function memoryRound(mode: Challenge): Card[] {
+  if (mode === 'Minimal pairs') {
+    const label = (verb: Verb) => verb.kanji + ' · ' + verb.meaning;
+    const contrasts = minimalPairs.filter(({ verbs: [a, b] }) => pitchAccent(a) !== pitchAccent(b));
+    return shuffle(contrasts.flatMap(pair => pair.verbs.map((verb, i) => ({
+      prompt: 'Which verb matches this pitch?',
+      cue: verb.hiragana, reading: verb.romaji,
+      options: shuffle(pair.verbs.map(label)), answer: label(verb),
+      pitch: { verb }, pair, feedback: pair.examples[i],
+    }))));
+  }
   if (mode === 'Pitch accent') {
     const forms = shuffle([null, ...CONJUGATION_INFOS.map(f => f.type)]);
     return shuffle(VERBS).slice(0, 5).map((verb, i) => {
