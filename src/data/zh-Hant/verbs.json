@@ -1,0 +1,108 @@
+{
+  "kaku": {
+    "meaning": "寫",
+    "pastMeaning": "寫了"
+  },
+  "iku": {
+    "meaning": "去",
+    "pastMeaning": "去了",
+    "notes": "行く 雖然以 く 結尾，て形和た形卻是 行って 和 行った。"
+  },
+  "nomu": {
+    "meaning": "喝",
+    "pastMeaning": "喝了"
+  },
+  "hanasu": {
+    "meaning": "說話",
+    "pastMeaning": "說了話"
+  },
+  "matsu": {
+    "meaning": "等",
+    "pastMeaning": "等了"
+  },
+  "oyogu": {
+    "meaning": "游泳",
+    "pastMeaning": "游了泳"
+  },
+  "asobu": {
+    "meaning": "玩",
+    "pastMeaning": "玩了"
+  },
+  "kau": {
+    "meaning": "買",
+    "pastMeaning": "買了"
+  },
+  "kaeru": {
+    "meaning": "回家",
+    "pastMeaning": "回家了",
+    "notes": "帰る 雖然以 -eru 結尾，卻是五段動詞。別把它當成一段動詞。"
+  },
+  "shinu": {
+    "meaning": "死",
+    "pastMeaning": "死了"
+  },
+  "taberu": {
+    "meaning": "吃",
+    "pastMeaning": "吃了"
+  },
+  "miru": {
+    "meaning": "看",
+    "pastMeaning": "看了"
+  },
+  "akeru": {
+    "meaning": "打開",
+    "pastMeaning": "打開了"
+  },
+  "okiru": {
+    "meaning": "起床",
+    "pastMeaning": "起床了"
+  },
+  "suru": {
+    "meaning": "做",
+    "pastMeaning": "做了"
+  },
+  "kuru": {
+    "meaning": "來",
+    "pastMeaning": "來了"
+  },
+  "kaeru-change": {
+    "meaning": "改變",
+    "pastMeaning": "改變了"
+  },
+  "kiru-cut": {
+    "meaning": "切",
+    "pastMeaning": "切了"
+  },
+  "kiru-wear": {
+    "meaning": "穿上",
+    "pastMeaning": "穿上了"
+  },
+  "neru-knead": {
+    "meaning": "揉",
+    "pastMeaning": "揉了"
+  },
+  "neru-sleep": {
+    "meaning": "睡覺",
+    "pastMeaning": "睡了"
+  },
+  "kau-keep": {
+    "meaning": "飼養",
+    "pastMeaning": "飼養了"
+  },
+  "heru-decrease": {
+    "meaning": "減少",
+    "pastMeaning": "減少了"
+  },
+  "heru-pass": {
+    "meaning": "經歷",
+    "pastMeaning": "經歷了"
+  },
+  "iru-need": {
+    "meaning": "需要",
+    "pastMeaning": "需要過"
+  },
+  "iru-exist": {
+    "meaning": "在",
+    "pastMeaning": "曾在"
+  }
+}

@@ -1,13 +1,14 @@
 import { conjugate } from './conjugationEngine';
+import { useText } from './i18n';
 import { pitchAccent, pitchBeats, type PitchTarget } from './pitchAccent';
 
 export function Pitch({ verb, type }: PitchTarget) {
+  const t = useText();
   const reading = type ? conjugate(verb, type).hiragana : verb.hiragana;
   const drop = pitchAccent(verb, type);
   if (drop == null) return <span lang="ja">{reading}</span>;
   const beats = pitchBeats(reading, drop);
-  const label = reading + ' · Tokyo pitch · ' + beats.map(b => b.high ? 'high' : 'low').join(' ')
-    + (drop ? ' · drop after mora ' + drop : ' · no drop');
+  const label = t.pitch(reading, beats.map(b => b.high), drop);
   const width = beats.length * 21;
   const points = beats.map(({ high }, i) => ({ x: i * 21 + 10.5, y: high ? 5 : 16 }));
   return <span className="pitch" role="img" aria-label={label} title={label}>
@@ -24,13 +25,12 @@ export function Pitch({ verb, type }: PitchTarget) {
 }
 
 export function PitchKey() {
+  const t = useText();
   return <details className="text-sm text-slate-700">
-    <summary className="cursor-pointer font-semibold text-teal-800">How to read Tokyo pitch accents</summary>
-    <p className="mt-2">Each dot is one beat (mora). Follow the line from left to right. Filled dots are high and hollow dots are low.
-      Count っ, ん and the second half of a long vowel as separate beats.</p>
-    <p className="mt-1"><strong>[2]</strong> means the pitch drops after the second beat. <strong>[0]</strong> means there is no drop.
-      These diagrams show words in isolation. Pitch can change in a sentence.</p>
+    <summary className="cursor-pointer font-semibold text-teal-800">{t.pitchGuide}</summary>
+    <p className="mt-2">{t.pitchHelp}</p>
+    <p className="mt-1"><strong>[2]</strong>{t.dropTwo}<strong>[0]</strong>{t.noDrop}</p>
     <a className="link inline-block mt-2" href="https://www.gavo.t.u-tokyo.ac.jp/ojad/eng/search/index" target="_blank"
-      rel="noreferrer">Explore the Online Japanese Accent Dictionary (OJAD)</a>
+      rel="noreferrer">{t.ojad}</a>
   </details>;
 }

@@ -1,0 +1,37 @@
+{
+  "polite_present": {
+    "name": "禮貌形（非過去）",
+    "jpDescription": "用 ます 禮貌地描述習慣或未來的計畫。看句中的時間詞，就能判斷是哪一種意思。",
+    "translation": "我每天早上都喝水。"
+  },
+  "polite_past": {
+    "name": "禮貌形（過去）",
+    "jpDescription": "用 ました 禮貌地說明已經完成的動作。把ます形的 ます 換成 ました 即可。",
+    "translation": "我昨天看了電影。"
+  },
+  "plain_negative": {
+    "name": "普通形（否定）",
+    "jpDescription": "用 ない 表示平常不做或接下來不會做的事。和朋友聊天時可以用這種普通形。",
+    "translation": "我今天不喝咖啡。"
+  },
+  "te_form": {
+    "name": "て形",
+    "jpDescription": "用て形依序連接動作，或在後面加上 ください 提出請求。連接動作時，時態由最後一個動詞決定。",
+    "translation": "我吃完早餐再去上學。"
+  },
+  "plain_past": {
+    "name": "普通形（過去）",
+    "jpDescription": "在日常對話中，用た形描述已經完成的動作。音變規則和て形相同。",
+    "translation": "我昨天去了京都。"
+  },
+  "potential": {
+    "name": "可能形",
+    "jpDescription": "用可能形表示有能力做某件事，或是條件允許這麼做。這裡的例子都用普通形。",
+    "translation": "我會說日文。"
+  },
+  "volitional": {
+    "name": "意向形",
+    "jpDescription": "用意向形邀朋友一起行動，或表達自己的打算。詞尾的 う 會把 o 拉長，羅馬字寫成 ō。",
+    "translation": "一起回家吧。"
+  }
+}

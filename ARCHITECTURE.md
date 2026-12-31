@@ -11,6 +11,14 @@ Previously App.tsx built both question sets, and QuizQuestion required a verb, t
 - src/App.tsx manages hash navigation, preferences and session completion. src/Dashboard.tsx renders the home, practice, review and progress views. src/Controls.tsx supplies shared controls.
 - src/srs.ts updates verb scheduling on submission and totals at completion. The existing browser keys are unchanged. Preferences use katsuyo.preferences.v1.
 
+## Languages
+
+The `locale` preference defaults to `en` for new and existing learners. The header and Settings both update it. `src/i18n.ts` provides the selected language to React components. Add interface labels and whole-sentence formatters in both dictionaries in `src/messages.ts`. The English dictionary defines the TypeScript shape.
+
+Keep Japanese text and quiz data in the original files. `src/studyText.ts` joins the translated prose in `src/data/zh-Hant/` to the active content for display. Use topic and example IDs for lessons, the ordered IDs joined by `/` for comparisons, verb and sentence IDs for their entries, and form types for conjugations. The unit arrays follow unit number order. A minimal pair uses its first verb ID and two translations in verb order.
+
+When adding content, include the corresponding Traditional Chinese entries and check the [terminology report](TRADITIONAL_CHINESE.md). Run `npm test` to check translation coverage, distinct answer meanings and preservation of the Japanese examples.
+
 ## Adding material
 
 Edit JSON in `src/data/`. Vite bundles these files at build time. Rebuild to publish edits.

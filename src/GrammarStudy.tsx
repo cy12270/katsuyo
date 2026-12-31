@@ -9,11 +9,17 @@ import { Picker, SearchField } from './Controls';
 import { Note } from './GrammarNote';
 import { Memorisation } from './Memorisation';
 import { ConjugationGuide } from './ConjugationGuide';
-import type { ConjugationType } from './types';
+import { useText } from './i18n';
+import type { ConjugationType, Verb } from './types';
 
 function matches(query: string, ...fields: string[]) {
   const term = query.trim().normalize().toLowerCase();
   return fields.some(field => field.toLowerCase().includes(term));
+}
+
+function topicFields(topic: Topic) {
+  return [topic.formation, topic.meaning, topic.usage, topic.mistake ?? '',
+    ...topic.examples.map(example => example.translation)];
 }
 
 interface LibraryProps {
@@ -27,6 +33,7 @@ interface LibraryProps {
 const bookmarkKey = 'katsuyo.grammar.bookmarks.v1';
 
 function GrammarLibrary({ initial, start, route, furigana, toggleFurigana }: LibraryProps) {
+  const t = useText();
   const [filter, setFilter] = useState<Level | 'All'>(initial);
   const [returnRoute, setReturnRoute] = useState<string>();
   const [query, setQuery] = useState('');
@@ -58,22 +65,22 @@ function GrammarLibrary({ initial, start, route, furigana, toggleFurigana }: Lib
     }
   }
 
-  function bookmark(t: Topic) {
-    const active = saved.includes(t.id);
-    return <button className="inline-flex items-center gap-1.5 link py-2" onClick={() => toggle(t.id)}
-      aria-label={'Bookmark ' + t.formation} aria-pressed={active}>
-      <Bookmark size={17} fill={active ? 'currentColor' : 'none'} />{active ? 'Saved' : 'Save'}
+  function bookmark(topic: Topic) {
+    const active = saved.includes(topic.id);
+    return <button className="inline-flex items-center gap-1.5 link py-2" onClick={() => toggle(topic.id)}
+      aria-label={t.bookmark(t.topic(topic).formation)} aria-pressed={active}>
+      <Bookmark size={17} fill={active ? 'currentColor' : 'none'} />{active ? t.saved : t.save}
     </button>;
   }
 
   const reading = <button className="chip" aria-pressed={furigana} onClick={toggleFurigana}>
-    Furigana {furigana ? 'on' : 'off'}
+    {furigana ? t.readingsOn : t.readingsOff}
   </button>;
-  const warning = failed && <p role="alert">Couldn’t save bookmarks. Check your browser’s storage permissions.</p>;
+  const warning = failed && <p role="alert">{t.bookmarkWarning}</p>;
 
   function gapButton(selection: Topic[]) {
-    if (!selection.length || !selection.every(t => t.examples.some(e => e.distractor))) return null;
-    return <button className="chip" onClick={() => start(selection, 'gap')}>Fill the gap</button>;
+    if (!selection.length || !selection.every(topic => topic.examples.some(e => e.distractor))) return null;
+    return <button className="chip" onClick={() => start(selection, 'gap')}>{t.gap}</button>;
   }
 
   if (first) {
@@ -83,107 +90,110 @@ function GrammarLibrary({ initial, start, route, furigana, toggleFurigana }: Lib
     const previous = lessonUnit?.lessons[index - 1];
     const next = lessonUnit?.lessons[index + 1];
     const related = pairs.filter(pair => pair.ids.includes(first.id));
-    const tip = second && related.find(pair => pair.ids.includes(second.id))?.tip;
+    const comparison = second && related.find(pair => pair.ids.includes(second.id));
     const base = '#learn/' + first.id;
     return <>
       <div className="flex items-center justify-between gap-2 flex-wrap">
         <a href={'#' + (returnRoute ?? lessonUnit?.route ?? 'learn')} className="link">
-          ← {lessonUnit ? 'Back to lessons' : 'All notes'}
+          ← {lessonUnit ? t.lessonsBack : t.allNotes}
         </a>
         {reading}
       </div>
       {warning}
       {lessonUnit && !second ? <div className="flex items-center justify-between gap-2 flex-wrap">
-        <a className="link" href={'#' + lessonUnit.route}>{first.level} · Unit {lessonUnit.number}</a>
-        <span className="text-sm">Lesson {index + 1} of {lessonUnit.lessons.length}</span>
-      </div> : <h2>{second ? 'Compare grammar' : 'Grammar guide'}</h2>}
+        <a className="link" href={'#' + lessonUnit.route}>{first.level} · {t.unit(lessonUnit.number)}</a>
+        <span className="text-sm">{t.lesson(index + 1, lessonUnit.lessons.length)}</span>
+      </div> : <h2>{second ? t.compare : t.guide}</h2>}
       <div className="flex items-center flex-wrap gap-3">
-        <select className="chip min-w-0 max-w-full truncate" aria-label="Compare with another topic"
+        <select className="chip min-w-0 max-w-full truncate" aria-label={t.compareOther}
           value={second?.id ?? ''} onChange={e => {
             location.hash = e.target.value ? base + '/' + e.target.value : base;
           }}>
-          <option value="">Compare with another topic…</option>
+          <option value="">{t.compareOther}…</option>
           {levels.map(l => <optgroup label={l} key={l}>
-            {topics.filter(t => t.id !== first.id && t.level === l).map(t =>
-              <option value={t.id} key={t.id}>{t.formation}</option>)}
+            {topics.filter(topic => topic.id !== first.id && topic.level === l).map(topic =>
+              <option value={topic.id} key={topic.id}>{t.topic(topic).formation}</option>)}
           </optgroup>)}
         </select>
-        {second ? <a className="link" href={base}>Close comparison</a> : related.map(pair => {
+        {second ? <a className="link" href={base}>{t.closeComparison}</a> : related.map(pair => {
           const other = topicById.get(pair.ids.find(id => id !== first.id)!)!;
-          return <a key={other.id} className="link" href={base + '/' + other.id}>Compare with {other.formation}</a>;
+          return <a key={other.id} className="link" href={base + '/' + other.id}>{t.compareWith(t.topic(other).formation)}</a>;
         })}
       </div>
-      {tip && <aside className="rounded-xl bg-teal-50 p-5 text-teal-950"><strong>Key difference</strong><p>{tip}</p></aside>}
+      {comparison && <aside className="rounded-xl bg-teal-50 p-5 text-teal-950"><strong>{t.difference}</strong><p>{t.tip(comparison)}</p></aside>}
       <div className={second ? 'grid md:grid-cols-2 gap-4' : ''}>
-        {selected.map(t => <article key={t.id} className="panel">
-          <Note topic={t} detailed />
-          <div className="mt-4 border-t border-stone-200 pt-2">{bookmark(t)}</div>
+        {selected.map(topic => <article key={topic.id} className="panel">
+          <Note topic={topic} detailed />
+          <div className="mt-4 border-t border-stone-200 pt-2">{bookmark(topic)}</div>
         </article>)}
       </div>
       <div className="flex items-center gap-4 flex-wrap">
-        <button className="primary" onClick={() => start(selected)}>{second ? 'Quiz both topics' : 'Quiz this topic'}</button>
+        <button className="primary" onClick={() => start(selected)}>{second ? t.quizBoth : t.quizOne}</button>
         {gapButton(selected)}
-        {!second && previous && <a className="link" href={'#learn/' + previous.id}>← Previous lesson</a>}
-        {!second && next && <a className="link" href={'#learn/' + next.id}>Next lesson →</a>}
+        {!second && previous && <a className="link" href={'#learn/' + previous.id}>← {t.previousLesson}</a>}
+        {!second && next && <a className="link" href={'#learn/' + next.id}>{t.nextLesson} →</a>}
       </div>
     </>;
   }
 
-  const notes = (unit?.lessons ?? topics).filter(t => (level === 'All' || t.level === level) &&
-    (!savedOnly || saved.includes(t.id)) && matches(query, t.formation, t.meaning, t.usage, t.mistake ?? '',
-      unitFor(t)?.name ?? '',
-      ...t.examples.flatMap(e => [e.sentence, e.kana, e.translation, e.romaji ?? ''])));
-  const itemName = units.length ? 'lesson' : 'note';
+  const notes = (unit?.lessons ?? topics).filter(topic => {
+    if (level !== 'All' && topic.level !== level) return false;
+    if (savedOnly && !saved.includes(topic.id)) return false;
+    if (!query.trim()) return true;
+    const lessonUnit = unitFor(topic);
+    return matches(query, ...topicFields(topic), lessonUnit?.name ?? '',
+      ...topic.examples.flatMap(e => [e.sentence, e.kana, e.romaji ?? ''])) ||
+      (t.locale !== 'en' && matches(query, ...topicFields(t.topic(topic)), lessonUnit ? t.unitName(lessonUnit) : ''));
+  });
   const overview = units.length > 0 && !unit && !savedOnly && !query.trim();
 
   return <>
-    <SearchField label="Search grammar in Japanese, rōmaji or English" value={query} onChange={setQuery} />
+    <SearchField label={t.searchGrammar} value={query} onChange={setQuery} />
     <div className="flex items-center justify-between flex-wrap gap-3">
-      <Picker<Level | 'All'> label="JLPT level" options={['All', ...levels] as const} value={level} onChange={chooseLevel} />
+      <Picker<Level | 'All'> label={t.level} options={['All', ...levels] as const} value={level}
+        format={option => option === 'All' ? t.all : option} onChange={chooseLevel} />
       <div className="flex gap-2 flex-wrap">
         <button className="chip" aria-pressed={savedOnly} onClick={() => {
           setSavedOnly(!savedOnly);
           if (!savedOnly) { chooseLevel('All'); setQuery(''); }
-        }}>Bookmarks ({saved.length})</button>
+        }}>{t.bookmarks} ({saved.length})</button>
         {reading}
       </div>
     </div>
     {warning}
     {unit && <div className="space-y-2">
-      <a className="link" href={'#learn/' + level.toLowerCase()} onClick={() => { setQuery(''); setSavedOnly(false); }}>← All {level} units</a>
-      <h2>Unit {unit.number} · {unit.name}</h2>
+      <a className="link" href={'#learn/' + level.toLowerCase()} onClick={() => { setQuery(''); setSavedOnly(false); }}>← {t.allUnits(level)}</a>
+      <h2>{t.unit(unit.number)} · {t.unitName(unit)}</h2>
     </div>}
     <div className="flex items-center justify-between flex-wrap gap-3">
       <div>
-        {overview && <h2>{level} grammar · {units.length} units</h2>}
-        <p>{notes.length} {itemName}{notes.length === 1 ? '' : 's'} · Approximate levels</p>
+        {overview && <h2>{t.overview(level, units.length)}</h2>}
+        <p>{t.itemCount(notes.length, units.length > 0)}</p>
       </div>
       <div className="flex items-center gap-2 flex-wrap">
         <button className="primary" disabled={!notes.length} onClick={() => start(notes)}>
-          {overview ? 'Quiz ' + level : unit && !query.trim() && !savedOnly ? 'Quiz this unit' : 'Quiz this selection'}
+          {overview ? t.quizLevel(level) : unit && !query.trim() && !savedOnly ? t.quizUnit : t.quizSelection}
         </button>
         {gapButton(notes)}
       </div>
     </div>
-    {!notes.length && <p role="status">{savedOnly && !saved.length
-      ? 'Choose Save on a grammar note to add your first bookmark.'
-      : 'No topics match. Try another level or a shorter search.'}</p>}
+    {!notes.length && <p role="status">{savedOnly && !saved.length ? t.noBookmarks : t.noMatches}</p>}
     {overview ? <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {units.map(u => <a key={u.number} href={'#' + u.route}
         className="panel flex flex-col gap-2 hover:border-teal-700">
         <span className="flex items-center justify-between">
-          <span className="eyebrow">Unit {u.number} · {u.lessons.length} lessons</span>
+          <span className="eyebrow">{t.unit(u.number)} · {t.lessonCount(u.lessons.length)}</span>
           <ChevronRight size={18} className="text-teal-800" aria-hidden />
         </span>
-        <strong className="text-lg">{u.name}</strong>
+        <strong className="text-lg">{t.unitName(u)}</strong>
       </a>)}
     </div> : <div className="grid md:grid-cols-2 gap-4">
-      {notes.map(t => <article key={t.id} className="panel flex flex-col justify-between gap-4">
-        <Note topic={t} />
+      {notes.map(topic => <article key={topic.id} className="panel flex flex-col justify-between gap-4">
+        <Note topic={topic} />
         <div className="flex flex-wrap gap-2 justify-between items-center border-t border-stone-200 pt-2">
-          <a className="link inline-flex items-center gap-1" href={'#learn/' + t.id}
-            onClick={() => setReturnRoute(route)} aria-label={'Open ' + t.formation}>Study & compare <ChevronRight size={16} /></a>
-          {bookmark(t)}
+          <a className="link inline-flex items-center gap-1" href={'#learn/' + topic.id}
+            onClick={() => setReturnRoute(route)} aria-label={t.open(t.topic(topic).formation)}>{t.studyCompare} <ChevronRight size={16} /></a>
+          {bookmark(topic)}
         </div>
       </article>)}
     </div>}
@@ -191,34 +201,37 @@ function GrammarLibrary({ initial, start, route, furigana, toggleFurigana }: Lib
 }
 
 const verbEntries = VERBS.map(verb => {
-  const forms = CONJUGATION_INFOS.map(({ name, type }) => ({ name, type, ...conjugate(verb, type) }));
-  const fields = [verb.meaning, ...[verb, ...forms].flatMap(form =>
+  const forms = CONJUGATION_INFOS.map(info => ({ info, ...conjugate(verb, info.type) }));
+  const fields = [verb.meaning, verb.notes ?? '', ...[verb, ...forms].flatMap(form =>
     [form.kanji, form.hiragana, form.romaji, keyboardRomaji(form.hiragana)])];
   return { verb, forms, fields };
 });
 
 function VerbLibrary() {
-  const [group, setGroup] = useState<string>('All');
+  const t = useText();
+  const [group, setGroup] = useState<Verb['group'] | 'All'>('All');
   const [query, setQuery] = useState('');
-  const verbs = verbEntries.filter(({ verb, fields }) =>
-    (group === 'All' || verb.group === group) && matches(query, ...fields));
+  const verbs = verbEntries.map(({ verb, forms, fields }) => ({ verb: t.verb(verb), forms, fields }))
+    .filter(({ verb, fields }) => (group === 'All' || verb.group === group) &&
+      matches(query, ...fields, verb.meaning, verb.notes ?? ''));
 
   return <>
-    <SearchField label="Search verbs and forms in Japanese, rōmaji or English" value={query} onChange={setQuery} />
-    <Picker<string> label="Verb group" options={['All', 'Godan', 'Ichidan', 'Irregular']} value={group} onChange={setGroup} />
-    <p>{verbs.length} {verbs.length === 1 ? 'verb' : 'verbs'} · Select a verb to see its forms</p>
+    <SearchField label={t.searchVerbs} value={query} onChange={setQuery} />
+    <Picker<Verb['group'] | 'All'> label={t.verbGroup} options={['All', 'Godan', 'Ichidan', 'Irregular']}
+      format={option => option === 'All' ? t.all : t.group[option]} value={group} onChange={setGroup} />
+    <p>{t.selectVerb(verbs.length)}</p>
     {verbs.map(({ verb: v, forms }) => <details className="panel" key={v.id}>
       <summary className="cursor-pointer">
         <strong className="jp text-xl" lang="ja">{v.kanji}</strong>
         <span className="mx-2"><Pitch verb={v} /></span>
-        <span className="inline-block">{v.meaning} <span className="text-sm text-teal-800"> · {v.group}</span></span>
+        <span className="inline-block">{v.meaning} <span className="text-sm text-teal-800"> · {t.group[v.group]}</span></span>
       </summary>
       {v.notes && <p className="mt-3">{v.notes}</p>}
       <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3 mt-4">
-        {forms.map(form => <div key={form.type} className="bg-stone-50 p-3 rounded-lg">
-          <p className="text-sm">{form.name}</p>
+        {forms.map(form => <div key={form.info.type} className="bg-stone-50 p-3 rounded-lg">
+          <p className="text-sm">{t.formInfo(form.info).name}</p>
           <p className="mb-2 text-slate-600"><strong className="jp text-xl text-slate-800" lang="ja">{form.kanji}</strong> · {form.romaji}</p>
-          <Pitch verb={v} type={form.type} />
+          <Pitch verb={v} type={form.info.type} />
         </div>)}
       </div>
     </details>)}
@@ -230,16 +243,17 @@ export function Learn({ verbs, practiseForm, keyboard = false, ...props }: Libra
   keyboard?: boolean;
   practiseForm: (form: ConjugationType) => void;
 }) {
+  const t = useText();
   const [, section, ...activity] = props.route.split('/');
   const memory = section === 'memorisation';
   const diagram = props.route === 'learn/conjugation';
   return <section className="space-y-5">
-    <h1>Learn</h1>
+    <h1>{t.learn}</h1>
     <div className="learn-tabs flex gap-x-6 border-b border-stone-200">
-      <a className="tab" href="#learn" aria-current={!verbs && !diagram && !memory ? 'page' : undefined}>Grammar</a>
-      <a className="tab" href="#verbs" aria-current={verbs ? 'page' : undefined}>Verb library</a>
-      <a className="tab" href="#learn/conjugation" aria-current={diagram ? 'page' : undefined}>Conjugation</a>
-      <a className="tab" href="#learn/memorisation" aria-current={memory ? 'page' : undefined}>Memorisation</a>
+      <a className="tab" href="#learn" aria-current={!verbs && !diagram && !memory ? 'page' : undefined}>{t.grammar}</a>
+      <a className="tab" href="#verbs" aria-current={verbs ? 'page' : undefined}>{t.verbs}</a>
+      <a className="tab" href="#learn/conjugation" aria-current={diagram ? 'page' : undefined}>{t.conjugation}</a>
+      <a className="tab" href="#learn/memorisation" aria-current={memory ? 'page' : undefined}>{t.memorisation}</a>
     </div>
     {(verbs || diagram || memory) && <PitchKey />}
     {memory ? <Memorisation activity={activity.join('/')} keyboard={keyboard} />

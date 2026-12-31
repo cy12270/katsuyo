@@ -6,6 +6,17 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
     plugins: [react(), tailwindcss()],
+    build: {
+      rollupOptions: {
+        output: {
+          // Cache the two study catalogs separately from the application code.
+          manualChunks(id) {
+            if (id.includes('/src/data/zh-Hant/')) return 'zh-Hant';
+            if (id.includes('/src/data/grammar/')) return 'grammar';
+          },
+        },
+      },
+    },
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

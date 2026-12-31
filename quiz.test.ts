@@ -1,5 +1,6 @@
 import { completeSession, reviewPool, getSRSKey } from './src/srs';
 import { defaults, readSettings } from './src/settings';
+import { Language, textFor } from './src/i18n';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { Quiz } from './src/Quiz';
@@ -424,8 +425,10 @@ test('both verb modes generate answers for a new learner', () => {
 });
 
 test('settings round-trip and recover from invalid storage', () => {
-  const settings = { level: 'N2', limit: 5, keyboard: true, largeText: true, furigana: true };
+  const settings = { locale: 'zh-Hant', level: 'N2', limit: 5, keyboard: true, largeText: true, furigana: true };
   assert.deepEqual(readSettings(JSON.stringify(settings)), settings);
+  assert.equal(readSettings('{"level":"N4","keyboard":true}').locale, 'en');
+  assert.deepEqual(readSettings('{"locale":"invalid","level":"N4","keyboard":true}'), { ...defaults, level: 'N4', keyboard: true });
   for (const raw of [null, 'null', '{', '{"level":"N9","limit":0,"keyboard":"yes"}']) {
     assert.deepEqual(readSettings(raw), defaults);
   }
@@ -527,4 +530,90 @@ test('comparison links show both guides and the quiz renders one question per se
   }));
   assert.match(quiz, /Question 1 of 2/);
   assert.ok(quiz.replace(/<[^>]+>/g, '').includes(questions[0].example.sentence));
+});
+
+const zh = textFor('zh-Hant');
+
+test('Traditional Chinese covers every lesson, example, comparison and unit without changing Japanese or IDs', () => {
+  for (const level of levels) {
+    const meaningSet = new Set<string>();
+    for (const source of topics.filter(t => t.level === level)) {
+      const local = zh.topic(source);
+      assert.equal(local.id, source.id);
+      assert.ok(local.formation && !/[a-z]{4,}/i.test(local.formation), source.id);
+      assert.ok(local.meaning && !meaningSet.has(local.meaning), source.id);
+      meaningSet.add(local.meaning);
+      for (const field of ['meaning', 'usage', 'mistake'] as const) {
+        if (source[field]) {
+          assert.notEqual(local[field], source[field], source.id);
+          assert.match(local[field]!, /\p{Script=Han}/u, source.id);
+        }
+      }
+      assert.equal(local.examples.length, source.examples.length);
+      for (const [i, example] of local.examples.entries()) {
+        assert.match(example.translation, /\p{Script=Han}/u, example.id);
+        assert.deepEqual(example, { ...source.examples[i], translation: example.translation });
+      }
+    }
+  }
+  for (const pair of pairs) {
+    assert.notEqual(zh.tip(pair), pair.tip);
+    assert.match(zh.tip(pair), /\p{Script=Han}/u);
+  }
+  for (const unit of [...n5Units, ...n4Units]) assert.match(zh.unitName(unit), /\p{Script=Han}/u);
+});
+
+test('Traditional Chinese grammar choices and gap clues use the selected example', () => {
+  const source = topicById.get('n5-01-01')!;
+  const render = (mode: 'gap' | 'meaning') => {
+    const questions = grammarQuiz([source], 1, mode);
+    const html = renderToStaticMarkup(createElement(Language.Provider, { value: 'zh-Hant' },
+      createElement(Quiz, { questions, keyboard: false, finish: () => {}, exit: () => {} })));
+    return { html, question: questions[0] };
+  };
+  const gap = render('gap');
+  assert.match(gap.html, /我現在是學生。/);
+  assert.match(gap.html, /lang="zh-Hant" aria-label="空格"/);
+  for (const option of gap.question.completions!) assert.ok(gap.html.includes(option));
+  const quiz = render('meaning');
+  assert.match(quiz.html, /第 1 題，共 1 題/);
+  for (const choice of quiz.question.choices) assert.ok(quiz.html.includes(zh.topic(choice).meaning));
+  const second = renderToStaticMarkup(createElement(Language.Provider, { value: 'zh-Hant' },
+    createElement(Note, { topic: source, example: source.examples[1] })));
+  assert.match(second, /我媽媽是醫生。/);
+  assert.doesNotMatch(second, /我現在是學生。/);
+});
+
+test('all verb forms, sentence translations and memory activities have Chinese study text', () => {
+  for (const info of CONJUGATION_INFOS) {
+    const local = zh.formInfo(info);
+    assert.equal(local.example, info.example);
+    assert.notEqual(local.name, info.name);
+    assert.match(local.jpDescription, /\p{Script=Han}/u);
+    assert.match(local.translation, /\p{Script=Han}/u);
+    for (const q of verbQuiz({ form: info.type }, VERBS.length)) {
+      assert.match(zh.verb(q.verb).meaning, /\p{Script=Han}/u);
+      assert.match(zh.gloss(q.verb, info.type), /\p{Script=Han}/u);
+      assert.notEqual(zh.explain(q), q.explanation);
+      assert.ok(zh.explain(q).includes(q.correctKanji), q.id);
+    }
+  }
+  for (const q of verbQuiz('sentence', 50)) assert.match(zh.sentence(q)!, /\p{Script=Han}/u);
+  for (const pair of minimalPairs) {
+    const local = zh.pair(pair);
+    assert.notEqual(local.hint, pair.hint);
+    for (const verb of local.verbs) assert.match(verb.meaning, /\p{Script=Han}/u);
+    for (const translation of local.translations) assert.match(translation, /\p{Script=Han}/u);
+  }
+  for (const mode of ['Verb groups', 'Vowel shifts', 'Reverse conjugation', 'Chant recall', 'Pitch accent', 'Minimal pairs'] as const) {
+    for (const card of memoryRound(mode)) {
+      const { prompt, label, feedback } = card.describe(zh);
+      assert.match(prompt, /\p{Script=Han}/u);
+      assert.ok(feedback);
+      if (label) {
+        assert.match(label(card.answer), /\p{Script=Han}/u);
+        assert.equal(new Set(card.options.map(label)).size, card.options.length);
+      }
+    }
+  }
 });

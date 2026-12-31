@@ -18,6 +18,19 @@
 header { background: white; border-bottom: 1px solid #e6e7df; }
 .brand { background: #c6432d; color: white; border-radius: 10px; display: grid; place-items: center; width: 36px; height: 36px; }
 nav { display: flex; gap: .2rem; }
+.header-tools, .language-switch { display: flex; align-items: center; white-space: nowrap; font-weight: 600; }
+.header-tools { gap: .85rem; }
+.language-switch {
+  gap: .4rem; border: 1px solid #d8dfdc; border-radius: .7rem; padding: .55rem .7rem;
+  color: #0b655d; font-size: .875rem;
+}
+.language-switch:hover { background: #e6f3ed; }
+@media (max-width: 420px) {
+  .header-tools { gap: .45rem; }
+  .language-switch { padding: .55rem .45rem; font-size: .8rem; }
+  .language-switch svg { display: none; }
+  header .frame { flex-wrap: wrap; gap: .5rem; }
+}
 nav a { color: #53616a; display: flex; align-items: center; gap: .4rem; font-size: .875rem; font-weight: 550; border-radius: .7rem; padding: .7rem; }
 nav a:hover, nav a[aria-current], .chip:hover { color: #00564d; background: #e6f3ed; }
 main { padding-block: 2rem 7rem; }
@@ -40,9 +53,11 @@ main { padding-block: 2rem 7rem; }
 .tab[aria-current] { border-bottom: 3px solid; }
 .large .jp { font-size: 1.6rem; line-height: 1.75; }
 .large h1.jp { font-size: 2.35rem; }
-@media (max-width: 960px) {
+@media (max-width: 1020px) {
   nav { position: fixed; inset: auto 0 0; background: white; border-top: 1px solid #e3e6df; z-index: 10; padding: .35rem .2rem calc(.35rem + env(safe-area-inset-bottom)); gap: 0; }
   nav a { flex: 1; flex-direction: column; padding: .45rem 0; font-size: clamp(.625rem,2.5vw,.8rem); }
+  nav:lang(zh-Hant) a { font-size: .8rem; }
+  nav:lang(zh-Hant) a { font-size: .8rem; }
   .hero { background-size: 52% auto; }
 }
 @media (max-width: 700px) {
@@ -55,6 +70,8 @@ main { padding-block: 2rem 7rem; }
   .study strong { margin: 0; font-size: 1.1rem; }
   .hero { background-size: auto 48%; padding-bottom: 6.25rem; }
   .hero p { max-width: 24ch; }
+  .hero:lang(zh-Hant) p { max-width: none; text-wrap: balance; }
+  .hero:lang(zh-Hant) p { max-width: none; text-wrap: balance; }
   .large h1.jp { font-size: 1.9rem; }
 }
 

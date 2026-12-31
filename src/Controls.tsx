@@ -1,14 +1,15 @@
 ﻿import { Search } from 'lucide-react';
 
-export function Picker<T extends string | number>({ label, options, value, onChange }: {
+export function Picker<T extends string | number>({ label, options, value, onChange, format }: {
   label: string;
   options: readonly T[];
+  format?: (value: T) => string;
   value: T;
   onChange: (value: T) => void;
 }) {
   return <div role="group" aria-label={label} className="flex gap-1.5 flex-wrap">
     {options.map(option => <button key={option} className="chip" aria-pressed={value === option}
-      onClick={() => onChange(option)}>{option}</button>)}
+      onClick={() => onChange(option)}>{format ? format(option) : option}</button>)}
   </div>;
 }
 

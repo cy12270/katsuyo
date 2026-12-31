@@ -1,6 +1,7 @@
 import { Pitch } from './Pitch';
 import { useEffect, useRef, useState } from 'react';
 import { Play, Square, Volume2 } from 'lucide-react';
+import { useText } from './i18n';
 import { chant } from './memoryPractice';
 import { MemoryRound } from './MemoryRound';
 import { keyboardRomaji } from './romaji';
@@ -11,6 +12,7 @@ function japaneseVoice() {
 }
 
 function ChantLines() {
+  const t = useText();
   const [active, setActive] = useState(-1);
   const [silent, setSilent] = useState(false);
   const cancel = useRef<() => void>(() => {});
@@ -74,25 +76,25 @@ function ChantLines() {
 
   return <>
     <div className="flex gap-3 flex-wrap items-center justify-between">
-      <p>Say the endings, then the て-form sound. Repeat each example aloud.</p>
+      <p>{t.chantHelp}</p>
       {active < 0
-        ? <button className="primary" onClick={() => play(0, true)}><Play size={17} />Play chant</button>
-        : <button className="primary" onClick={stop}><Square size={16} />Stop chant</button>}
+        ? <button className="primary" onClick={() => play(0, true)}><Play size={17} />{t.playChant}</button>
+        : <button className="primary" onClick={stop}><Square size={16} />{t.stopChant}</button>}
     </div>
-    {silent && <p role="status" className="text-sm text-slate-600">Japanese audio is unavailable. Follow the highlighted row and read it aloud.</p>}
+    {silent && <p role="status" className="text-sm text-slate-600">{t.silent}</p>}
     <div className="space-y-1">
       {chant.map(({ cue, answer, verb, form }, i) => {
         const exception = verb.id === 'iku';
         return <button className="chant-line" key={cue} aria-current={active === i}
           aria-describedby={'chant-pitch-' + verb.id}
-          onClick={() => play(i, false)} aria-label={'Play ' + cue + ' to ' + form.kanji + ', ' + form.romaji}>
+          onClick={() => play(i, false)} aria-label={t.play(cue, form.kanji + ', ' + form.romaji)}>
           <span>
             <strong lang="ja" className="jp">{cue} → {exception ? form.kanji : answer}</strong>
             <small>{exception ? 'iku → itte' : keyboardRomaji(cue.split('・').join(' ')) + ' → ' + keyboardRomaji(answer)}</small>
           </span>
           <span>
             <span lang="ja">{exception ? 'いく → いって' : verb.kanji + ' → ' + form.kanji}</span>
-            <small>{exception ? 'Exception to く' : verb.romaji + ' → ' + form.romaji}</small>
+            <small>{exception ? t.kuException : verb.romaji + ' → ' + form.romaji}</small>
           </span>
           <span className="chant-pitch" id={'chant-pitch-' + verb.id}>
             <Pitch verb={verb} /><span aria-hidden="true">→</span><Pitch verb={verb} type="te_form" />
@@ -101,16 +103,17 @@ function ChantLines() {
         </button>;
       })}
     </div>
-    <p className="text-sm text-slate-600">For the plain past, change て to た and で to だ. For example, 飲んで becomes 飲んだ.</p>
+    <p className="text-sm text-slate-600">{t.pastRule}</p>
   </>;
 }
 
 export function TeChant() {
+  const t = useText();
   const [recall, setRecall] = useState(false);
   return <section className="panel space-y-5">
     <div className="memory-heading">
-      <h2>て-form memory chant</h2>
-      <button className="chip" onClick={() => setRecall(!recall)}>{recall ? 'Back to chant' : 'Test my recall'}</button>
+      <h2>{t.chantTitle}</h2>
+      <button className="chip" onClick={() => setRecall(!recall)}>{recall ? t.backChant : t.recall}</button>
     </div>
     {recall ? <MemoryRound mode="Chant recall" /> : <ChantLines />}
   </section>;

@@ -2,6 +2,10 @@
 
 Katsuyō is a browser-based Japanese study app built with React, TypeScript, Vite and Tailwind CSS. Study grammar by approximate JLPT level, look up verb forms and practise with multiple-choice or typed answers.
 
+## Language
+
+Select **繁體中文** in the header or under **Settings → Language** to study in Traditional Chinese. Select **English** to switch back. The browser remembers your choice. Both languages share the same lesson links, bookmarks and progress. See the [Traditional Chinese terminology report](TRADITIONAL_CHINESE.md) for the glossary and translation decisions.
+
 ## Run locally
 
 Use Node.js 22.12+ and npm. No API key or backend is required.
@@ -68,7 +72,7 @@ The verb library and quiz feedback show long vowels with macrons. In quizzes and
 
 ## Phase 2 · Grammar learning
 
-Open **Learn → Grammar** to explore 276 grammar guides across N5–N1. Each guide includes the formation, meaning, a usage note and two translated examples. Search includes both sentences, their readings, English translations and usage notes.
+Open **Learn → Grammar** to explore 276 grammar guides across N5–N1. Each guide includes the formation, meaning, a usage note and two translated examples. Search includes both sentences, their readings, translations and usage notes. In Traditional Chinese, you can also search the original English text.
 
 1. Choose **Study & compare** on a card to open its guide. Use **Quiz this topic** for a single question.
 2. Turn **Furigana** on to show readings above kanji in grammar examples and quizzes. You can also change this under **Settings**. It starts off for existing and new learners.

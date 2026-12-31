@@ -48,7 +48,7 @@ export const pairs = comparisons;
 
 function buildUnits(level: Level, names: string[]) {
   return names.map((name, i) => ({
-    number: i + 1, name, route: 'learn/' + level.toLowerCase() + '/' + (i + 1),
+    level, number: i + 1, name, route: 'learn/' + level.toLowerCase() + '/' + (i + 1),
     lessons: topics.filter(t => t.level === level && t.unit === i + 1),
   }));
 }
