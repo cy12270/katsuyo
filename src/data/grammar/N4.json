@@ -1,21 +1,233 @@
 [
   {
-    "id": "grammar-0017",
-    "formation": "た-form + ことがある",
-    "meaning": "Describe past experience",
-    "usage": "Use the past form before こと for an experience at some point in life. Negate ある to say you have never done it.",
+    "id": "n4-01-01",
+    "formation": "Godan e-row + る／Ichidan stem + られる",
+    "meaning": "Show ability by changing the verb ending",
+    "usage": "Change 書く to 書ける and 食べる to 食べられる. The irregular forms are できる and 来られる. が often marks what you can do.",
+    "mistake": "Keep ら in formal 見られる. The shorter 見れる is common in conversation.",
     "examples": [
       {
-        "id": "grammar-0017-a",
-        "text": "富士山{ふじさん}に登{のぼ}っ[たことがある]。",
-        "translation": "I’ve climbed Mount Fuji before."
+        "id": "n4-01-01-a",
+        "text": "日本語{にほんご}が[読{よ}める]。",
+        "romaji": "Nihongo ga yomeru.",
+        "translation": "I can read Japanese.",
+        "distractor": "よむ"
       },
       {
-        "id": "grammar-0017-b",
-        "text": "納豆{なっとう}を食{た}べ[たことがない]。",
-        "translation": "I’ve never eaten natto."
+        "id": "n4-01-01-b",
+        "text": "ここで映画{えいが}が[見{み}られます]。",
+        "romaji": "Koko de eiga ga miraremasu.",
+        "translation": "You can watch films here."
       }
-    ]
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n4-01-02",
+    "formation": "Dictionary form + ことができる",
+    "meaning": "Describe an ability by turning the action into a noun",
+    "usage": "Turn an action into a noun with こと. This longer alternative to the potential form often appears in instructions.",
+    "mistake": "Avoid doubling the potential in 読めることができる. Use 読むことができる.",
+    "examples": [
+      {
+        "id": "n4-01-02-a",
+        "text": "ここで本{ほん}を[借{か}りることができます]。",
+        "romaji": "Koko de hon o kariru koto ga dekimasu.",
+        "translation": "You can borrow books here.",
+        "distractor": "かりたことがあります"
+      },
+      {
+        "id": "n4-01-02-b",
+        "text": "弟{おとうと}はまだ[泳{およ}ぐことができない]。",
+        "romaji": "Otōto wa mada oyogu koto ga dekinai.",
+        "translation": "My little brother still can’t swim."
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "grammar-0030",
+    "formation": "Passive verb れる／られる",
+    "meaning": "Describe being affected by someone else’s action",
+    "usage": "Use the Godan a-row plus れる (う changes to わ, as in 買う → 買われる), or the Ichidan stem plus られる. する becomes される and 来る becomes 来られる. Mark the agent with に. The affected person can be the subject even when someone else’s action causes inconvenience.",
+    "examples": [
+      {
+        "id": "grammar-0030-a",
+        "text": "先生{せんせい}に褒{ほ}め[られた]。",
+        "translation": "I was praised by my teacher.",
+        "romaji": "Sensei ni homerareta.",
+        "distractor": "させた"
+      },
+      {
+        "id": "grammar-0030-b",
+        "text": "弟{おとうと}に日記{にっき}を読{よ}ま[れた]。",
+        "translation": "My brother read my diary, to my annoyance.",
+        "romaji": "Otōto ni nikki o yomareta."
+      }
+    ],
+    "mistake": "Use 読まれた for “was read”. 読めた means “could read”.",
+    "unit": 1
+  },
+  {
+    "id": "grammar-0031",
+    "formation": "Causative verb せる／させる",
+    "meaning": "Make or let someone act",
+    "usage": "Use the Godan a-row plus せる (買う → 買わせる), or the Ichidan stem plus させる. する becomes させる and 来る becomes 来させる. The subject directs or permits another person to act.",
+    "examples": [
+      {
+        "id": "grammar-0031-a",
+        "text": "母{はは}は弟{おとうと}に野菜{やさい}を食{た}べ[させた]。",
+        "translation": "Mom made my brother eat vegetables.",
+        "romaji": "Haha wa otōto ni yasai o tabesaseta.",
+        "distractor": "られた"
+      },
+      {
+        "id": "grammar-0031-b",
+        "text": "先生{せんせい}は学生{がくせい}に本{ほん}を読{よ}ま[せた]。",
+        "translation": "The teacher had the students read a book.",
+        "romaji": "Sensei wa gakusei ni hon o yomaseta."
+      }
+    ],
+    "mistake": "Keep only one を in 母は弟に野菜を食べさせた. The person eating takes に.",
+    "unit": 1
+  },
+  {
+    "id": "n4-01-05",
+    "formation": "Godan o-row + う／Ichidan stem + よう",
+    "meaning": "Suggest a shared action casually",
+    "usage": "Use the plain volitional with friends. 行く becomes 行こう, する becomes しよう and 来る becomes 来よう. It can also voice a private resolution.",
+    "mistake": "Avoid 食べろう. Drop the final る of 食べる before よう.",
+    "examples": [
+      {
+        "id": "n4-01-05-a",
+        "text": "一緒{いっしょ}に[帰{かえ}ろう]。",
+        "romaji": "Issho ni kaerō.",
+        "translation": "Let’s go home together.",
+        "distractor": "かえるな"
+      },
+      {
+        "id": "n4-01-05-b",
+        "text": "ここで[休{やす}もう]。",
+        "romaji": "Koko de yasumō.",
+        "translation": "Let’s rest here."
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n4-01-06",
+    "formation": "Verb stem + ましょうか",
+    "meaning": "Offer to do something for someone",
+    "usage": "Remove ます and add ましょうか. When the action helps the listener, this offers your help and invites a reply.",
+    "mistake": "持ちましょうか offers to carry something. 持ちますか asks whether the listener will carry it.",
+    "examples": [
+      {
+        "id": "n4-01-06-a",
+        "text": "荷物{にもつ}を[持{も}ちましょうか]？",
+        "romaji": "Nimotsu o mochimashō ka?",
+        "translation": "Shall I carry your bags?",
+        "distractor": "もちますか"
+      },
+      {
+        "id": "n4-01-06-b",
+        "text": "窓{まど}を[閉{し}めましょうか]？",
+        "romaji": "Mado o shimemashō ka?",
+        "translation": "Shall I close the window?"
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n4-01-07",
+    "formation": "Godan e-row／Ichidan stem + ろ",
+    "meaning": "Give a blunt positive command",
+    "usage": "Change 走る to 走れ or 見る to 見ろ. する becomes しろ and 来る becomes 来い. Expect this forceful form in emergencies and shouted instructions.",
+    "mistake": "A bare imperative sounds harsh in a routine request. Use 待ってください with a stranger.",
+    "examples": [
+      {
+        "id": "n4-01-07-a",
+        "text": "危{あぶ}ない、[逃{に}げろ]。",
+        "romaji": "Abunai, nigero.",
+        "translation": "Watch out, run!",
+        "distractor": "にげるな"
+      },
+      {
+        "id": "n4-01-07-b",
+        "text": "そこで[止{と}まれ]。",
+        "romaji": "Soko de tomare.",
+        "translation": "Stop there!"
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n4-01-08",
+    "formation": "Dictionary form + な",
+    "meaning": "Order someone to stop or refrain",
+    "usage": "Attach な to the full dictionary form for a strong negative command. It occurs in warnings and signs.",
+    "mistake": "Keep the final る in 入るな. 入りな can sound like an instruction to enter.",
+    "examples": [
+      {
+        "id": "n4-01-08-a",
+        "text": "ここに[入{はい}るな]。",
+        "romaji": "Koko ni hairu na.",
+        "translation": "Keep out of here.",
+        "distractor": "はいれ"
+      },
+      {
+        "id": "n4-01-08-b",
+        "text": "その箱{はこ}を[開{あ}けるな]。",
+        "romaji": "Sono hako o akeru na.",
+        "translation": "Don’t open that box."
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n4-01-09",
+    "formation": "Verb stem + なさい",
+    "meaning": "Give a firm instruction to a child or student",
+    "usage": "Add なさい to the ます-stem. Parents and teachers use it to direct children or students firmly.",
+    "mistake": "Even with polite-sounding なさい, this is a directive. Avoid it when addressing a supervisor.",
+    "examples": [
+      {
+        "id": "n4-01-09-a",
+        "text": "早{はや}く[寝{ね}なさい]。",
+        "romaji": "Hayaku nenasai.",
+        "translation": "Go to bed early.",
+        "distractor": "ねるな"
+      },
+      {
+        "id": "n4-01-09-b",
+        "text": "名前{なまえ}を[書{か}きなさい]。",
+        "romaji": "Namae o kakinasai.",
+        "translation": "Write your name."
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n4-01-10",
+    "formation": "ない-form + でください",
+    "meaning": "Ask politely for an action to be avoided",
+    "usage": "Make the plain negative, then add でください. This is useful for public notices and spoken requests.",
+    "mistake": "Use 触らないでください. 触らなくてください mixes up the two negative connectors.",
+    "examples": [
+      {
+        "id": "n4-01-10-a",
+        "text": "ここで写真{しゃしん}を[撮{と}らないでください]。",
+        "romaji": "Koko de shashin o toranaide kudasai.",
+        "translation": "Please don’t take photos here.",
+        "distractor": "とってください"
+      },
+      {
+        "id": "n4-01-10-b",
+        "text": "まだ[帰{かえ}らないでください]。",
+        "romaji": "Mada kaeranaide kudasai.",
+        "translation": "Please don’t go home yet."
+      }
+    ],
+    "unit": 1
   },
   {
     "id": "grammar-0018",
@@ -26,248 +238,709 @@
       {
         "id": "grammar-0018-a",
         "text": "この靴{くつ}を履{は}い[てみます]。",
-        "translation": "I’ll try these shoes on."
+        "translation": "I’ll try these shoes on.",
+        "romaji": "Kono kutsu o haite mimasu.",
+        "distractor": "ておきます"
       },
       {
         "id": "grammar-0018-b",
         "text": "日本語{にほんご}で話{はな}し[てみた]。",
-        "translation": "I tried speaking in Japanese."
+        "translation": "I tried speaking in Japanese.",
+        "romaji": "Nihongo de hanashite mita."
       }
-    ]
+    ],
+    "mistake": "Use 食べてみる for a trial. 食べて見る with a literal 見る can suggest looking.",
+    "unit": 2
   },
   {
     "id": "grammar-0019",
     "formation": "て-form + おく",
-    "meaning": "Do something in preparation",
+    "meaning": "Use the full form to describe doing something in advance",
     "usage": "The action prepares for a later situation. In casual conversation ておく often contracts to とく and でおく to どく.",
     "examples": [
       {
         "id": "grammar-0019-a",
         "text": "切符{きっぷ}を買{か}っ[ておく]。",
-        "translation": "I’ll buy tickets in advance."
+        "translation": "I’ll buy tickets in advance.",
+        "romaji": "Kippu o katte oku.",
+        "distractor": "てみる"
       },
       {
         "id": "grammar-0019-b",
         "text": "会議{かいぎ}の前{まえ}に資料{しりょう}を読{よ}ん[でおきます]。",
-        "translation": "I’ll read the materials before the meeting."
+        "translation": "I’ll read the materials before the meeting.",
+        "romaji": "Kaigi no mae ni shiryō o yonde okimasu."
       }
-    ]
+    ],
+    "mistake": "Keep the small っ in 買っておく. 買うておく is not the standard Tokyo form.",
+    "unit": 2
   },
   {
     "id": "grammar-0020",
     "formation": "て-form + しまう",
-    "meaning": "Express regret over a completed action",
+    "meaning": "Express regret with the full completion ending",
     "usage": "Context supplies the regret. In a neutral setting the same form can mean finishing something completely. Casual forms include ちゃう and じゃう.",
     "examples": [
       {
         "id": "grammar-0020-a",
         "text": "鍵{かぎ}をなくし[てしまった]。",
-        "translation": "Unfortunately I lost my key."
+        "translation": "Unfortunately I lost my key.",
+        "romaji": "Kagi o nakushite shimatta.",
+        "distractor": "てはいけない"
       },
       {
         "id": "grammar-0020-b",
         "text": "電車{でんしゃ}に傘{かさ}を忘{わす}れ[てしまいました]。",
-        "translation": "Unfortunately I left my umbrella on the train."
+        "translation": "Unfortunately I left my umbrella on the train.",
+        "romaji": "Densha ni kasa o wasurete shimaimashita."
       }
-    ]
+    ],
+    "mistake": "The ending alone does not guarantee regret. Context can simply indicate completion.",
+    "unit": 2
+  },
+  {
+    "id": "n4-02-04",
+    "formation": "てしまう → ちゃう／でしまう → じゃう",
+    "meaning": "Express completion or regret in casual speech",
+    "usage": "In conversation compress てしまう to ちゃう and でしまう to じゃう. Put past tense on the final う.",
+    "mistake": "Use 読んじゃった for 読んでしまった. Keep the voiced sound.",
+    "examples": [
+      {
+        "id": "n4-02-04-a",
+        "text": "全部{ぜんぶ}[食{た}べちゃった]。",
+        "romaji": "Zenbu tabechatta.",
+        "translation": "I ate it all up.",
+        "distractor": "たべちゃう"
+      },
+      {
+        "id": "n4-02-04-b",
+        "text": "手紙{てがみ}を[読{よ}んじゃった]。",
+        "romaji": "Tegami o yonjatta.",
+        "translation": "I ended up reading the letter."
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n4-02-05",
+    "formation": "て-form + いる (ongoing action)",
+    "meaning": "Describe an action in progress",
+    "usage": "With an activity verb, ている shows what someone is doing at a particular moment. Put tense on いる.",
+    "mistake": "勉強する usually describes a habit or future action. Use 勉強している for right now.",
+    "examples": [
+      {
+        "id": "n4-02-05-a",
+        "text": "今{いま}、本{ほん}を[読{よ}んでいる]。",
+        "romaji": "Ima, hon o yonde iru.",
+        "translation": "I’m reading a book now.",
+        "distractor": "よんだ"
+      },
+      {
+        "id": "n4-02-05-b",
+        "text": "電話{でんわ}の時{とき}、[料理{りょうり}していた]。",
+        "romaji": "Denwa no toki, ryōri shite ita.",
+        "translation": "I was cooking when the phone rang."
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n4-02-06",
+    "formation": "て-form + いる (resulting state)",
+    "meaning": "Describe a state left by a change",
+    "usage": "With a change like opening or breaking, ている can describe the state that still holds.",
+    "mistake": "開いている can mean “is open”. Avoid assuming someone is still opening it.",
+    "examples": [
+      {
+        "id": "n4-02-06-a",
+        "text": "窓{まど}が[開{あ}いている]。",
+        "romaji": "Mado ga aite iru.",
+        "translation": "The window is open.",
+        "distractor": "あけている"
+      },
+      {
+        "id": "n4-02-06-b",
+        "text": "時計{とけい}が[壊{こわ}れています]。",
+        "romaji": "Tokei ga kowarete imasu.",
+        "translation": "The clock is broken."
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n4-02-07",
+    "formation": "Transitive て-form + ある",
+    "meaning": "Show a deliberately arranged state",
+    "usage": "Use a verb someone performs on an object. Mark the prepared object with が when describing what you see.",
+    "mistake": "Choose 開けてある for an intentionally opened window. 開く is intransitive, so 開いてある does not fit this pattern.",
+    "examples": [
+      {
+        "id": "n4-02-07-a",
+        "text": "机{つくえ}に地図{ちず}が[置{お}いてある]。",
+        "romaji": "Tsukue ni chizu ga oite aru.",
+        "translation": "Someone has left a map on the desk.",
+        "distractor": "おいていく"
+      },
+      {
+        "id": "n4-02-07-b",
+        "text": "席{せき}が[予約{よやく}してあります]。",
+        "romaji": "Seki ga yoyaku shite arimasu.",
+        "translation": "Seats have been reserved."
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n4-02-08",
+    "formation": "ておく → とく／でおく → どく",
+    "meaning": "Describe advance preparation informally",
+    "usage": "Contract ておく to とく and でおく to どく in conversation. The ending conjugates like 書く.",
+    "mistake": "Keep the small っ in 買っとく. 買いとく misses a beat.",
+    "examples": [
+      {
+        "id": "n4-02-08-a",
+        "text": "水{みず}を[買{か}っとく]。",
+        "romaji": "Mizu o kattoku.",
+        "translation": "I’ll buy water ahead of time.",
+        "distractor": "かっちゃった"
+      },
+      {
+        "id": "n4-02-08-b",
+        "text": "先{さき}に[読{よ}んどいた]。",
+        "romaji": "Saki ni yondoita.",
+        "translation": "I read it in advance."
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n4-02-09",
+    "formation": "て-form + くる (change up to now)",
+    "meaning": "Trace a change towards the present",
+    "usage": "Use きた when a trend has developed up to the speaker’s reference point. The change may continue.",
+    "mistake": "寒くなってきた describes cooling already felt. Use いく to project a trend ahead.",
+    "examples": [
+      {
+        "id": "n4-02-09-a",
+        "text": "空{そら}が[暗{くら}くなってきた]。",
+        "romaji": "Sora ga kuraku natte kita.",
+        "translation": "It’s getting dark.",
+        "distractor": "くらくなっていく"
+      },
+      {
+        "id": "n4-02-09-b",
+        "text": "人{ひと}が[増{ふ}えてきました]。",
+        "romaji": "Hito ga fuete kimashita.",
+        "translation": "More people have been arriving."
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n4-02-10",
+    "formation": "て-form + いく (future change)",
+    "meaning": "Project a continuing change forward",
+    "usage": "Add いく to describe a process continuing from now or another reference point into the future.",
+    "mistake": "Use 増えてきた when looking back at growth up to now. 増えていく points ahead.",
+    "examples": [
+      {
+        "id": "n4-02-10-a",
+        "text": "町{まち}はこれから[変{か}わっていく]。",
+        "romaji": "Machi wa kore kara kawatte iku.",
+        "translation": "The town will keep changing.",
+        "distractor": "かわってきた"
+      },
+      {
+        "id": "n4-02-10-b",
+        "text": "少{すこ}しずつ[慣{な}れていきます]。",
+        "romaji": "Sukoshi zutsu narete ikimasu.",
+        "translation": "I’ll gradually get used to it."
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n4-02-11",
+    "formation": "て-form + くる (round trip)",
+    "meaning": "Go do something and return",
+    "usage": "Use てくる when leaving the current place for a short errand with a return understood.",
+    "mistake": "買いに行く leaves the return unstated. 買ってくる includes coming back.",
+    "examples": [
+      {
+        "id": "n4-02-11-a",
+        "text": "パンを[買{か}ってきます]。",
+        "romaji": "Pan o katte kimasu.",
+        "translation": "I’ll go buy bread and come back.",
+        "distractor": "かっていきます"
+      },
+      {
+        "id": "n4-02-11-b",
+        "text": "外{そと}を[見{み}てくる]。",
+        "romaji": "Soto o mite kuru.",
+        "translation": "I’ll go look outside and be right back."
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n4-02-12",
+    "formation": "て-form + いく (before leaving)",
+    "meaning": "Do something here before moving on",
+    "usage": "The first action takes place before departure. いく carries the speaker or listener away from the reference point.",
+    "mistake": "食べに行く means going out to eat. 食べていく puts eating first.",
+    "examples": [
+      {
+        "id": "n4-02-12-a",
+        "text": "朝{あさ}ご飯{はん}を[食{た}べていく]。",
+        "romaji": "Asagohan o tabete iku.",
+        "translation": "I’ll eat breakfast before I go.",
+        "distractor": "たべにいく"
+      },
+      {
+        "id": "n4-02-12-b",
+        "text": "ここで[休{やす}んでいきませんか]？",
+        "romaji": "Koko de yasunde ikimasen ka?",
+        "translation": "Would you like to rest here before heading on?"
+      }
+    ],
+    "unit": 2
   },
   {
     "id": "grammar-0021",
     "formation": "て-form + もいい",
-    "meaning": "Give or ask for permission",
+    "meaning": "Ask or grant permission by saying something is OK",
     "usage": "A statement grants permission. Add ですか to ask for it. The て-form changes to で in examples such as 読んでもいい.",
     "examples": [
       {
         "id": "grammar-0021-a",
         "text": "ここで写真{しゃしん}を撮{と}っ[てもいい]です。",
-        "translation": "You may take photos here."
+        "translation": "You may take photos here.",
+        "romaji": "Koko de shashin o totte mo ii desu.",
+        "distractor": "てはいけない"
       },
       {
         "id": "grammar-0021-b",
         "text": "この辞書{じしょ}を使{つか}っ[てもいい]ですか。",
-        "translation": "May I use this dictionary?"
+        "translation": "May I use this dictionary?",
+        "romaji": "Kono jisho o tsukatte mo ii desu ka?"
       }
-    ]
+    ],
+    "mistake": "Keep も in the full permission pattern. 泳いでもいい uses で after 泳ぐ.",
+    "unit": 3
   },
   {
     "id": "grammar-0022",
     "formation": "て-form + はいけない",
-    "meaning": "Prohibit an action",
+    "meaning": "State a prohibition as a rule",
     "usage": "This states a rule or prohibition. The は is pronounced わ. In casual speech てはいけない often becomes ちゃいけない.",
     "examples": [
       {
         "id": "grammar-0022-a",
         "text": "ここで泳{およ}い[ではいけません]。",
-        "translation": "You mustn’t swim here."
+        "translation": "You mustn’t swim here.",
+        "romaji": "Koko de oyoide wa ikemasen.",
+        "distractor": "でもいいです"
       },
       {
         "id": "grammar-0022-b",
         "text": "この部屋{へや}に入{はい}っ[てはいけない]。",
-        "translation": "You mustn’t enter this room."
+        "translation": "You mustn’t enter this room.",
+        "romaji": "Kono heya ni haitte wa ikenai."
       }
-    ]
-  },
-  {
-    "id": "grammar-0023",
-    "formation": "Verb stem + ながら",
-    "meaning": "Perform two actions at once",
-    "usage": "The same person performs both actions. Put the background activity before ながら and the main activity at the end.",
-    "examples": [
-      {
-        "id": "grammar-0023-a",
-        "text": "音楽{おんがく}を聞{き}き[ながら]歩{ある}く。",
-        "translation": "I walk while listening to music."
-      },
-      {
-        "id": "grammar-0023-b",
-        "text": "朝{あさ}ご飯{はん}を食{た}べ[ながら]新聞{しんぶん}を読{よ}む。",
-        "translation": "I read the paper while eating breakfast."
-      }
-    ]
-  },
-  {
-    "id": "grammar-0024",
-    "formation": "た-form + ら",
-    "meaning": "Set a condition",
-    "usage": "Attach ら to the plain past form. The condition can refer to the future even though its form looks past.",
-    "examples": [
-      {
-        "id": "grammar-0024-a",
-        "text": "雨{あめ}が降{ふ}っ[たら]家{いえ}にいます。",
-        "translation": "If it rains I’ll stay home."
-      },
-      {
-        "id": "grammar-0024-b",
-        "text": "駅{えき}に着{つ}い[たら]電話{でんわ}してください。",
-        "translation": "Call me when you arrive at the station."
-      }
-    ]
+    ],
+    "mistake": "Use では after a voiced て-form, as in 泳いではいけない.",
+    "unit": 3
   },
   {
     "id": "grammar-0025",
     "formation": "た-form + ほうがいい",
-    "meaning": "Offer advice",
+    "meaning": "Recommend taking an action",
     "usage": "Use the た-form for positive advice about what to do next. For advice against an action use the negative form, as in 行かないほうがいい.",
     "examples": [
       {
         "id": "grammar-0025-a",
         "text": "早{はや}く寝{ね}[たほうがいい]。",
-        "translation": "You should go to bed early."
+        "translation": "You should go to bed early.",
+        "romaji": "Hayaku neta hō ga ii.",
+        "distractor": "ないほうがいい"
       },
       {
         "id": "grammar-0025-b",
         "text": "病院{びょういん}に行{い}っ[たほうがいい]です。",
-        "translation": "You should go to the hospital."
+        "translation": "You should go to the hospital.",
+        "romaji": "Byōin ni itta hō ga ii desu."
       }
-    ]
+    ],
+    "mistake": "For advice about a future action, the standard positive pattern still uses た, as in 寝たほうがいい.",
+    "unit": 3
+  },
+  {
+    "id": "n4-03-04",
+    "formation": "ない-form + ほうがいい",
+    "meaning": "Advise against an action",
+    "usage": "Put the plain negative before ほうがいい when warning someone about a choice.",
+    "mistake": "Use 行かないほうがいい for advice. 行かなかったほうがよかった looks back with regret.",
+    "examples": [
+      {
+        "id": "n4-03-04-a",
+        "text": "今日{きょう}は[走{はし}らないほうがいい]。",
+        "romaji": "Kyō wa hashiranai hō ga ii.",
+        "translation": "You’d better not run today.",
+        "distractor": "はしったほうがいい"
+      },
+      {
+        "id": "n4-03-04-b",
+        "text": "夜{よる}は[飲{の}まないほうがいい]です。",
+        "romaji": "Yoru wa nomanai hō ga ii desu.",
+        "translation": "It’s better to avoid drinking at night."
+      }
+    ],
+    "unit": 3
   },
   {
     "id": "grammar-0026",
-    "formation": "Verb without ない + なければならない",
-    "meaning": "State an obligation",
+    "formation": "ない-form minus ない + なければならない",
+    "meaning": "Express an obligation using the negative conditional",
     "usage": "Start with the ない-form and replace ない with なければならない. In conversation the ending is often shortened to なきゃ.",
     "examples": [
       {
         "id": "grammar-0026-a",
         "text": "もう帰{かえ}ら[なければならない]。",
-        "translation": "I have to go home now."
+        "translation": "I have to go home now.",
+        "romaji": "Mō kaeranakereba naranai.",
+        "distractor": "なくてもいい"
       },
       {
         "id": "grammar-0026-b",
         "text": "今日{きょう}中{じゅう}に払{はら}わ[なければならない]。",
-        "translation": "I must pay by the end of today."
+        "translation": "I must pay by the end of today.",
+        "romaji": "Kyōjū ni harawanakereba naranai."
       }
-    ]
+    ],
+    "mistake": "Remove the entire ない before adding なければならない. 行かないなければ repeats the negative.",
+    "unit": 3
   },
   {
-    "id": "grammar-0027",
-    "formation": "Plain clause + かもしれない",
-    "meaning": "Suggest a possibility",
-    "usage": "The speaker leaves room for doubt. A plain past verb allows speculation about a completed event. Omit だ after a noun.",
+    "id": "n4-03-06",
+    "formation": "ない → なくてもいい",
+    "meaning": "Remove the need to do something",
+    "usage": "Replace the final い of ない with くてもいい. This reassures the listener that skipping the action is acceptable.",
+    "mistake": "来なくてもいい leaves a choice. 来てはいけない forbids coming.",
     "examples": [
       {
-        "id": "grammar-0027-a",
-        "text": "明日{あした}は雪{ゆき}が降{ふ}る[かもしれない]。",
-        "translation": "It might snow tomorrow."
+        "id": "n4-03-06-a",
+        "text": "明日{あした}は[来{こ}なくてもいい]。",
+        "romaji": "Ashita wa konakute mo ii.",
+        "translation": "You don’t have to come tomorrow.",
+        "distractor": "こなければならない"
       },
       {
-        "id": "grammar-0027-b",
-        "text": "彼{かれ}はもう寝{ね}た[かもしれない]。",
-        "translation": "He might already be asleep."
+        "id": "n4-03-06-b",
+        "text": "名前{なまえ}は[書{か}かなくてもいい]です。",
+        "romaji": "Namae wa kakanakute mo ii desu.",
+        "translation": "You needn’t write your name."
       }
-    ]
+    ],
+    "unit": 3
   },
   {
-    "id": "grammar-0028",
-    "formation": "Verb stem + そうだ",
-    "meaning": "Infer an imminent event from appearances",
-    "usage": "Use the ます-stem when visible evidence suggests something is imminent. A plain verb before そうだ reports hearsay instead.",
+    "id": "n4-03-07",
+    "formation": "ない → なくてはいけない",
+    "meaning": "State a duty with なくては",
+    "usage": "Replace ない with なくては and finish with いけない. Use いけません in polite speech.",
+    "mistake": "Keep は after なくて in the full form. Dropping it breaks the pattern.",
     "examples": [
       {
-        "id": "grammar-0028-a",
-        "text": "雨{あめ}が降{ふ}り[そうだ]。",
-        "translation": "It looks about to rain."
+        "id": "n4-03-07-a",
+        "text": "薬{くすり}を[飲{の}まなくてはいけない]。",
+        "romaji": "Kusuri o nomanakute wa ikenai.",
+        "translation": "I have to take my medicine.",
+        "distractor": "のまなくてもいい"
       },
       {
-        "id": "grammar-0028-b",
-        "text": "コップが落{お}ち[そうだ]。",
-        "translation": "The glass looks like it’s about to fall."
+        "id": "n4-03-07-b",
+        "text": "毎日{まいにち}[練習{れんしゅう}しなくてはいけません]。",
+        "romaji": "Mainichi renshū shinakute wa ikemasen.",
+        "translation": "We must practise every day."
       }
-    ]
+    ],
+    "unit": 3
+  },
+  {
+    "id": "n4-03-08",
+    "formation": "ない-form + といけない",
+    "meaning": "Express everyday necessity with ないと",
+    "usage": "Attach といけない to a plain negative. In everyday talk the listener can often supply the ending after と.",
+    "mistake": "Do not replace ない with と. Keep the negative in 行かないといけない.",
+    "examples": [
+      {
+        "id": "n4-03-08-a",
+        "text": "もう[寝{ね}ないといけない]。",
+        "romaji": "Mō nenai to ikenai.",
+        "translation": "I have to go to bed now.",
+        "distractor": "ねなくてもいい"
+      },
+      {
+        "id": "n4-03-08-b",
+        "text": "駅{えき}まで[急{いそ}がないといけません]。",
+        "romaji": "Eki made isoganai to ikemasen.",
+        "translation": "We need to hurry to the station."
+      }
+    ],
+    "unit": 3
+  },
+  {
+    "id": "n4-03-09",
+    "formation": "て-form + もかまわない",
+    "meaning": "Say an action causes no inconvenience",
+    "usage": "Use かまわない after ても to say you have no objection. The polite version is かまいません.",
+    "mistake": "Avoid てもかまいます when granting permission. The expression uses a negative.",
+    "examples": [
+      {
+        "id": "n4-03-09-a",
+        "text": "ここに[座{すわ}ってもかまいません]。",
+        "romaji": "Koko ni suwatte mo kamaimasen.",
+        "translation": "I don’t mind if you sit here.",
+        "distractor": "すわってはいけません"
+      },
+      {
+        "id": "n4-03-09-b",
+        "text": "後{あと}で[返{かえ}してもかまわない]。",
+        "romaji": "Ato de kaeshite mo kamawanai.",
+        "translation": "It’s fine to return it later."
+      }
+    ],
+    "unit": 3
+  },
+  {
+    "id": "n4-03-10",
+    "formation": "ては → ちゃ／では → じゃ + だめ",
+    "meaning": "Give a casual warning against an action",
+    "usage": "In friendly speech, shorten てはだめ to ちゃだめ and ではだめ to じゃだめ. This is common with children.",
+    "mistake": "Use 飲んじゃだめ for 飲んではだめ. 飲んちゃだめ loses the voicing.",
+    "examples": [
+      {
+        "id": "n4-03-10-a",
+        "text": "まだ[見{み}ちゃだめ]。",
+        "romaji": "Mada micha dame.",
+        "translation": "No peeking yet.",
+        "distractor": "みてもいい"
+      },
+      {
+        "id": "n4-03-10-b",
+        "text": "これを[飲{の}んじゃだめ]。",
+        "romaji": "Kore o nonja dame.",
+        "translation": "Don’t drink this."
+      }
+    ],
+    "unit": 3
   },
   {
     "id": "grammar-0029",
     "formation": "Dictionary form + つもりだ",
-    "meaning": "State an intention",
+    "meaning": "State an intention already in mind",
     "usage": "Use this for a plan already in mind. A negative verb before つもり expresses an intention to avoid an action.",
     "examples": [
       {
         "id": "grammar-0029-a",
         "text": "来年{らいねん}留学{りゅうがく}する[つもりだ]。",
-        "translation": "I intend to study abroad next year."
+        "translation": "I intend to study abroad next year.",
+        "romaji": "Rainen ryūgaku suru tsumori da.",
+        "distractor": "そうだ"
       },
       {
         "id": "grammar-0029-b",
         "text": "週末{しゅうまつ}は家{いえ}で休{やす}む[つもりです]。",
-        "translation": "I plan to rest at home this weekend."
+        "translation": "I plan to rest at home this weekend.",
+        "romaji": "Shūmatsu wa ie de yasumu tsumori desu."
       }
-    ]
+    ],
+    "mistake": "Keep the verb plain. Use 行くつもりです rather than 行きますつもりです.",
+    "unit": 4
   },
   {
-    "id": "grammar-0030",
-    "formation": "Passive verb れる／られる",
-    "meaning": "Describe receiving an action",
-    "usage": "The subject receives or is affected by the action. Mark the person doing it with に. The passive can convey inconvenience.",
+    "id": "n4-04-02",
+    "formation": "Dictionary form／noun + の + 予定だ",
+    "meaning": "Describe a scheduled plan",
+    "usage": "Use a plain verb before 予定 or link an event noun with の. Schedules can belong to people or institutions.",
+    "mistake": "A verb attaches directly in 出発する予定. Avoid 出発するの予定.",
     "examples": [
       {
-        "id": "grammar-0030-a",
-        "text": "先生{せんせい}に褒{ほ}め[られた]。",
-        "translation": "I was praised by my teacher."
+        "id": "n4-04-02-a",
+        "text": "来週{らいしゅう}[出発{しゅっぱつ}する予定{よてい}です]。",
+        "romaji": "Raishū shuppatsu suru yotei desu.",
+        "translation": "We’re scheduled to leave next week.",
+        "distractor": "しゅっぱつしたよていです"
       },
       {
-        "id": "grammar-0030-b",
-        "text": "弟{おとうと}に日記{にっき}を読{よ}ま[れた]。",
-        "translation": "My brother read my diary, to my annoyance."
+        "id": "n4-04-02-b",
+        "text": "午後{ごご}は[会議{かいぎ}の予定{よてい}だ]。",
+        "romaji": "Gogo wa kaigi no yotei da.",
+        "translation": "A meeting is scheduled for the afternoon."
       }
-    ]
+    ],
+    "unit": 4
   },
   {
-    "id": "grammar-0031",
-    "formation": "Causative verb せる／させる",
-    "meaning": "Make or let someone act",
-    "usage": "The subject makes or allows someone else to act. When a direct object already takes を, mark the person acting with に.",
+    "id": "n4-04-03",
+    "formation": "Volitional + と思う",
+    "meaning": "Voice a tentative personal plan",
+    "usage": "Quote the volitional with と and add 思う. This lets the speaker state a plan they are considering.",
+    "mistake": "行くと思う predicts going. Use 行こうと思う to voice your intention.",
     "examples": [
       {
-        "id": "grammar-0031-a",
-        "text": "母{はは}は弟{おとうと}に野菜{やさい}を食{た}べ[させた]。",
-        "translation": "Mom made my brother eat vegetables."
+        "id": "n4-04-03-a",
+        "text": "今晩{こんばん}は[歩{ある}こうと思{おも}う]。",
+        "romaji": "Konban wa arukō to omou.",
+        "translation": "I think I’ll walk tonight.",
+        "distractor": "あるいたとおもう"
       },
       {
-        "id": "grammar-0031-b",
-        "text": "先生{せんせい}は学生{がくせい}に本{ほん}を読{よ}ま[せた]。",
-        "translation": "The teacher had the students read a book."
+        "id": "n4-04-03-b",
+        "text": "日本語{にほんご}を[習{なら}おうと思{おも}います]。",
+        "romaji": "Nihongo o naraō to omoimasu.",
+        "translation": "I’m thinking of learning Japanese."
       }
-    ]
+    ],
+    "unit": 4
+  },
+  {
+    "id": "n4-04-04",
+    "formation": "Volitional + とする",
+    "meaning": "Attempt an action or be about to act",
+    "usage": "The volitional before とする captures the moment of trying. A following が often introduces an interruption.",
+    "mistake": "Use 開けようとした for an attempt. 開けてみた says you tried opening it to see what happened.",
+    "examples": [
+      {
+        "id": "n4-04-04-a",
+        "text": "戸{と}を[開{あ}けようとした]が、動{うご}かなかった。",
+        "romaji": "To o akeyō to shita ga, ugokanakatta.",
+        "translation": "I tried to open the door, but it wouldn’t budge.",
+        "distractor": "あけた"
+      },
+      {
+        "id": "n4-04-04-b",
+        "text": "[寝{ね}ようとした]時{とき}、電話{でんわ}が鳴{な}った。",
+        "romaji": "Neyō to shita toki, denwa ga natta.",
+        "translation": "The phone rang just as I was about to sleep."
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "n4-04-05",
+    "formation": "Plain verb + ことにした",
+    "meaning": "Report a decision you made",
+    "usage": "Use a dictionary or negative verb before ことにする. The past ending した presents the choice as settled.",
+    "mistake": "Put the past on する. Use 行くことにした for a decision about a future trip.",
+    "examples": [
+      {
+        "id": "n4-04-05-a",
+        "text": "毎朝{まいあさ}[走{はし}ることにした]。",
+        "romaji": "Maiasa hashiru koto ni shita.",
+        "translation": "I decided to run every morning.",
+        "distractor": "はしることになった"
+      },
+      {
+        "id": "n4-04-05-b",
+        "text": "車{くるま}は[買{か}わないことにしました]。",
+        "romaji": "Kuruma wa kawanai koto ni shimashita.",
+        "translation": "I decided against buying a car."
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "n4-04-06",
+    "formation": "Plain verb + ことになった",
+    "meaning": "Announce an arrangement that was settled",
+    "usage": "Put a dictionary or negative form before ことになった. This reports the outcome without emphasising the decision maker.",
+    "mistake": "Do not assume なる always means somebody forced you. It can report a mutual agreement.",
+    "examples": [
+      {
+        "id": "n4-04-06-a",
+        "text": "大阪{おおさか}で[働{はたら}くことになった]。",
+        "romaji": "Ōsaka de hataraku koto ni natta.",
+        "translation": "It’s been arranged that I’ll work in Osaka.",
+        "distractor": "はたらくことにした"
+      },
+      {
+        "id": "n4-04-06-b",
+        "text": "金曜日{きんようび}に[会{あ}うことになりました]。",
+        "romaji": "Kin'yōbi ni au koto ni narimashita.",
+        "translation": "We’ve arranged to meet on Friday."
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "n4-04-07",
+    "formation": "Plain verb + ことにしている",
+    "meaning": "Describe a personal rule",
+    "usage": "The ongoing form of ことにする describes a policy you deliberately follow. Use ない for something you avoid.",
+    "mistake": "Use している for a continuing rule. した alone gives the decision point.",
+    "examples": [
+      {
+        "id": "n4-04-07-a",
+        "text": "毎日{まいにち}日記{にっき}を[書{か}くことにしている]。",
+        "romaji": "Mainichi nikki o kaku koto ni shite iru.",
+        "translation": "I make a point of keeping a daily diary.",
+        "distractor": "かくことにした"
+      },
+      {
+        "id": "n4-04-07-b",
+        "text": "夜{よる}はコーヒーを[飲{の}まないことにしています]。",
+        "romaji": "Yoru wa kōhī o nomanai koto ni shite imasu.",
+        "translation": "I make it a rule to avoid coffee at night."
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "n4-04-08",
+    "formation": "Plain verb + ことになっている",
+    "meaning": "Explain a standing rule or arrangement",
+    "usage": "Use ことになっている for a convention, timetable or agreed procedure currently in force.",
+    "mistake": "A person’s private habit usually takes ことにしている. Check whose rule it is.",
+    "examples": [
+      {
+        "id": "n4-04-08-a",
+        "text": "ここでは靴{くつ}を[脱{ぬ}ぐことになっています]。",
+        "romaji": "Koko de wa kutsu o nugu koto ni natte imasu.",
+        "translation": "The rule here is to take off your shoes.",
+        "distractor": "ぬぐことにしています"
+      },
+      {
+        "id": "n4-04-08-b",
+        "text": "授業{じゅぎょう}は九時{くじ}に[始{はじ}まることになっている]。",
+        "romaji": "Jugyō wa kuji ni hajimaru koto ni natte iru.",
+        "translation": "Classes are scheduled to start at nine."
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "n4-04-09",
+    "formation": "Plain verb + ようにしている",
+    "meaning": "Describe a conscious ongoing effort",
+    "usage": "Put the behaviour you aim for before ようにしている. It can be a positive habit or something you try to avoid.",
+    "mistake": "Use the dictionary form for a desired habit. 早く寝たようだ means it seems someone went to bed early.",
+    "examples": [
+      {
+        "id": "n4-04-09-a",
+        "text": "毎日{まいにち}野菜{やさい}を[食{た}べるようにしている]。",
+        "romaji": "Mainichi yasai o taberu yō ni shite iru.",
+        "translation": "I try to eat vegetables every day.",
+        "distractor": "たべたことがある"
+      },
+      {
+        "id": "n4-04-09-b",
+        "text": "無理{むり}を[しないようにしています]。",
+        "romaji": "Muri o shinai yō ni shite imasu.",
+        "translation": "I try not to overdo it."
+      }
+    ],
+    "unit": 4
   },
   {
     "id": "grammar-0032",
@@ -278,13 +951,1996 @@
       {
         "id": "grammar-0032-a",
         "text": "漢字{かんじ}が読{よ}める[ようになった]。",
-        "translation": "I can read kanji now."
+        "translation": "I can read kanji now.",
+        "romaji": "Kanji ga yomeru yō ni natta.",
+        "distractor": "はずがない"
       },
       {
         "id": "grammar-0032-b",
         "text": "一人{ひとり}で泳{およ}げる[ようになりました]。",
-        "translation": "I’ve learned to swim on my own."
+        "translation": "I’ve learned to swim on my own.",
+        "romaji": "Hitori de oyogeru yō ni narimashita."
       }
-    ]
+    ],
+    "mistake": "Use 読めるようになった for a new ability. 読むようになった means you started reading regularly.",
+    "unit": 4
+  },
+  {
+    "id": "grammar-0024",
+    "formation": "た-form + ら",
+    "meaning": "Use a past-form ending to mean “if” or “when”",
+    "usage": "Attach ら to the plain past form. A future event can take this pattern too. Use it to give instructions that depend on something happening first.",
+    "examples": [
+      {
+        "id": "grammar-0024-a",
+        "text": "雨{あめ}が降{ふ}っ[たら]家{いえ}にいます。",
+        "translation": "If it rains I’ll stay home.",
+        "romaji": "Ame ga futtara ie ni imasu.",
+        "distractor": "ても"
+      },
+      {
+        "id": "grammar-0024-b",
+        "text": "駅{えき}に着{つ}い[たら]電話{でんわ}してください。",
+        "translation": "Call me when you arrive at the station.",
+        "romaji": "Eki ni tsuitara denwa shite kudasai."
+      }
+    ],
+    "mistake": "For a future condition use the past-shaped form plus ら. 雨が降るたら combines two verb endings.",
+    "unit": 5
+  },
+  {
+    "id": "n4-05-02",
+    "formation": "Plain nonpast + と (condition)",
+    "meaning": "Present a result that follows regularly or automatically",
+    "usage": "Follow a plain verb with と for something that regularly happens under that condition. This also works for directions.",
+    "mistake": "Avoid a request like 着くと電話してください. Use 着いたら for that instruction.",
+    "examples": [
+      {
+        "id": "n4-05-02-a",
+        "text": "春{はる}に[なると]花{はな}が咲{さ}く。",
+        "romaji": "Haru ni naru to hana ga saku.",
+        "translation": "Flowers bloom when spring comes.",
+        "distractor": "なるのに"
+      },
+      {
+        "id": "n4-05-02-b",
+        "text": "ここを[押{お}すと]ドアが開{あ}く。",
+        "romaji": "Koko o osu to doa ga aku.",
+        "translation": "When you press here the door opens."
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "n4-05-03",
+    "formation": "Godan e-row + ば／Ichidan stem + れば",
+    "meaning": "Use the e-row plus ば to give a condition for a result",
+    "usage": "Change the last Godan sound to the e-row and add ば. For Ichidan verbs use れば. する becomes すれば and 来る becomes 来れば.",
+    "mistake": "Use 書けば, not 書くば. The final vowel changes before ば.",
+    "examples": [
+      {
+        "id": "n4-05-03-a",
+        "text": "毎日{まいにち}[読{よ}めば]速{はや}くなる。",
+        "romaji": "Mainichi yomeba hayaku naru.",
+        "translation": "If you read daily, you’ll get faster.",
+        "distractor": "よむば"
+      },
+      {
+        "id": "n4-05-03-b",
+        "text": "今{いま}[出{で}れば]間{ま}に合{あ}う。",
+        "romaji": "Ima dereba ma ni au.",
+        "translation": "If we leave now we’ll be on time."
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "n4-05-04",
+    "formation": "Plain verb／noun + なら",
+    "meaning": "Respond to a proposed situation",
+    "usage": "Take up a plan, topic or assumption with なら. Advice may concern something to do before the proposed event.",
+    "mistake": "旅行に行ったら suggests after departure. Use 行くなら for advice before leaving.",
+    "examples": [
+      {
+        "id": "n4-05-04-a",
+        "text": "京都{きょうと}に[行{い}くなら]地図{ちず}を持{も}っていって。",
+        "romaji": "Kyōto ni iku nara chizu o motte itte.",
+        "translation": "If you’re going to Kyoto, take a map.",
+        "distractor": "いったのに"
+      },
+      {
+        "id": "n4-05-04-b",
+        "text": "[昼{ひる}ご飯{はん}なら]ここがいい。",
+        "romaji": "Hirugohan nara koko ga ii.",
+        "translation": "If it’s lunch you want, this place is good."
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "n4-05-05",
+    "formation": "い-adjective → ければ",
+    "meaning": "Make a condition from a quality",
+    "usage": "Replace the final い with ければ. The irregular adjective いい uses よければ.",
+    "mistake": "Avoid 高いければ. Remove the final い before adding ければ.",
+    "examples": [
+      {
+        "id": "n4-05-05-a",
+        "text": "[安{やす}ければ]買{か}います。",
+        "romaji": "Yasukereba kaimasu.",
+        "translation": "If it’s cheap, I’ll buy it.",
+        "distractor": "やすいければ"
+      },
+      {
+        "id": "n4-05-05-b",
+        "text": "天気{てんき}が[よければ]歩{ある}こう。",
+        "romaji": "Tenki ga yokereba arukō.",
+        "translation": "Let’s walk if the weather is good."
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "n4-05-06",
+    "formation": "Noun／な-adjective + だったら",
+    "meaning": "Imagine a state or identity as a condition",
+    "usage": "Replace だ with だったら. The condition can concern tomorrow even though だった looks past.",
+    "mistake": "Use 暇だったら. 暇なだったら incorrectly retains the noun-linking な.",
+    "examples": [
+      {
+        "id": "n4-05-06-a",
+        "text": "明日{あした}[暇{ひま}だったら]遊{あそ}ぼう。",
+        "romaji": "Ashita hima dattara asobō.",
+        "translation": "Let’s hang out if you’re free tomorrow.",
+        "distractor": "ひまなだったら"
+      },
+      {
+        "id": "n4-05-06-b",
+        "text": "[雨{あめ}だったら]中止{ちゅうし}です。",
+        "romaji": "Ame dattara chūshi desu.",
+        "translation": "If it rains, it’s cancelled."
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "n4-05-07",
+    "formation": "ない → なければ (condition)",
+    "meaning": "Set a negative condition",
+    "usage": "Change the last い of the negative to ければ. A separate result follows, often something that depends on the missing action.",
+    "mistake": "なければ alone can mean “if you don’t”. Read the ending before interpreting it as a duty.",
+    "examples": [
+      {
+        "id": "n4-05-07-a",
+        "text": "[急{いそ}がなければ]遅{おく}れるよ。",
+        "romaji": "Isoganakereba okureru yo.",
+        "translation": "If we don’t hurry we’ll be late.",
+        "distractor": "いそげば"
+      },
+      {
+        "id": "n4-05-07-b",
+        "text": "雨{あめ}が[降{ふ}らなければ]行{い}きます。",
+        "romaji": "Ame ga furanakereba ikimasu.",
+        "translation": "I’ll go if it doesn’t rain."
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "n4-05-08",
+    "formation": "た-form + らどうですか",
+    "meaning": "Make a suggestion as a question",
+    "usage": "Add どうですか after a たら condition to propose an option. Use a gentle tone to avoid sounding critical.",
+    "mistake": "Keep ら before どう. どうでしたか asks how something was.",
+    "examples": [
+      {
+        "id": "n4-05-08-a",
+        "text": "少{すこ}し[休{やす}んだらどうですか]？",
+        "romaji": "Sukoshi yasundara dō desu ka?",
+        "translation": "Why don’t you rest a little?",
+        "distractor": "やすんではいけませんか"
+      },
+      {
+        "id": "n4-05-08-b",
+        "text": "先生{せんせい}に[聞{き}いたらどうですか]？",
+        "romaji": "Sensei ni kiitara dō desu ka?",
+        "translation": "How about asking the teacher?"
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "grammar-0027",
+    "formation": "Plain clause + かもしれない",
+    "meaning": "Leave a possibility open without predicting it",
+    "usage": "The speaker leaves room for doubt. A plain past verb allows speculation about a completed event. Omit だ after a noun.",
+    "examples": [
+      {
+        "id": "grammar-0027-a",
+        "text": "明日{あした}は雪{ゆき}が降{ふ}る[かもしれない]。",
+        "translation": "It might snow tomorrow.",
+        "romaji": "Ashita wa yuki ga furu kamoshirenai.",
+        "distractor": "はずがない"
+      },
+      {
+        "id": "grammar-0027-b",
+        "text": "彼{かれ}はもう寝{ね}た[かもしれない]。",
+        "translation": "He might already be asleep.",
+        "romaji": "Kare wa mō neta kamoshirenai."
+      }
+    ],
+    "mistake": "Remove だ after a noun. Say 雨かもしれない rather than 雨だかもしれない.",
+    "unit": 6
+  },
+  {
+    "id": "n4-06-02",
+    "formation": "Plain predicate + でしょう",
+    "meaning": "Make a polite prediction",
+    "usage": "Add でしょう to a plain verb or い-adjective. After nouns and な-adjectives omit だ. Forecasts often use this form.",
+    "mistake": "Avoid 雨ですでしょう. Attach でしょう directly to 雨.",
+    "examples": [
+      {
+        "id": "n4-06-02-a",
+        "text": "明日{あした}は[晴{は}れるでしょう]。",
+        "romaji": "Ashita wa hareru deshō.",
+        "translation": "It will probably be sunny tomorrow.",
+        "distractor": "はれたそうです"
+      },
+      {
+        "id": "n4-06-02-b",
+        "text": "夜{よる}は[寒{さむ}いでしょう]。",
+        "romaji": "Yoru wa samui deshō.",
+        "translation": "It’ll probably be cold tonight."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "grammar-0028",
+    "formation": "Verb stem + そうだ (imminent event)",
+    "meaning": "Infer an imminent event from appearances",
+    "usage": "Use the ます-stem when visible evidence suggests something is imminent. A plain verb before そうだ reports hearsay instead.",
+    "examples": [
+      {
+        "id": "grammar-0028-a",
+        "text": "雨{あめ}が降{ふ}り[そうだ]。",
+        "translation": "It looks about to rain.",
+        "romaji": "Ame ga furisō da.",
+        "distractor": "ません"
+      },
+      {
+        "id": "grammar-0028-b",
+        "text": "コップが落{お}ち[そうだ]。",
+        "translation": "The glass looks like it’s about to fall.",
+        "romaji": "Koppu ga ochisō da."
+      }
+    ],
+    "mistake": "Use 降りそう for what the clouds suggest. 降るそう reports someone’s words.",
+    "unit": 6
+  },
+  {
+    "id": "n4-06-04",
+    "formation": "Plain sentence + そうだ",
+    "meaning": "Pass on a report using the full plain statement",
+    "usage": "Keep the complete plain predicate, including だ after a noun or な-adjective. Add そうだ to report someone else’s information.",
+    "mistake": "高そう means it looks expensive. Keep い in 高いそうだ to report a price opinion.",
+    "examples": [
+      {
+        "id": "n4-06-04-a",
+        "text": "明日{あした}は[雨{あめ}だそうです]。",
+        "romaji": "Ashita wa ame da sō desu.",
+        "translation": "I hear it will rain tomorrow.",
+        "distractor": "あめそうです"
+      },
+      {
+        "id": "n4-06-04-b",
+        "text": "駅{えき}が[移{うつ}るそうだ]。",
+        "romaji": "Eki ga utsuru sō da.",
+        "translation": "I hear the station is moving."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n4-06-05",
+    "formation": "Adjective stem + そうだ",
+    "meaning": "End a statement with a visual impression of a quality",
+    "usage": "Remove the final い of an い-adjective or use a な-adjective without な. Say よさそう for いい.",
+    "mistake": "おいしいそうだ reports what you heard. おいしそうだ describes what you see.",
+    "examples": [
+      {
+        "id": "n4-06-05-a",
+        "text": "この店{みせ}のケーキは[おいしそうだ]。",
+        "romaji": "Kono mise no kēki wa oishisō da.",
+        "translation": "The cake at this shop looks delicious.",
+        "distractor": "おいしいそうだ"
+      },
+      {
+        "id": "n4-06-05-b",
+        "text": "子供{こども}たちは[楽{たの}しそうです]。",
+        "romaji": "Kodomotachi wa tanoshisō desu.",
+        "translation": "The children look happy."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n4-06-06",
+    "formation": "Adjective stem + そうな／そうに",
+    "meaning": "Modify a noun or action with an impression",
+    "usage": "Use そうな before a noun and そうに before a verb to describe how something looks or how an action seems to be performed.",
+    "mistake": "Choose 楽しそうな人 for a person and 楽しそうに話す for the action.",
+    "examples": [
+      {
+        "id": "n4-06-06-a",
+        "text": "[暖{あたた}かそうな]服{ふく}ですね。",
+        "romaji": "Atatakasō na fuku desu ne.",
+        "translation": "Those clothes look warm.",
+        "distractor": "あたたかそうに"
+      },
+      {
+        "id": "n4-06-06-b",
+        "text": "妹{いもうと}は[嬉{うれ}しそうに]笑{わら}った。",
+        "romaji": "Imōto wa ureshisō ni waratta.",
+        "translation": "My sister smiled happily."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n4-06-07",
+    "formation": "Plain predicate + ようだ",
+    "meaning": "Use よう to draw a conclusion from clues",
+    "usage": "Use ようだ after a plain verb or い-adjective, な after a な-adjective and の after a noun. It signals an interpretation of evidence.",
+    "mistake": "Use 留守のようだ after the noun 留守. Avoid 留守だようだ.",
+    "examples": [
+      {
+        "id": "n4-06-07-a",
+        "text": "電気{でんき}が消{き}えた。もう[寝{ね}たようだ]。",
+        "romaji": "Denki ga kieta. Mō neta yō da.",
+        "translation": "The light went out. It seems they went to bed.",
+        "distractor": "ねるつもりだ"
+      },
+      {
+        "id": "n4-06-07-b",
+        "text": "この店{みせ}は[休{やす}みのようです]。",
+        "romaji": "Kono mise wa yasumi no yō desu.",
+        "translation": "This shop appears closed."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n4-06-08",
+    "formation": "Plain predicate + みたいだ",
+    "meaning": "Express an impression in casual speech",
+    "usage": "Use みたい after plain verbs, adjectives or nouns. It expresses an informal impression based on what you notice.",
+    "mistake": "Nouns attach directly. Use 休みみたい rather than 休みのみたい.",
+    "examples": [
+      {
+        "id": "n4-06-08-a",
+        "text": "バスが[遅{おく}れているみたい]。",
+        "romaji": "Basu ga okurete iru mitai.",
+        "translation": "Looks like the bus is late.",
+        "distractor": "おくれていないみたい"
+      },
+      {
+        "id": "n4-06-08-b",
+        "text": "駅{えき}は[静{しず}かみたいだ]。",
+        "romaji": "Eki wa shizuka mitai da.",
+        "translation": "The station seems quiet."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n4-06-09",
+    "formation": "Plain predicate + らしい (report)",
+    "meaning": "Report what seems true based on indirect information",
+    "usage": "Use らしい for something you gather from reports or indirect signs. Nouns and な-adjectives usually attach without だ.",
+    "mistake": "彼は学生らしい can mean “apparently a student”. Use context to distinguish typical behaviour.",
+    "examples": [
+      {
+        "id": "n4-06-09-a",
+        "text": "駅前{えきまえ}に店{みせ}が[できるらしい]。",
+        "romaji": "Ekimae ni mise ga dekiru rashii.",
+        "translation": "Apparently a shop is opening near the station.",
+        "distractor": "できたばかりだ"
+      },
+      {
+        "id": "n4-06-09-b",
+        "text": "兄{あに}は[忙{いそが}しいらしい]。",
+        "romaji": "Ani wa isogashii rashii.",
+        "translation": "It seems my brother is busy."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n4-06-10",
+    "formation": "Noun + らしい (typical quality)",
+    "meaning": "Describe a characteristic quality",
+    "usage": "Use らしい like an い-adjective to describe something characteristic of the noun. It can modify another noun directly.",
+    "mistake": "Avoid 春らしいな天気. らしい already behaves like an い-adjective.",
+    "examples": [
+      {
+        "id": "n4-06-10-a",
+        "text": "[春{はる}らしい]天気{てんき}だ。",
+        "romaji": "Haru rashii tenki da.",
+        "translation": "It’s typical spring weather.",
+        "distractor": "はるらしく"
+      },
+      {
+        "id": "n4-06-10-b",
+        "text": "[自分{じぶん}らしく]生{い}きたい。",
+        "romaji": "Jibun rashiku ikitai.",
+        "translation": "I want to live in a way that’s true to myself."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n4-06-11",
+    "formation": "Plain form + はずです",
+    "meaning": "State an expectation based on evidence",
+    "usage": "A timetable or known fact supports the conclusion. Use の with a noun and な with a な-adjective.",
+    "mistake": "Use 来るはず for an expected arrival. 来るつもり expresses a person’s plan.",
+    "examples": [
+      {
+        "id": "n4-06-11-a",
+        "text": "電車{でんしゃ}はもうすぐ[着{つ}くはずです]。",
+        "romaji": "Densha wa mō sugu tsuku hazu desu.",
+        "translation": "The train should arrive soon.",
+        "distractor": "つくはずがない"
+      },
+      {
+        "id": "n4-06-11-b",
+        "text": "今日{きょう}は[休{やす}みのはずです]。",
+        "romaji": "Kyō wa yasumi no hazu desu.",
+        "translation": "Today should be a day off."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n4-06-12",
+    "formation": "Plain form + はずがない",
+    "meaning": "Rule out an outcome on logical grounds",
+    "usage": "Negate the expectation itself with がない. This expresses a strong conviction that something cannot be true.",
+    "mistake": "来ないはず means you expect absence. 来るはずがない rejects arrival as impossible.",
+    "examples": [
+      {
+        "id": "n4-06-12-a",
+        "text": "彼{かれ}が[忘{わす}れるはずがない]。",
+        "romaji": "Kare ga wasureru hazu ga nai.",
+        "translation": "There’s no way he’d forget.",
+        "distractor": "わすれるはずです"
+      },
+      {
+        "id": "n4-06-12-b",
+        "text": "これが[本物{ほんもの}のはずがない]。",
+        "romaji": "Kore ga honmono no hazu ga nai.",
+        "translation": "This can’t be genuine."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n4-07-01",
+    "formation": "Giver が + recipient に + item をあげる",
+    "meaning": "Give something away from the speaker’s side",
+    "usage": "Use あげる when you give to someone else or describe a gift between others. Mark the recipient with に.",
+    "mistake": "For something given to you, switch the viewpoint to くれる or もらう.",
+    "examples": [
+      {
+        "id": "n4-07-01-a",
+        "text": "友達{ともだち}に花{はな}を[あげた]。",
+        "romaji": "Tomodachi ni hana o ageta.",
+        "translation": "I gave my friend flowers.",
+        "distractor": "もらった"
+      },
+      {
+        "id": "n4-07-01-b",
+        "text": "兄{あに}は妹{いもうと}に本{ほん}を[あげた]。",
+        "romaji": "Ani wa imōto ni hon o ageta.",
+        "translation": "My brother gave my sister a book."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n4-07-02",
+    "formation": "Giver が + item をくれる",
+    "meaning": "Describe a gift coming to you or your group",
+    "usage": "Make the giver the subject. The recipient is often omitted because it is clear the gift comes towards you.",
+    "mistake": "Avoid 私が友達にくれた for a gift you gave. Use あげた there.",
+    "examples": [
+      {
+        "id": "n4-07-02-a",
+        "text": "祖母{そぼ}がお菓子{かし}を[くれた]。",
+        "romaji": "Sobo ga okashi o kureta.",
+        "translation": "My grandmother gave me sweets.",
+        "distractor": "あげた"
+      },
+      {
+        "id": "n4-07-02-b",
+        "text": "友達{ともだち}が私{わたし}に地図{ちず}を[くれました]。",
+        "romaji": "Tomodachi ga watashi ni chizu o kuremashita.",
+        "translation": "A friend gave me a map."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n4-07-03",
+    "formation": "Receiver が + source に／から + item をもらう",
+    "meaning": "Describe receiving a gift in ordinary speech",
+    "usage": "Put the recipient in the subject position. Mark a person as the source with に or から. An organisation normally takes から.",
+    "mistake": "In 母に本をもらった, 母 is the giver. Do not translate に as the destination here.",
+    "examples": [
+      {
+        "id": "n4-07-03-a",
+        "text": "母{はは}に時計{とけい}を[もらった]。",
+        "romaji": "Haha ni tokei o moratta.",
+        "translation": "I received a watch from my mother.",
+        "distractor": "あげた"
+      },
+      {
+        "id": "n4-07-03-b",
+        "text": "学校{がっこう}から手紙{てがみ}を[もらいました]。",
+        "romaji": "Gakkō kara tegami o moraimashita.",
+        "translation": "I received a letter from school."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n4-07-04",
+    "formation": "Source に／から + item をいただく",
+    "meaning": "Humbly acknowledge receiving a gift",
+    "usage": "Use いただく when speaking respectfully about receiving something. The receiver belongs on your side of the interaction.",
+    "mistake": "Avoid 先生が私にいただいた for a gift from the teacher. Make 先生 the source.",
+    "examples": [
+      {
+        "id": "n4-07-04-a",
+        "text": "先生{せんせい}に本{ほん}を[いただいた]。",
+        "romaji": "Sensei ni hon o itadaita.",
+        "translation": "I received a book from my teacher.",
+        "distractor": "さしあげた"
+      },
+      {
+        "id": "n4-07-04-b",
+        "text": "お客様{きゃくさま}から花{はな}を[いただきました]。",
+        "romaji": "Okyakusama kara hana o itadakimashita.",
+        "translation": "We received flowers from a customer."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n4-07-05",
+    "formation": "て-form + あげる",
+    "meaning": "Do someone a favour",
+    "usage": "The subject performs an action for another person’s benefit. The main verb determines how to mark the person or object.",
+    "mistake": "Offering してあげます to a superior can sound patronising. Offer help with しましょうか.",
+    "examples": [
+      {
+        "id": "n4-07-05-a",
+        "text": "弟{おとうと}に本{ほん}を[読{よ}んであげた]。",
+        "romaji": "Otōto ni hon o yonde ageta.",
+        "translation": "I read my little brother a book.",
+        "distractor": "よんでもらった"
+      },
+      {
+        "id": "n4-07-05-b",
+        "text": "友達{ともだち}の荷物{にもつ}を[持{も}ってあげた]。",
+        "romaji": "Tomodachi no nimotsu o motte ageta.",
+        "translation": "I carried my friend’s bags for them."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n4-07-06",
+    "formation": "て-form + くれる",
+    "meaning": "Appreciate what someone does for your side",
+    "usage": "The helper is the subject. Use てくれる to show that their action benefited you or someone close to you.",
+    "mistake": "Use 友達が手伝ってくれた for a friend’s help. 私が reverses who performed it.",
+    "examples": [
+      {
+        "id": "n4-07-06-a",
+        "text": "姉{あね}が[手伝{てつだ}ってくれた]。",
+        "romaji": "Ane ga tetsudatte kureta.",
+        "translation": "My sister helped me out.",
+        "distractor": "てつだってあげた"
+      },
+      {
+        "id": "n4-07-06-b",
+        "text": "父{ちち}が駅{えき}まで[送{おく}ってくれた]。",
+        "romaji": "Chichi ga eki made okutte kureta.",
+        "translation": "My father gave me a lift to the station."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n4-07-07",
+    "formation": "Person に + て-form + もらう",
+    "meaning": "Describe receiving help in ordinary speech",
+    "usage": "Frame the event from the beneficiary’s perspective. Mark the person performing the action with に.",
+    "mistake": "Use 先生に教えてもらう. 先生が教えてもらう makes the teacher the learner.",
+    "examples": [
+      {
+        "id": "n4-07-07-a",
+        "text": "友達{ともだち}に写真{しゃしん}を[撮{と}ってもらった]。",
+        "romaji": "Tomodachi ni shashin o totte moratta.",
+        "translation": "I had a friend take a picture for me.",
+        "distractor": "とってあげた"
+      },
+      {
+        "id": "n4-07-07-b",
+        "text": "兄{あに}に自転車{じてんしゃ}を[直{なお}してもらった]。",
+        "romaji": "Ani ni jitensha o naoshite moratta.",
+        "translation": "My brother fixed my bike for me."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n4-07-08",
+    "formation": "て-form + いただく",
+    "meaning": "Humbly acknowledge someone’s assistance",
+    "usage": "Use this humble counterpart of てもらう to describe help from a person you treat with respect. Mark the helper with に.",
+    "mistake": "Keep the て-form. 見ていただく means having someone look, while 見ます means you look.",
+    "examples": [
+      {
+        "id": "n4-07-08-a",
+        "text": "先生{せんせい}に作文{さくぶん}を[見{み}ていただいた]。",
+        "romaji": "Sensei ni sakubun o mite itadaita.",
+        "translation": "My teacher kindly checked my essay.",
+        "distractor": "みてさしあげた"
+      },
+      {
+        "id": "n4-07-08-b",
+        "text": "部長{ぶちょう}に[説明{せつめい}していただきました]。",
+        "romaji": "Buchō ni setsumei shite itadakimashita.",
+        "translation": "The manager kindly explained it to me."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n4-08-01",
+    "formation": "Dictionary form／noun + の + 前に",
+    "meaning": "Place an action before an event",
+    "usage": "Use the dictionary form before 前に even when the whole story happened yesterday. The last verb sets the tense.",
+    "mistake": "Say 食べる前に, even if you already ate. Avoid 食べた前に.",
+    "examples": [
+      {
+        "id": "n4-08-01-a",
+        "text": "[寝{ね}る前{まえ}に]歯{は}を磨{みが}く。",
+        "romaji": "Neru mae ni ha o migaku.",
+        "translation": "I brush my teeth before bed.",
+        "distractor": "ねたあとで"
+      },
+      {
+        "id": "n4-08-01-b",
+        "text": "[授業{じゅぎょう}の前{まえ}に]水{みず}を飲{の}んだ。",
+        "romaji": "Jugyō no mae ni mizu o nonda.",
+        "translation": "I drank water before class."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n4-08-02",
+    "formation": "た-form／noun + の + 後で",
+    "meaning": "Place an action later with a word meaning “after”",
+    "usage": "Use the completed た-form before 後で. With an event noun insert の. A time gap is possible.",
+    "mistake": "For an action that will happen later, still say 食べた後で. 食べる後で is incorrect.",
+    "examples": [
+      {
+        "id": "n4-08-02-a",
+        "text": "[食{た}べた後{あと}で]散歩{さんぽ}しよう。",
+        "romaji": "Tabeta ato de sanpo shiyō.",
+        "translation": "Let’s take a walk after we eat.",
+        "distractor": "たべるまえに"
+      },
+      {
+        "id": "n4-08-02-b",
+        "text": "[仕事{しごと}の後{あと}で]会{あ}った。",
+        "romaji": "Shigoto no ato de atta.",
+        "translation": "We met after work."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n4-08-03",
+    "formation": "て-form + から (sequence)",
+    "meaning": "Link two steps with the て-form to specify their order",
+    "usage": "Attach から to the て-form to make the order explicit. This is useful for instructions and prerequisites.",
+    "mistake": "Use 洗ってから for “after washing”. 洗うから gives a reason.",
+    "examples": [
+      {
+        "id": "n4-08-03-a",
+        "text": "手{て}を[洗{あら}ってから]食{た}べてください。",
+        "romaji": "Te o aratte kara tabete kudasai.",
+        "translation": "Please wash your hands before eating.",
+        "distractor": "ているあいだに"
+      },
+      {
+        "id": "n4-08-03-b",
+        "text": "[確認{かくにん}してから]送{おく}ります。",
+        "romaji": "Kakunin shite kara okurimasu.",
+        "translation": "I’ll send it once I’ve checked."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "grammar-0023",
+    "formation": "Verb stem + ながら",
+    "meaning": "Perform two actions at once",
+    "usage": "The same person performs both actions. Put the background activity before ながら and the main activity at the end.",
+    "examples": [
+      {
+        "id": "grammar-0023-a",
+        "text": "音楽{おんがく}を聞{き}き[ながら]歩{ある}く。",
+        "translation": "I walk while listening to music.",
+        "romaji": "Ongaku o kikinagara aruku.",
+        "distractor": "に"
+      },
+      {
+        "id": "grammar-0023-b",
+        "text": "朝{あさ}ご飯{はん}を食{た}べ[ながら]新聞{しんぶん}を読{よ}む。",
+        "translation": "I read the paper while eating breakfast.",
+        "romaji": "Asagohan o tabenagara shinbun o yomu."
+      }
+    ],
+    "mistake": "Keep the same person for both actions. Use 間 or 間に if another person acts during the first activity.",
+    "unit": 8
+  },
+  {
+    "id": "n4-08-05",
+    "formation": "ている／noun + の + 間",
+    "meaning": "Describe what continues throughout a period",
+    "usage": "Use 間 for a time span filled by a second ongoing action or state. Different people can perform the two actions.",
+    "mistake": "For a single event within the interval, add に after 間.",
+    "examples": [
+      {
+        "id": "n4-08-05-a",
+        "text": "子供{こども}が[寝{ね}ている間{あいだ}]、本{ほん}を読{よ}んだ。",
+        "romaji": "Kodomo ga nete iru aida, hon o yonda.",
+        "translation": "I read while the child slept.",
+        "distractor": "ねるまえに"
+      },
+      {
+        "id": "n4-08-05-b",
+        "text": "[夏休{なつやす}みの間{あいだ}]、ずっと海{うみ}にいた。",
+        "romaji": "Natsuyasumi no aida, zutto umi ni ita.",
+        "translation": "I was by the sea throughout summer break."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n4-08-06",
+    "formation": "ている／noun + の + 間に",
+    "meaning": "Locate an event within a time window",
+    "usage": "Use 間に when a change or completed event happens at some point inside a longer period.",
+    "mistake": "Do not drop に when the focus is a brief event interrupting a longer activity.",
+    "examples": [
+      {
+        "id": "n4-08-06-a",
+        "text": "私{わたし}が[寝{ね}ている間{あいだ}に]雪{ゆき}が降{ふ}った。",
+        "romaji": "Watashi ga nete iru aida ni yuki ga futta.",
+        "translation": "It snowed while I was asleep.",
+        "distractor": "ねるまでに"
+      },
+      {
+        "id": "n4-08-06-b",
+        "text": "[休{やす}みの間{あいだ}に]本{ほん}を二冊{にさつ}読{よ}んだ。",
+        "romaji": "Yasumi no aida ni hon o nisatsu yonda.",
+        "translation": "I finished two books during the break."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n4-08-07",
+    "formation": "Plain verb + とき",
+    "meaning": "Use a verb to specify when another event takes place",
+    "usage": "Use dictionary form for an event still ahead at the reference point. Use た-form when the event has already happened.",
+    "mistake": "Choose 行くとき for the outward journey and 着いたとき for arrival. The main verb’s tense alone cannot decide.",
+    "examples": [
+      {
+        "id": "n4-08-07-a",
+        "text": "日本{にほん}に[行{い}く時{とき}]、空港{くうこう}で円{えん}を買{か}った。",
+        "romaji": "Nihon ni iku toki, kūkō de en o katta.",
+        "translation": "On my way to Japan I bought yen at the airport.",
+        "distractor": "ついたあとで"
+      },
+      {
+        "id": "n4-08-07-b",
+        "text": "駅{えき}に[着{つ}いた時{とき}]、雨{あめ}が降{ふ}っていた。",
+        "romaji": "Eki ni tsuita toki, ame ga futte ita.",
+        "translation": "It was raining when I arrived at the station."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n4-08-08",
+    "formation": "Noun + の／な-adjective + な + とき",
+    "meaning": "Name a time by a life stage or state",
+    "usage": "Use の after a noun and な after a な-adjective. An い-adjective goes directly before とき.",
+    "mistake": "Use 子供の時 and 暇な時. Avoid treating both words as nouns.",
+    "examples": [
+      {
+        "id": "n4-08-08-a",
+        "text": "[子供{こども}の時{とき}]、よく泳{およ}いだ。",
+        "romaji": "Kodomo no toki, yoku oyoida.",
+        "translation": "I often swam as a child.",
+        "distractor": "こどもなとき"
+      },
+      {
+        "id": "n4-08-08-b",
+        "text": "[暇{ひま}な時{とき}]、絵{え}を描{か}きます。",
+        "romaji": "Hima na toki, e o kakimasu.",
+        "translation": "I draw when I’m free."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n4-08-09",
+    "formation": "Time + まで",
+    "meaning": "Give the endpoint of a continuing action",
+    "usage": "Attach まで to a time or dictionary form. Something continues up to that boundary.",
+    "mistake": "A submission deadline needs までに. 五時まで describes activity lasting until five.",
+    "examples": [
+      {
+        "id": "n4-08-09-a",
+        "text": "[五時{ごじ}まで]働{はたら}きます。",
+        "romaji": "Goji made hatarakimasu.",
+        "translation": "I work until five.",
+        "distractor": "ごじまでに"
+      },
+      {
+        "id": "n4-08-09-b",
+        "text": "バスが[来{く}るまで]待{ま}とう。",
+        "romaji": "Basu ga kuru made matō.",
+        "translation": "Let’s wait until the bus comes."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n4-08-10",
+    "formation": "Time + までに",
+    "meaning": "Set a deadline for completing an action",
+    "usage": "Attach までに to a time or event. Complete the task at or before the stated point.",
+    "mistake": "Do not translate every English “by” with まで alone. A one-time return needs までに.",
+    "examples": [
+      {
+        "id": "n4-08-10-a",
+        "text": "[金曜日{きんようび}までに]出{だ}してください。",
+        "romaji": "Kin'yōbi made ni dashite kudasai.",
+        "translation": "Please submit it by Friday.",
+        "distractor": "きんようびから"
+      },
+      {
+        "id": "n4-08-10-b",
+        "text": "[寝{ね}るまでに]宿題{しゅくだい}を終{お}える。",
+        "romaji": "Neru made ni shukudai o oeru.",
+        "translation": "I’ll finish my homework by bedtime."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n4-08-11",
+    "formation": "ている + ところだ",
+    "meaning": "Zoom in on the middle of an action",
+    "usage": "Add ところ to a progressive verb to emphasise exactly what is happening at this moment.",
+    "mistake": "Use 今読んでいるところ for mid-action. 読むところ puts you just before starting.",
+    "examples": [
+      {
+        "id": "n4-08-11-a",
+        "text": "今{いま}、ご飯{はん}を[作{つく}っているところです]。",
+        "romaji": "Ima, gohan o tsukutte iru tokoro desu.",
+        "translation": "I’m right in the middle of cooking.",
+        "distractor": "つくったところです"
+      },
+      {
+        "id": "n4-08-11-b",
+        "text": "今{いま}、切符{きっぷ}を[買{か}っているところだ]。",
+        "romaji": "Ima, kippu o katte iru tokoro da.",
+        "translation": "I’m buying the tickets right now."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n4-08-12",
+    "formation": "た-form + ところだ",
+    "meaning": "Report an action just completed",
+    "usage": "Place ところだ after the た-form for a point immediately after completion. It answers questions about current progress.",
+    "mistake": "A graduation years ago rarely fits たところ. Use it for something that just happened.",
+    "examples": [
+      {
+        "id": "n4-08-12-a",
+        "text": "今{いま}[帰{かえ}ったところです]。",
+        "romaji": "Ima kaetta tokoro desu.",
+        "translation": "I’ve just got home.",
+        "distractor": "かえるところです"
+      },
+      {
+        "id": "n4-08-12-b",
+        "text": "ちょうど[食{た}べ終{お}わったところだ]。",
+        "romaji": "Chōdo tabeowatta tokoro da.",
+        "translation": "I’ve just finished eating."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n4-09-01",
+    "formation": "Plain clause + ので",
+    "meaning": "Give a reason as background",
+    "usage": "Attach ので to a plain verb or い-adjective. Use なので with nouns and な-adjectives. It often softens an explanation.",
+    "mistake": "Use 休みなので after a noun. Avoid 休みだので.",
+    "examples": [
+      {
+        "id": "n4-09-01-a",
+        "text": "雨{あめ}が[降{ふ}っているので]、家{いえ}にいます。",
+        "romaji": "Ame ga futte iru node, ie ni imasu.",
+        "translation": "I’m staying home because it’s raining.",
+        "distractor": "ふっているのに"
+      },
+      {
+        "id": "n4-09-01-b",
+        "text": "今日{きょう}は[休{やす}みなので]、店{みせ}は閉{し}まっています。",
+        "romaji": "Kyō wa yasumi na node, mise wa shimatte imasu.",
+        "translation": "The shop is closed because today is a holiday."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-09-02",
+    "formation": "Plain clause + し、…し",
+    "meaning": "List supporting reasons",
+    "usage": "Add し to complete predicates to suggest several reasons. Keep だ after a noun or な-adjective in plain speech.",
+    "mistake": "Use 静かだし for a plain positive description. 静かなし uses the wrong linker.",
+    "examples": [
+      {
+        "id": "n4-09-02-a",
+        "text": "この店{みせ}は[安{やす}いし、おいしいし]、よく来{く}る。",
+        "romaji": "Kono mise wa yasui shi, oishii shi, yoku kuru.",
+        "translation": "I come often because this place is cheap and tasty.",
+        "distractor": "たかいし、まずいし"
+      },
+      {
+        "id": "n4-09-02-b",
+        "text": "[静{しず}かだし、広{ひろ}いし]、ここがいい。",
+        "romaji": "Shizuka da shi, hiroi shi, koko ga ii.",
+        "translation": "It’s quiet and spacious, so I like it here."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-09-03",
+    "formation": "Dictionary form／noun + の + ために",
+    "meaning": "State the goal of a deliberate action",
+    "usage": "Place a goal before ために and the means after it. With a verb goal, the same person typically controls both actions.",
+    "mistake": "Use 合格するために for a chosen aim. For a desired ability like being able to read, ように is more natural.",
+    "examples": [
+      {
+        "id": "n4-09-03-a",
+        "text": "車{くるま}を[買{か}うために]貯金{ちょきん}する。",
+        "romaji": "Kuruma o kau tame ni chokin suru.",
+        "translation": "I’m saving to buy a car.",
+        "distractor": "かうのにために"
+      },
+      {
+        "id": "n4-09-03-b",
+        "text": "[健康{けんこう}のために]歩{ある}きます。",
+        "romaji": "Kenkō no tame ni arukimasu.",
+        "translation": "I walk for my health."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-09-04",
+    "formation": "Dictionary or negative verb + ように (purpose)",
+    "meaning": "Aim for a desired result or prevention",
+    "usage": "Put a state, potential verb or negative outcome to avoid before ように. Follow it with the action you take.",
+    "mistake": "Keep ない in 忘れないように when the aim is prevention. 忘れるように reverses it.",
+    "examples": [
+      {
+        "id": "n4-09-04-a",
+        "text": "後{うし}ろの人{ひと}にも[聞{き}こえるように]話{はな}した。",
+        "romaji": "Ushiro no hito ni mo kikoeru yō ni hanashita.",
+        "translation": "I spoke so people in the back could hear too.",
+        "distractor": "きこえないように"
+      },
+      {
+        "id": "n4-09-04-b",
+        "text": "[忘{わす}れないように]メモした。",
+        "romaji": "Wasurenai yō ni memo shita.",
+        "translation": "I wrote it down so I wouldn’t forget."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-09-05",
+    "formation": "Plain clause + のに (contrast)",
+    "meaning": "Express surprise at an unexpected result",
+    "usage": "Place a known circumstance before のに and a conflicting result after it. Nouns and な-adjectives take なのに.",
+    "mistake": "Keep な in 休日なのに. Avoid 休日だのに.",
+    "examples": [
+      {
+        "id": "n4-09-05-a",
+        "text": "[勉強{べんきょう}したのに]、試験{しけん}に落{お}ちた。",
+        "romaji": "Benkyō shita noni, shiken ni ochita.",
+        "translation": "I studied, yet I failed the exam.",
+        "distractor": "べんきょうしなかったので"
+      },
+      {
+        "id": "n4-09-05-b",
+        "text": "[日曜日{にちようび}なのに]、仕事{しごと}がある。",
+        "romaji": "Nichiyōbi na noni, shigoto ga aru.",
+        "translation": "It’s Sunday, yet I have work."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-09-06",
+    "formation": "て-form + も (concession)",
+    "meaning": "Keep a result unchanged even under a condition",
+    "usage": "Use ても after verbs, くても after い-adjectives and でも after nouns or な-adjectives. The result holds either way.",
+    "mistake": "For a possible future situation use 雨が降っても. 降ったのに usually assumes it actually rained.",
+    "examples": [
+      {
+        "id": "n4-09-06-a",
+        "text": "雨{あめ}が[降{ふ}っても]行{い}きます。",
+        "romaji": "Ame ga futte mo ikimasu.",
+        "translation": "I’ll go even if it rains.",
+        "distractor": "ふらなければ"
+      },
+      {
+        "id": "n4-09-06-b",
+        "text": "[高{たか}くても]買{か}いたい。",
+        "romaji": "Takakute mo kaitai.",
+        "translation": "I want to buy it even if it’s expensive."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-09-07",
+    "formation": "Clause + けれども／けど",
+    "meaning": "Link contrasting statements gently",
+    "usage": "Add けど to a plain or polite predicate. けれども is more formal. Plain nouns and な-adjectives use だけど.",
+    "mistake": "Use 好きだけど in plain speech. 好きなけど incorrectly uses the noun modifier.",
+    "examples": [
+      {
+        "id": "n4-09-07-a",
+        "text": "日本語{にほんご}は[難{むずか}しいけど]楽{たの}しい。",
+        "romaji": "Nihongo wa muzukashii kedo tanoshii.",
+        "translation": "Japanese is hard but fun.",
+        "distractor": "むずかしいから"
+      },
+      {
+        "id": "n4-09-07-b",
+        "text": "ここは[便利{べんり}だけど]高{たか}い。",
+        "romaji": "Koko wa benri da kedo takai.",
+        "translation": "It’s convenient here but expensive."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-09-08",
+    "formation": "Polite clause + が (lead-in)",
+    "meaning": "Ease into a request or question",
+    "usage": "Place が after a polite clause to set up the next request. The two parts need not contradict each other.",
+    "mistake": "Read すみませんが as a lead-in. A literal “but” can sound odd in English.",
+    "examples": [
+      {
+        "id": "n4-09-08-a",
+        "text": "[すみませんが]、駅{えき}はどこですか？",
+        "romaji": "Sumimasen ga, eki wa doko desu ka?",
+        "translation": "Excuse me, where is the station?",
+        "distractor": "すみませんを"
+      },
+      {
+        "id": "n4-09-08-b",
+        "text": "[失礼{しつれい}ですが]、お名前{なまえ}は？",
+        "romaji": "Shitsurei desu ga, onamae wa?",
+        "translation": "May I ask your name?"
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-09-09",
+    "formation": "て-form (cause) + reaction",
+    "meaning": "Give the cause of a feeling or inability",
+    "usage": "A て-form can lead into an emotion or an outcome beyond the speaker’s control. Adjectives use くて or で.",
+    "mistake": "Before a deliberate command or request, mark the reason clearly with から or ので.",
+    "examples": [
+      {
+        "id": "n4-09-09-a",
+        "text": "友達{ともだち}に[会{あ}えて]嬉{うれ}しい。",
+        "romaji": "Tomodachi ni aete ureshii.",
+        "translation": "I’m happy I got to see my friend.",
+        "distractor": "あえなくて"
+      },
+      {
+        "id": "n4-09-09-b",
+        "text": "[暑{あつ}くて]眠{ねむ}れなかった。",
+        "romaji": "Atsukute nemurenakatta.",
+        "translation": "It was so hot I couldn’t sleep."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-09-10",
+    "formation": "Noun + で (cause)",
+    "meaning": "Name the event behind an outcome",
+    "usage": "Use で with a cause such as illness, a storm or an accident. The following clause describes its effect.",
+    "mistake": "Do not confuse the cause with a location. 風邪で休む explains why someone is absent.",
+    "examples": [
+      {
+        "id": "n4-09-10-a",
+        "text": "[台風{たいふう}で]電車{でんしゃ}が止{と}まった。",
+        "romaji": "Taifū de densha ga tomatta.",
+        "translation": "The typhoon stopped the trains.",
+        "distractor": "たいふうを"
+      },
+      {
+        "id": "n4-09-10-b",
+        "text": "[病気{びょうき}で]学校{がっこう}を休{やす}んだ。",
+        "romaji": "Byōki de gakkō o yasunda.",
+        "translation": "I missed school because I was ill."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-09-11",
+    "formation": "Dictionary form + のに (use)",
+    "meaning": "Explain what a tool or resource is useful for",
+    "usage": "Attach のに to an action before expressions such as 便利だ, 使う or 必要だ. Here の turns the activity into a noun.",
+    "mistake": "Check the final predicate. 作るのに使う describes a use and expresses no surprise.",
+    "examples": [
+      {
+        "id": "n4-09-11-a",
+        "text": "この鍋{なべ}はスープを[作{つく}るのに]使{つか}う。",
+        "romaji": "Kono nabe wa sūpu o tsukuru no ni tsukau.",
+        "translation": "I use this pot to make soup.",
+        "distractor": "つくったあとで"
+      },
+      {
+        "id": "n4-09-11-b",
+        "text": "この地図{ちず}は道{みち}を[探{さが}すのに]便利{べんり}だ。",
+        "romaji": "Kono chizu wa michi o sagasu no ni benri da.",
+        "translation": "This map is handy for finding the way."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-09-12",
+    "formation": "Verb stem + に行く／に来る",
+    "meaning": "Give the purpose of a trip",
+    "usage": "Remove ます and add に before a motion verb. A destination can come earlier with へ or に.",
+    "mistake": "Use 食べに行く for going out to eat. 食べるに行く retains the dictionary ending.",
+    "examples": [
+      {
+        "id": "n4-09-12-a",
+        "text": "パンを[買{か}いに行{い}く]。",
+        "romaji": "Pan o kai ni iku.",
+        "translation": "I’ll go buy bread.",
+        "distractor": "かってきた"
+      },
+      {
+        "id": "n4-09-12-b",
+        "text": "友達{ともだち}が[遊{あそ}びに来{き}た]。",
+        "romaji": "Tomodachi ga asobi ni kita.",
+        "translation": "My friend came over to hang out."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n4-10-01",
+    "formation": "A は B より + adjective",
+    "meaning": "Name the benchmark following the main topic",
+    "usage": "Mark the standard with より. The adjective describes A. A positive or negative quality can be compared.",
+    "mistake": "In 犬は猫より大きい the dog is bigger. Avoid reversing the two nouns in translation.",
+    "examples": [
+      {
+        "id": "n4-10-01-a",
+        "text": "電車{でんしゃ}は[バスより]速{はや}い。",
+        "romaji": "Densha wa basu yori hayai.",
+        "translation": "The train is faster than the bus.",
+        "distractor": "バスほど"
+      },
+      {
+        "id": "n4-10-01-b",
+        "text": "今日{きょう}は[昨日{きのう}より]寒{さむ}い。",
+        "romaji": "Kyō wa kinō yori samui.",
+        "translation": "Today is colder than yesterday."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-10-02",
+    "formation": "A より B のほうが",
+    "meaning": "Single out the stronger or preferred alternative",
+    "usage": "Put the favoured item before のほうが. When both choices are understood, omit the より phrase.",
+    "mistake": "Keep の after a noun. Use 紅茶のほうが好き rather than 紅茶ほうが好き.",
+    "examples": [
+      {
+        "id": "n4-10-02-a",
+        "text": "犬{いぬ}より[猫{ねこ}のほうが]好{す}きだ。",
+        "romaji": "Inu yori neko no hō ga suki da.",
+        "translation": "I prefer cats to dogs.",
+        "distractor": "ねこほど"
+      },
+      {
+        "id": "n4-10-02-b",
+        "text": "[電車{でんしゃ}のほうが]楽{らく}です。",
+        "romaji": "Densha no hō ga raku desu.",
+        "translation": "The train is easier."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-10-03",
+    "formation": "Noun + ほど + negative",
+    "meaning": "Say one thing falls short of another",
+    "usage": "Place the benchmark before ほど. End with a negative predicate to express “not as … as”.",
+    "mistake": "Keep the negative ending in 東京ほど大きくない. A positive ending changes how ほど works.",
+    "examples": [
+      {
+        "id": "n4-10-03-a",
+        "text": "この町{まち}は[東京{とうきょう}ほど大{おお}きくない]。",
+        "romaji": "Kono machi wa Tōkyō hodo ōkikunai.",
+        "translation": "This town isn’t as big as Tokyo.",
+        "distractor": "とうきょうよりおおきい"
+      },
+      {
+        "id": "n4-10-03-b",
+        "text": "今日{きょう}は[昨日{きのう}ほど寒{さむ}くない]。",
+        "romaji": "Kyō wa kinō hodo samukunai.",
+        "translation": "Today isn’t as cold as yesterday."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-10-04",
+    "formation": "Noun + と同じくらい",
+    "meaning": "Compare two things as roughly equal",
+    "usage": "Use と to introduce the comparison partner and 同じくらい to express similar degree. Add の before a following noun.",
+    "mistake": "Use 同じくらいの高さ with の before 高さ. Drop の before a predicate like 高い.",
+    "examples": [
+      {
+        "id": "n4-10-04-a",
+        "text": "弟{おとうと}は[私{わたし}と同{おな}じくらい]背{せ}が高{たか}い。",
+        "romaji": "Otōto wa watashi to onaji kurai se ga takai.",
+        "translation": "My brother is about as tall as I am.",
+        "distractor": "わたしよりずっと"
+      },
+      {
+        "id": "n4-10-04-b",
+        "text": "[犬{いぬ}と同{おな}じくらいの]猫{ねこ}だ。",
+        "romaji": "Inu to onaji kurai no neko da.",
+        "translation": "It’s a cat about the size of a dog."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-10-05",
+    "formation": "Verb stem + やすい",
+    "meaning": "Describe an action as easy to perform",
+    "usage": "Attach やすい to the ます-stem. The result behaves like an い-adjective and can describe an object.",
+    "mistake": "Use 読みやすい, not 読むやすい. The ending follows the stem.",
+    "examples": [
+      {
+        "id": "n4-10-05-a",
+        "text": "この本{ほん}は[読{よ}みやすい]。",
+        "romaji": "Kono hon wa yomiyasui.",
+        "translation": "This book is easy to read.",
+        "distractor": "よみにくい"
+      },
+      {
+        "id": "n4-10-05-b",
+        "text": "この靴{くつ}は[歩{ある}きやすい]です。",
+        "romaji": "Kono kutsu wa arukiyasui desu.",
+        "translation": "These shoes are easy to walk in."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-10-06",
+    "formation": "Verb stem + にくい",
+    "meaning": "Describe difficulty performing an action",
+    "usage": "Put にくい after the ます-stem to describe an obstacle or an awkward task. It conjugates like an い-adjective.",
+    "mistake": "Do not use the negative stem. 言いにくい means hard to say, while 言えない means cannot say.",
+    "examples": [
+      {
+        "id": "n4-10-06-a",
+        "text": "この字{じ}は[読{よ}みにくい]。",
+        "romaji": "Kono ji wa yominikui.",
+        "translation": "This character is hard to read.",
+        "distractor": "よみやすい"
+      },
+      {
+        "id": "n4-10-06-b",
+        "text": "この道{みち}は[歩{ある}きにくかった]。",
+        "romaji": "Kono michi wa arukinikukatta.",
+        "translation": "This road was hard to walk on."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-10-07",
+    "formation": "Verb or adjective stem + すぎる",
+    "meaning": "Show that something exceeds a suitable degree",
+    "usage": "Use a verb stem, remove い from an い-adjective or take a な-adjective without な. Conjugate すぎる as an Ichidan verb.",
+    "mistake": "Use 高すぎる. Keeping い in 高いすぎる adds an extra ending.",
+    "examples": [
+      {
+        "id": "n4-10-07-a",
+        "text": "昨日{きのう}は[食{た}べすぎた]。",
+        "romaji": "Kinō wa tabesugita.",
+        "translation": "I ate too much yesterday.",
+        "distractor": "たべすぎなかった"
+      },
+      {
+        "id": "n4-10-07-b",
+        "text": "この靴{くつ}は[高{たか}すぎます]。",
+        "romaji": "Kono kutsu wa takasugimasu.",
+        "translation": "These shoes are too expensive."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-10-08",
+    "formation": "あまり + negative predicate",
+    "meaning": "Limit the degree or frequency of something",
+    "usage": "Place あまり before a negative verb or adjective to mean “not very” or “not often”.",
+    "mistake": "Keep the final negative. あまり in a positive construction can express excess instead.",
+    "examples": [
+      {
+        "id": "n4-10-08-a",
+        "text": "肉{にく}は[あまり食{た}べません]。",
+        "romaji": "Niku wa amari tabemasen.",
+        "translation": "I don’t eat meat very often.",
+        "distractor": "よくたべます"
+      },
+      {
+        "id": "n4-10-08-b",
+        "text": "今日{きょう}は[あまり暑{あつ}くない]。",
+        "romaji": "Kyō wa amari atsukunai.",
+        "translation": "It isn’t very hot today."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-10-09",
+    "formation": "Noun or quantity + だけ",
+    "meaning": "Limit the scope neutrally to one item or amount",
+    "usage": "Attach だけ after the limited item. A positive predicate can state a simple limit without implying disappointment.",
+    "mistake": "A negative after だけ changes what is excluded. 水だけ飲む already means only water.",
+    "examples": [
+      {
+        "id": "n4-10-09-a",
+        "text": "[水{みず}だけ]飲{の}みます。",
+        "romaji": "Mizu dake nomimasu.",
+        "translation": "I’ll drink only water.",
+        "distractor": "みずも"
+      },
+      {
+        "id": "n4-10-09-b",
+        "text": "[一人{ひとり}だけ]来{き}た。",
+        "romaji": "Hitori dake kita.",
+        "translation": "Just one person came."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-10-10",
+    "formation": "Noun or quantity + しか + negative",
+    "meaning": "Emphasise how little is available",
+    "usage": "Place しか after the item or number and end with a negative. It often suggests the amount is inadequate.",
+    "mistake": "Use 百円しかない. 百円しかある is missing the required negative.",
+    "examples": [
+      {
+        "id": "n4-10-10-a",
+        "text": "財布{さいふ}に[百円{ひゃくえん}しかない]。",
+        "romaji": "Saifu ni hyakuen shika nai.",
+        "translation": "I’ve only got a hundred yen in my wallet.",
+        "distractor": "ひゃくえんしかある"
+      },
+      {
+        "id": "n4-10-10-b",
+        "text": "[水{みず}しか飲{の}まない]。",
+        "romaji": "Mizu shika nomanai.",
+        "translation": "I drink nothing but water."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-10-11",
+    "formation": "Noun + ばかり",
+    "meaning": "Point out an excessive concentration of one thing",
+    "usage": "Use ばかり after a noun for a repeated choice or an overwhelming proportion. It can convey criticism.",
+    "mistake": "お菓子ばかり suggests a pattern. Use お菓子だけ for an exact restriction on one occasion.",
+    "examples": [
+      {
+        "id": "n4-10-11-a",
+        "text": "弟{おとうと}は[お菓子{かし}ばかり]食{た}べる。",
+        "romaji": "Otōto wa okashi bakari taberu.",
+        "translation": "My brother eats sweets all the time.",
+        "distractor": "おかしをたまに"
+      },
+      {
+        "id": "n4-10-11-b",
+        "text": "最近{さいきん}は[雨{あめ}ばかり]だ。",
+        "romaji": "Saikin wa ame bakari da.",
+        "translation": "It’s been nothing but rain lately."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-10-12",
+    "formation": "て-form + ばかりいる",
+    "meaning": "Complain about someone constantly doing one thing",
+    "usage": "Insert ばかり between the て-form and いる. The speaker feels too much time goes into that activity.",
+    "mistake": "寝てばかりいる describes a habit. 寝たばかり means someone just went to bed.",
+    "examples": [
+      {
+        "id": "n4-10-12-a",
+        "text": "兄{あに}は[寝{ね}てばかりいる]。",
+        "romaji": "Ani wa nete bakari iru.",
+        "translation": "My brother does nothing but sleep.",
+        "distractor": "ねたばかりだ"
+      },
+      {
+        "id": "n4-10-12-b",
+        "text": "休日{きゅうじつ}はテレビを[見{み}てばかりいます]。",
+        "romaji": "Kyūjitsu wa terebi o mite bakari imasu.",
+        "translation": "On days off I spend all my time watching TV."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n4-11-01",
+    "formation": "た-form + り、た-form + りする",
+    "meaning": "Give a sample of activities",
+    "usage": "Add り to each past plain form, including だ endings like 読んだ. End with する, which carries tense for the whole list.",
+    "mistake": "Do not end a formal sentence at the final り. Finish with します or しました.",
+    "examples": [
+      {
+        "id": "n4-11-01-a",
+        "text": "日曜日{にちようび}は[読{よ}んだり書{か}いたりする]。",
+        "romaji": "Nichiyōbi wa yondari kaitari suru.",
+        "translation": "On Sundays I do things like reading and writing.",
+        "distractor": "よむたりかくたりする"
+      },
+      {
+        "id": "n4-11-01-b",
+        "text": "海{うみ}で[泳{およ}いだり遊{あそ}んだりした]。",
+        "romaji": "Umi de oyoidari asondari shita.",
+        "translation": "We swam and played at the beach, among other things."
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-02",
+    "formation": "Noun + や + noun + など",
+    "meaning": "Give a non-exhaustive list of things",
+    "usage": "Use や between representative nouns. Add など to signal more examples are possible. Place the case particle after the list.",
+    "mistake": "Use や with nouns. For actions like reading and writing, use 読んだり書いたりする.",
+    "examples": [
+      {
+        "id": "n4-11-02-a",
+        "text": "[本{ほん}や雑誌{ざっし}など]を買{か}った。",
+        "romaji": "Hon ya zasshi nado o katta.",
+        "translation": "I bought books, magazines and the like.",
+        "distractor": "ほんとざっししか"
+      },
+      {
+        "id": "n4-11-02-b",
+        "text": "[京都{きょうと}や奈良{なら}など]に行{い}った。",
+        "romaji": "Kyōto ya Nara nado ni itta.",
+        "translation": "I visited places like Kyoto and Nara."
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-03",
+    "formation": "Plain form + んです／のです",
+    "meaning": "Explain the background to a situation",
+    "usage": "Use んです in conversation to supply context or invite an explanation. Nouns and な-adjectives take な before んです.",
+    "mistake": "Use 学生なんです after a noun. 学生だんです keeps the wrong copula.",
+    "examples": [
+      {
+        "id": "n4-11-03-a",
+        "text": "実{じつ}は、明日{あした}[試験{しけん}なんです]。",
+        "romaji": "Jitsu wa, ashita shiken nan desu.",
+        "translation": "The thing is, I have an exam tomorrow.",
+        "distractor": "しけんだんです"
+      },
+      {
+        "id": "n4-11-03-b",
+        "text": "どうして[泣{な}いているんですか]？",
+        "romaji": "Dōshite naite iru n desu ka?",
+        "translation": "Why are you crying?"
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-04",
+    "formation": "Plain form + んですが",
+    "meaning": "Introduce a situation before asking for help",
+    "usage": "Give the listener the background with んですが, then ask a question or pause for a response. Nouns take なんですが.",
+    "mistake": "Use 探しているんですが. Avoid attaching んですが directly to います.",
+    "examples": [
+      {
+        "id": "n4-11-04-a",
+        "text": "道{みち}に[迷{まよ}ったんですが]、駅{えき}はどこですか？",
+        "romaji": "Michi ni mayotta n desu ga, eki wa doko desu ka?",
+        "translation": "I’m lost. Where’s the station?",
+        "distractor": "まよわなかったんですが"
+      },
+      {
+        "id": "n4-11-04-b",
+        "text": "予約{よやく}を[変{か}えたいんですが]。",
+        "romaji": "Yoyaku o kaetai n desu ga.",
+        "translation": "I’d like to change my booking, if possible."
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-05",
+    "formation": "Plain verb + の (nominalisation)",
+    "meaning": "Treat an observed action as a thing",
+    "usage": "Place の after a plain verb and add a particle such as を or が. This is especially useful for something you see or hear.",
+    "mistake": "Use 走るのを見た for seeing the action. Avoid adding こと before a direct perception verb here.",
+    "examples": [
+      {
+        "id": "n4-11-05-a",
+        "text": "子供{こども}が[走{はし}るのを]見{み}た。",
+        "romaji": "Kodomo ga hashiru no o mita.",
+        "translation": "I saw a child run.",
+        "distractor": "はしるを"
+      },
+      {
+        "id": "n4-11-05-b",
+        "text": "雨{あめ}が[降{ふ}るのが]聞{き}こえる。",
+        "romaji": "Ame ga furu no ga kikoeru.",
+        "translation": "I can hear the rain falling."
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-06",
+    "formation": "Plain verb + こと (nominalisation)",
+    "meaning": "Define a goal or hobby by naming an activity",
+    "usage": "Use こと for the abstract idea of doing something. It often defines a goal, hobby or task before です.",
+    "mistake": "Keep the verb plain. 泳ぎますこと is unsuitable for naming a hobby.",
+    "examples": [
+      {
+        "id": "n4-11-06-a",
+        "text": "趣味{しゅみ}は本{ほん}を[読{よ}むこと]です。",
+        "romaji": "Shumi wa hon o yomu koto desu.",
+        "translation": "My hobby is reading books.",
+        "distractor": "よみますこと"
+      },
+      {
+        "id": "n4-11-06-b",
+        "text": "夢{ゆめ}は日本{にほん}で[働{はたら}くこと]だ。",
+        "romaji": "Yume wa Nihon de hataraku koto da.",
+        "translation": "My dream is to work in Japan."
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-07",
+    "formation": "Plain statement + と思う",
+    "meaning": "State a personal opinion or belief",
+    "usage": "Mark the content of a thought with と. Retain だ after a positive present noun or な-adjective. Put politeness on 思います.",
+    "mistake": "Use 便利だと思う. The plain statement needs だ before と.",
+    "examples": [
+      {
+        "id": "n4-11-07-a",
+        "text": "これが[一番{いちばん}いいと思{おも}う]。",
+        "romaji": "Kore ga ichiban ii to omou.",
+        "translation": "I think this is the best.",
+        "distractor": "いちばんいいといった"
+      },
+      {
+        "id": "n4-11-07-b",
+        "text": "この町{まち}は[便利{べんり}だと思{おも}います]。",
+        "romaji": "Kono machi wa benri da to omoimasu.",
+        "translation": "I think this town is convenient."
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-08",
+    "formation": "Quoted words + と言う",
+    "meaning": "Report spoken words with a verb of saying",
+    "usage": "Place と after a direct quotation or a plain clause. Conjugate 言う to show when the speaker said it.",
+    "mistake": "Keep だ for an indirect noun statement like 学生だと言った. A direct quote can retain です.",
+    "examples": [
+      {
+        "id": "n4-11-08-a",
+        "text": "母{はは}は「おはよう」[と言{い}った]。",
+        "romaji": "Haha wa “ohayō” to itta.",
+        "translation": "Mum said good morning.",
+        "distractor": "ときいた"
+      },
+      {
+        "id": "n4-11-08-b",
+        "text": "友達{ともだち}は明日{あした}[来{く}ると言{い}った]。",
+        "romaji": "Tomodachi wa ashita kuru to itta.",
+        "translation": "My friend said they’d come tomorrow."
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-09",
+    "formation": "Plain statement + って (quotation)",
+    "meaning": "Relay someone’s words casually",
+    "usage": "In conversation って can replace quotation と. A sentence ending in って can leave the reporting verb understood.",
+    "mistake": "Use the small っ in って. A single て can look like a verb connector.",
+    "examples": [
+      {
+        "id": "n4-11-09-a",
+        "text": "明日{あした}[休{やす}みだって]。",
+        "romaji": "Ashita yasumi da tte.",
+        "translation": "They say we’re off tomorrow.",
+        "distractor": "やすみじゃないって"
+      },
+      {
+        "id": "n4-11-09-b",
+        "text": "兄{あに}は[行{い}かないって]言{い}った。",
+        "romaji": "Ani wa ikanai tte itta.",
+        "translation": "My brother said he wouldn’t go."
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-10",
+    "formation": "Noun + って (topic)",
+    "meaning": "Introduce a topic informally",
+    "usage": "With a noun, って can put a subject up for discussion. It is common when asking what something means or what someone is like.",
+    "mistake": "Do not read every って as reported speech. Check whether the next phrase comments on the noun.",
+    "examples": [
+      {
+        "id": "n4-11-10-a",
+        "text": "[納豆{なっとう}って]何{なん}ですか？",
+        "romaji": "Nattō tte nan desu ka?",
+        "translation": "What’s natto?",
+        "distractor": "なっとうを"
+      },
+      {
+        "id": "n4-11-10-b",
+        "text": "[日本語{にほんご}って]面白{おもしろ}いね。",
+        "romaji": "Nihongo tte omoshiroi ne.",
+        "translation": "Japanese is interesting, isn’t it?"
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-11",
+    "formation": "Plain clause + かどうか",
+    "meaning": "Embed a yes-or-no question",
+    "usage": "Attach かどうか to an undecided proposition and follow with a verb like 確かめる. Drop present positive だ after nouns and な-adjectives.",
+    "mistake": "Use 必要かどうか. Avoid 必要だかどうか.",
+    "examples": [
+      {
+        "id": "n4-11-11-a",
+        "text": "明日{あした}[行{い}くかどうか]決{き}めていない。",
+        "romaji": "Ashita iku ka dō ka kimete inai.",
+        "translation": "I haven’t decided whether to go tomorrow.",
+        "distractor": "いくどうか"
+      },
+      {
+        "id": "n4-11-11-b",
+        "text": "店{みせ}が[開{あ}いているかどうか]調{しら}べます。",
+        "romaji": "Mise ga aite iru ka dō ka shirabemasu.",
+        "translation": "I’ll check whether the shop is open."
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-12",
+    "formation": "Question word + plain clause + か",
+    "meaning": "Embed a question asking for specific information",
+    "usage": "Keep the question word inside the clause. Close the embedded question with か and continue with the main verb.",
+    "mistake": "When the question already contains いつ or どこ, use か alone instead of かどうか.",
+    "examples": [
+      {
+        "id": "n4-11-12-a",
+        "text": "[何時{なんじ}に始{はじ}まるか]知{し}っていますか？",
+        "romaji": "Nanji ni hajimaru ka shitte imasu ka?",
+        "translation": "Do you know what time it starts?",
+        "distractor": "なんじにはじまるかどうか"
+      },
+      {
+        "id": "n4-11-12-b",
+        "text": "[誰{だれ}が来{く}るか]分{わ}からない。",
+        "romaji": "Dare ga kuru ka wakaranai.",
+        "translation": "I don’t know who’s coming."
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "n4-11-13",
+    "formation": "Plain verb + noun (relative clause)",
+    "meaning": "Identify a noun by an action",
+    "usage": "Put the describing clause immediately before the noun. Use a plain verb and usually が for the subject within the clause.",
+    "mistake": "Avoid の between the verb and noun. Use 昨日買った本, not 昨日買ったの本.",
+    "examples": [
+      {
+        "id": "n4-11-13-a",
+        "text": "これが[昨日{きのう}買{か}った本{ほん}]です。",
+        "romaji": "Kore ga kinō katta hon desu.",
+        "translation": "This is the book I bought yesterday.",
+        "distractor": "きのうかったのほん"
+      },
+      {
+        "id": "n4-11-13-b",
+        "text": "[姉{あね}が作{つく}った料理{りょうり}]はおいしい。",
+        "romaji": "Ane ga tsukutta ryōri wa oishii.",
+        "translation": "The food my sister made is delicious."
+      }
+    ],
+    "unit": 11
+  },
+  {
+    "id": "grammar-0017",
+    "formation": "た-form + ことがある",
+    "meaning": "Describe past experience",
+    "usage": "Use the plain past form before こと for an experience at some point in life. Replace ある with ない to say you have never done it.",
+    "examples": [
+      {
+        "id": "grammar-0017-a",
+        "text": "富士山{ふじさん}に登{のぼ}っ[たことがある]。",
+        "translation": "I’ve climbed Mount Fuji before.",
+        "romaji": "Fujisan ni nobotta koto ga aru.",
+        "distractor": "ているところだ"
+      },
+      {
+        "id": "grammar-0017-b",
+        "text": "納豆{なっとう}を食{た}べ[たことがない]。",
+        "translation": "I’ve never eaten natto.",
+        "romaji": "Nattō o tabeta koto ga nai."
+      }
+    ],
+    "mistake": "For lifetime experience use the た-form. 行くことがある describes an occasional habit.",
+    "unit": 11
+  },
+  {
+    "id": "n4-12-01",
+    "formation": "て-form + いただけませんか",
+    "meaning": "Make an indirect request using a negative question",
+    "usage": "Attach the negative potential question of いただく to the action. This gives the listener room to decline a favour.",
+    "mistake": "Keep け in いただけませんか. いただきませんか has a different grammatical form.",
+    "examples": [
+      {
+        "id": "n4-12-01-a",
+        "text": "もう一度{いちど}[説明{せつめい}していただけませんか]？",
+        "romaji": "Mō ichido setsumei shite itadakemasen ka?",
+        "translation": "Could you please explain it again?",
+        "distractor": "せつめいしていただきました"
+      },
+      {
+        "id": "n4-12-01-b",
+        "text": "ここに名前{なまえ}を[書{か}いていただけませんか]？",
+        "romaji": "Koko ni namae o kaite itadakemasen ka?",
+        "translation": "Would you mind writing your name here?"
+      }
+    ],
+    "unit": 12
+  },
+  {
+    "id": "n4-12-02",
+    "formation": "て-form + くださいますか",
+    "meaning": "Respectfully ask if someone will act for you",
+    "usage": "Attach くださいますか to the requested action. The respected listener performs it for you.",
+    "mistake": "Use くださいますか in this polite form. Avoid the regularised くださりますか.",
+    "examples": [
+      {
+        "id": "n4-12-02-a",
+        "text": "少{すこ}し[待{ま}ってくださいますか]？",
+        "romaji": "Sukoshi matte kudasaimasu ka?",
+        "translation": "Would you please wait a moment?",
+        "distractor": "まっていただきましたか"
+      },
+      {
+        "id": "n4-12-02-b",
+        "text": "地図{ちず}を[見{み}せてくださいますか]？",
+        "romaji": "Chizu o misete kudasaimasu ka?",
+        "translation": "Would you show me the map?"
+      }
+    ],
+    "unit": 12
+  },
+  {
+    "id": "n4-12-03",
+    "formation": "お + verb stem + になる",
+    "meaning": "Use お and a verb stem to show respect for the person acting",
+    "usage": "For many native verbs, put the ます-stem between お and になる. Use a special honorific when one is established, such as ご覧になる for 見る.",
+    "mistake": "Avoid お読みになります for your own reading. This form raises the person doing the action.",
+    "examples": [
+      {
+        "id": "n4-12-03-a",
+        "text": "先生{せんせい}はもう[お帰{かえ}りになりました]。",
+        "romaji": "Sensei wa mō okaeri ni narimashita.",
+        "translation": "The teacher has already gone home.",
+        "distractor": "おかえりしました"
+      },
+      {
+        "id": "n4-12-03-b",
+        "text": "社長{しゃちょう}が新聞{しんぶん}を[お読{よ}みになります]。",
+        "romaji": "Shachō ga shinbun o oyomi ni narimasu.",
+        "translation": "The president reads the paper."
+      }
+    ],
+    "unit": 12
+  },
+  {
+    "id": "n4-12-04",
+    "formation": "お + verb stem + する",
+    "meaning": "Humbly offer or describe your own service",
+    "usage": "Use お with a suitable verb stem and する when your action benefits someone you wish to respect. Use します for polite speech.",
+    "mistake": "Do not describe the customer’s action with humble お持ちします. This form puts the service on your side.",
+    "examples": [
+      {
+        "id": "n4-12-04-a",
+        "text": "私{わたし}が荷物{にもつ}を[お持{も}ちします]。",
+        "romaji": "Watashi ga nimotsu o omochi shimasu.",
+        "translation": "I’ll carry your luggage for you.",
+        "distractor": "おもちになります"
+      },
+      {
+        "id": "n4-12-04-b",
+        "text": "駅{えき}まで[お送{おく}りします]。",
+        "romaji": "Eki made o-okuri shimasu.",
+        "translation": "I’ll take you to the station."
+      }
+    ],
+    "unit": 12
+  },
+  {
+    "id": "n4-12-05",
+    "formation": "いらっしゃる (いる・行く・来る)",
+    "meaning": "Respectfully state someone’s presence or movement",
+    "usage": "Use いらっしゃる for a respected person being somewhere, going or coming. The polite ending is いらっしゃいます.",
+    "mistake": "Use いらっしゃいます for a guest. Do not use it to introduce your own arrival.",
+    "examples": [
+      {
+        "id": "n4-12-05-a",
+        "text": "先生{せんせい}は研究室{けんきゅうしつ}に[いらっしゃいます]。",
+        "romaji": "Sensei wa kenkyūshitsu ni irasshaimasu.",
+        "translation": "The professor is in the office.",
+        "distractor": "いきます"
+      },
+      {
+        "id": "n4-12-05-b",
+        "text": "明日{あした}は何時{なんじ}に[いらっしゃいますか]？",
+        "romaji": "Ashita wa nanji ni irasshaimasu ka?",
+        "translation": "What time will you come tomorrow?"
+      }
+    ],
+    "unit": 12
+  },
+  {
+    "id": "n4-12-06",
+    "formation": "て-form + いらっしゃる",
+    "meaning": "Respectfully describe an ongoing action or state",
+    "usage": "Replace いる in ている with いらっしゃる to show respect for the person acting. This can also describe a lasting state.",
+    "mistake": "Keep the connecting て or で. Use 読んでいらっしゃる rather than 読みいらっしゃる.",
+    "examples": [
+      {
+        "id": "n4-12-06-a",
+        "text": "先生{せんせい}は今{いま}[話{はな}していらっしゃいます]。",
+        "romaji": "Sensei wa ima hanashite irasshaimasu.",
+        "translation": "The teacher is speaking now.",
+        "distractor": "はなしおわりました"
+      },
+      {
+        "id": "n4-12-06-b",
+        "text": "どこに[住{す}んでいらっしゃいますか]？",
+        "romaji": "Doko ni sunde irasshaimasu ka?",
+        "translation": "Where do you live?"
+      }
+    ],
+    "unit": 12
+  },
+  {
+    "id": "n4-12-07",
+    "formation": "召し上がる (食べる・飲む)",
+    "meaning": "Respectfully refer to someone eating or drinking",
+    "usage": "Use the special verb 召し上がる in place of 食べる or 飲む when the subject deserves respect. Conjugate it as a Godan verb.",
+    "mistake": "For your own meal, use 食べます or the humble いただきます. Reserve 召し上がる for someone else.",
+    "examples": [
+      {
+        "id": "n4-12-07-a",
+        "text": "何{なに}を[召{め}し上{あ}がりますか]？",
+        "romaji": "Nani o meshiagarimasu ka?",
+        "translation": "What would you like to eat?",
+        "distractor": "いただきますか"
+      },
+      {
+        "id": "n4-12-07-b",
+        "text": "先生{せんせい}はお茶{ちゃ}を[召{め}し上{あ}がった]。",
+        "romaji": "Sensei wa ocha o meshiagatta.",
+        "translation": "The teacher had some tea."
+      }
+    ],
+    "unit": 12
+  },
+  {
+    "id": "n4-12-08",
+    "formation": "いただく (食べる・飲む)",
+    "meaning": "Humbly refer to your own eating or drinking",
+    "usage": "Use いただく for eating or drinking something offered to you. いただきます is also the set expression said before eating.",
+    "mistake": "Do not ask a guest 何をいただきますか when inviting them to eat. That would humble the guest.",
+    "examples": [
+      {
+        "id": "n4-12-08-a",
+        "text": "私{わたし}はお茶{ちゃ}を[いただきます]。",
+        "romaji": "Watashi wa ocha o itadakimasu.",
+        "translation": "I’ll have some tea.",
+        "distractor": "めしあがります"
+      },
+      {
+        "id": "n4-12-08-b",
+        "text": "おいしい料理{りょうり}を[いただきました]。",
+        "romaji": "Oishii ryōri o itadakimashita.",
+        "translation": "I enjoyed a delicious meal."
+      }
+    ],
+    "unit": 12
   }
 ]

@@ -1,5 +1,465 @@
 [
   {
+    "id": "n5-01-01",
+    "formation": "Noun + です",
+    "meaning": "Identify someone or something in the present",
+    "usage": "End the sentence with the noun that identifies the topic, then add です. When the topic is clear, the noun and です are enough.",
+    "mistake": "Leave out the English article “a”. 学生です can mean “I’m a student” on its own.",
+    "examples": [
+      {
+        "id": "n5-01-01-a",
+        "text": "私{わたし}は学生{がくせい}[です]。",
+        "romaji": "Watashi wa gakusei desu.",
+        "translation": "I’m a student.",
+        "distractor": "でした"
+      },
+      {
+        "id": "n5-01-01-b",
+        "text": "母{はは}は医者{いしゃ}[です]。",
+        "romaji": "Haha wa isha desu.",
+        "translation": "My mother is a doctor."
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n5-01-02",
+    "formation": "Noun + ではありません",
+    "meaning": "Deny an identity in the present",
+    "usage": "Replace です with ではありません to say what someone or something is not. In conversation, では often becomes じゃ.",
+    "mistake": "The は in では is pronounced wa. Avoid adding です after ありません.",
+    "examples": [
+      {
+        "id": "n5-01-02-a",
+        "text": "私{わたし}は先生{せんせい}[ではありません]。",
+        "romaji": "Watashi wa sensei de wa arimasen.",
+        "translation": "I’m not a teacher.",
+        "distractor": "です"
+      },
+      {
+        "id": "n5-01-02-b",
+        "text": "これは私{わたし}の傘{かさ}[じゃありません]。",
+        "romaji": "Kore wa watashi no kasa ja arimasen.",
+        "translation": "This isn’t my umbrella."
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n5-01-03",
+    "formation": "Noun + でした",
+    "meaning": "Describe a past identity or occasion",
+    "usage": "Change です to でした to look back at a role, a day or an event. A time word such as 昨日 helps place it in the past.",
+    "mistake": "Use a single ending. 学生ですでした repeats the copula.",
+    "examples": [
+      {
+        "id": "n5-01-03-a",
+        "text": "昨日{きのう}は休{やす}み[でした]。",
+        "romaji": "Kinō wa yasumi deshita.",
+        "translation": "Yesterday was a day off.",
+        "distractor": "です"
+      },
+      {
+        "id": "n5-01-03-b",
+        "text": "父{ちち}は昔{むかし}、先生{せんせい}[でした]。",
+        "romaji": "Chichi wa mukashi, sensei deshita.",
+        "translation": "My father used to be a teacher."
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n5-01-04",
+    "formation": "Noun + ではありませんでした",
+    "meaning": "Deny something about the past",
+    "usage": "Start with ではありません and add でした to put the denial in the past. じゃありませんでした is a conversational version.",
+    "mistake": "Keep the negative ending before でした. ではありました would lose the denial.",
+    "examples": [
+      {
+        "id": "n5-01-04-a",
+        "text": "昨日{きのう}は祝日{しゅくじつ}[ではありませんでした]。",
+        "romaji": "Kinō wa shukujitsu de wa arimasen deshita.",
+        "translation": "Yesterday wasn’t a public holiday.",
+        "distractor": "でした"
+      },
+      {
+        "id": "n5-01-04-b",
+        "text": "あの人{ひと}は店員{てんいん}[じゃありませんでした]。",
+        "romaji": "Ano hito wa ten'in ja arimasen deshita.",
+        "translation": "That person wasn’t a shop assistant."
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n5-01-05",
+    "formation": "Polite sentence + か",
+    "meaning": "Ask a yes or no question",
+    "usage": "Keep the statement in its usual order and add か at the end. A short reply can start with はい or いいえ.",
+    "mistake": "Keep です before か in a polite noun question. Avoid moving the noun to the front just to ask a question.",
+    "examples": [
+      {
+        "id": "n5-01-05-a",
+        "text": "学生{がくせい}です[か]？",
+        "romaji": "Gakusei desu ka?",
+        "translation": "Are you a student?",
+        "distractor": "よ"
+      },
+      {
+        "id": "n5-01-05-b",
+        "text": "明日{あした}は休{やす}みです[か]？",
+        "romaji": "Ashita wa yasumi desu ka?",
+        "translation": "Is tomorrow a day off?"
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n5-01-06",
+    "formation": "Person + は + 誰ですか",
+    "meaning": "Ask who someone is",
+    "usage": "Put 誰 where a name would go and finish with ですか. When asking about someone politely, どなた is more respectful.",
+    "mistake": "誰 asks for a person. Use 何 to ask what an object is.",
+    "examples": [
+      {
+        "id": "n5-01-06-a",
+        "text": "あの人{ひと}は[誰{だれ}]ですか？",
+        "romaji": "Ano hito wa dare desu ka?",
+        "translation": "Who is that person?",
+        "distractor": "なん"
+      },
+      {
+        "id": "n5-01-06-b",
+        "text": "次{つぎ}の方{かた}は[どなた]ですか？",
+        "romaji": "Tsugi no kata wa donata desu ka?",
+        "translation": "Who is next?"
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n5-01-07",
+    "formation": "これ／それ／あれ + particle",
+    "meaning": "Point out an object by itself",
+    "usage": "Use これ for an item near you, それ for one near the listener and あれ for one away from both of you. Each word can stand alone as a noun.",
+    "mistake": "Avoid これ本. To say “this book”, switch to この本.",
+    "examples": [
+      {
+        "id": "n5-01-07-a",
+        "text": "[これ]は本{ほん}です。",
+        "romaji": "Kore wa hon desu.",
+        "translation": "This is a book.",
+        "distractor": "この"
+      },
+      {
+        "id": "n5-01-07-b",
+        "text": "[あれ]は学校{がっこう}です。",
+        "romaji": "Are wa gakkō desu.",
+        "translation": "That over there is a school."
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n5-01-08",
+    "formation": "この／その／あの + noun",
+    "meaning": "Specify which noun you mean",
+    "usage": "Choose この, その or あの according to distance and follow it immediately with the noun. Put the particle after the whole phrase.",
+    "mistake": "Avoid そのは. Supply a noun as in そのかばんは, or use それは alone.",
+    "examples": [
+      {
+        "id": "n5-01-08-a",
+        "text": "[その]時計{とけい}は父{ちち}のです。",
+        "romaji": "Sono tokei wa chichi no desu.",
+        "translation": "That watch is my father’s.",
+        "distractor": "それ"
+      },
+      {
+        "id": "n5-01-08-b",
+        "text": "[この]花{はな}は桜{さくら}です。",
+        "romaji": "Kono hana wa sakura desu.",
+        "translation": "This flower is a cherry blossom."
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n5-01-09",
+    "formation": "ここ／そこ／あそこ + particle",
+    "meaning": "Point to a place",
+    "usage": "Use ここ for here, そこ for a place near your listener and あそこ for a place away from both of you. These words already mean a place.",
+    "mistake": "To say “here” use ここ. この needs a noun such as この部屋, “this room”.",
+    "examples": [
+      {
+        "id": "n5-01-09-a",
+        "text": "[ここ]は図書館{としょかん}です。",
+        "romaji": "Koko wa toshokan desu.",
+        "translation": "Here is the library.",
+        "distractor": "この"
+      },
+      {
+        "id": "n5-01-09-b",
+        "text": "入口{いりぐち}は[あそこ]です。",
+        "romaji": "Iriguchi wa asoko desu.",
+        "translation": "The entrance is over there."
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n5-01-10",
+    "formation": "Place or thing + はどこですか",
+    "meaning": "Ask for a location",
+    "usage": "Name the place or thing you are looking for, then ask どこですか. The answer can be as short as そこです.",
+    "mistake": "どれ asks which item. Use どこ when the missing information is a location.",
+    "examples": [
+      {
+        "id": "n5-01-10-a",
+        "text": "駅{えき}は[どこ]ですか？",
+        "romaji": "Eki wa doko desu ka?",
+        "translation": "Where is the station?",
+        "distractor": "だれ"
+      },
+      {
+        "id": "n5-01-10-b",
+        "text": "私{わたし}の席{せき}は[どこ]ですか？",
+        "romaji": "Watashi no seki wa doko desu ka?",
+        "translation": "Where is my seat?"
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "n5-02-01",
+    "formation": "何ですか／何を + verb",
+    "meaning": "Ask what something is or what someone does",
+    "usage": "Use 何 in the position of the missing thing. Read it as なん before です and usually as なに before を.",
+    "mistake": "Avoid reading 何ですか as なにですか in an ordinary identification question. Practise なんですか as a unit.",
+    "examples": [
+      {
+        "id": "n5-02-01-a",
+        "text": "これは[何{なん}]ですか？",
+        "romaji": "Kore wa nan desu ka?",
+        "translation": "What is this?",
+        "distractor": "だれ"
+      },
+      {
+        "id": "n5-02-01-b",
+        "text": "朝{あさ}、[何{なに}]を食{た}べますか？",
+        "romaji": "Asa, nani o tabemasu ka?",
+        "translation": "What do you eat in the morning?"
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n5-02-02",
+    "formation": "どんな + noun",
+    "meaning": "Ask what kind of thing",
+    "usage": "Use どんな before a noun to ask for a description or category. A reply might name a genre or give a quality.",
+    "mistake": "Keep the noun after どんな. Use どんな本 to ask what kind of book.",
+    "examples": [
+      {
+        "id": "n5-02-02-a",
+        "text": "[どんな]音楽{おんがく}が好{す}きですか？",
+        "romaji": "Donna ongaku ga suki desu ka?",
+        "translation": "What kind of music do you like?",
+        "distractor": "なに"
+      },
+      {
+        "id": "n5-02-02-b",
+        "text": "大阪{おおさか}は[どんな]町{まち}ですか？",
+        "romaji": "Ōsaka wa donna machi desu ka?",
+        "translation": "What kind of city is Osaka?"
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n5-02-03",
+    "formation": "どれ + particle",
+    "meaning": "Ask which one without naming the items",
+    "usage": "Use どれ on its own when the choices are visible or already known. With が it can ask which item fits a description.",
+    "mistake": "Avoid どれ本. Use どれ alone or attach どの to 本.",
+    "examples": [
+      {
+        "id": "n5-02-03-a",
+        "text": "中村{なかむら}さんの傘{かさ}は[どれ]ですか？",
+        "romaji": "Nakamura-san no kasa wa dore desu ka?",
+        "translation": "Which one is Nakamura’s umbrella?",
+        "distractor": "どの"
+      },
+      {
+        "id": "n5-02-03-b",
+        "text": "[どれ]がお母{かあ}さんの靴{くつ}ですか？",
+        "romaji": "Dore ga okāsan no kutsu desu ka?",
+        "translation": "Which ones are your mother’s shoes?"
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n5-02-04",
+    "formation": "どの + noun + が",
+    "meaning": "Ask which one by naming the type of item",
+    "usage": "Put どの immediately before the name of the item. Use が after the noun when that phrase is the unknown subject.",
+    "mistake": "Use どの電車が in a neutral question. は normally marks a topic the speaker can already identify.",
+    "examples": [
+      {
+        "id": "n5-02-04-a",
+        "text": "[どの]電車{でんしゃ}が京都{きょうと}に行{い}きますか？",
+        "romaji": "Dono densha ga Kyōto ni ikimasu ka?",
+        "translation": "Which train goes to Kyoto?",
+        "distractor": "どれ"
+      },
+      {
+        "id": "n5-02-04-b",
+        "text": "[どの]色{いろ}が好{す}きですか？",
+        "romaji": "Dono iro ga suki desu ka?",
+        "translation": "Which colour do you like?"
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n5-02-05",
+    "formation": "Event + はいつですか",
+    "meaning": "Ask when without specifying a time unit",
+    "usage": "Use いつ to leave the kind of time open. The answer might be a season, a date or a time of day.",
+    "mistake": "In a simple question like いつ行きますか, leave off the に you would use with a specific time.",
+    "examples": [
+      {
+        "id": "n5-02-05-a",
+        "text": "試験{しけん}は[いつ]ですか？",
+        "romaji": "Shiken wa itsu desu ka?",
+        "translation": "When is the exam?",
+        "distractor": "どこ"
+      },
+      {
+        "id": "n5-02-05-b",
+        "text": "誕生日{たんじょうび}は[いつ]ですか？",
+        "romaji": "Tanjōbi wa itsu desu ka?",
+        "translation": "When is your birthday?"
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n5-02-06",
+    "formation": "何月何日／何曜日 + ですか",
+    "meaning": "Ask for a date or weekday",
+    "usage": "Use 何月何日 for the month and day, or 何曜日 for the day of the week. In a date, read 月 as がつ.",
+    "mistake": "For dates, 四月 is しがつ and 四日 is よっか. Learn the first ten days as whole words.",
+    "examples": [
+      {
+        "id": "n5-02-06-a",
+        "text": "今日{きょう}は[何月何日{なんがつなんにち}]ですか？",
+        "romaji": "Kyō wa nangatsu nannichi desu ka?",
+        "translation": "What’s today’s date?",
+        "distractor": "なんじ"
+      },
+      {
+        "id": "n5-02-06-b",
+        "text": "明日{あした}は[何曜日{なんようび}]ですか？",
+        "romaji": "Ashita wa nan'yōbi desu ka?",
+        "translation": "What day of the week is tomorrow?"
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n5-02-07",
+    "formation": "Number + 時 + minutes／半",
+    "meaning": "Tell the time on a clock",
+    "usage": "Add 時 to the hour, then minutes plus 分 (ふん or ぷん) or 半 for half past. 七時十分 is しちじじゅっぷん. Ask 何時ですか to find out the time.",
+    "mistake": "Four o’clock is よじ, seven is しちじ and nine is くじ. The readings differ from counting aloud.",
+    "examples": [
+      {
+        "id": "n5-02-07-a",
+        "text": "今{いま}、[四時{よじ}]です。",
+        "romaji": "Ima, yoji desu.",
+        "translation": "It’s four o’clock now.",
+        "distractor": "よじかん"
+      },
+      {
+        "id": "n5-02-07-b",
+        "text": "授業{じゅぎょう}は[九時半{くじはん}]です。",
+        "romaji": "Jugyō wa kujihan desu.",
+        "translation": "Class is at half past nine."
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n5-02-08",
+    "formation": "Number + 時間 + verb",
+    "meaning": "Say how many hours an action lasts",
+    "usage": "Use 時間 for a span of hours. Place the duration before the verb without a particle. Ask 何時間 for “how many hours”.",
+    "mistake": "Two hours is 二時間. 二時に gives the starting time of two o’clock.",
+    "examples": [
+      {
+        "id": "n5-02-08-a",
+        "text": "毎日{まいにち}[二時間{にじかん}]勉強{べんきょう}します。",
+        "romaji": "Mainichi nijikan benkyō shimasu.",
+        "translation": "I study for two hours every day.",
+        "distractor": "にじに"
+      },
+      {
+        "id": "n5-02-08-b",
+        "text": "昨日{きのう}は[八時間{はちじかん}]寝{ね}ました。",
+        "romaji": "Kinō wa hachijikan nemashita.",
+        "translation": "I slept for eight hours yesterday."
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n5-02-09",
+    "formation": "Thing + はいくらですか",
+    "meaning": "Ask how much something costs",
+    "usage": "Point out or name the item, then ask いくらですか. A price in yen ends in 円 followed by です.",
+    "mistake": "いくつ asks for a count. Use いくら when you expect a price.",
+    "examples": [
+      {
+        "id": "n5-02-09-a",
+        "text": "この靴{くつ}は[いくら]ですか？",
+        "romaji": "Kono kutsu wa ikura desu ka?",
+        "translation": "How much are these shoes?",
+        "distractor": "いくつ"
+      },
+      {
+        "id": "n5-02-09-b",
+        "text": "全部{ぜんぶ}で[いくら]ですか？",
+        "romaji": "Zenbu de ikura desu ka?",
+        "translation": "How much is it altogether?"
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "n5-02-10",
+    "formation": "Noun + を + いくつ／つ counter + verb",
+    "meaning": "Ask for or give a count of things",
+    "usage": "Put いくつ in the quantity slot to ask how many. For everyday objects use 一つ, 二つ, 三つ and so on up to 九つ, then 十 (とお).",
+    "mistake": "For things, say りんごを二つ with the number after を. People take a different counter. One person is 一人 (ひとり) and two people are 二人 (ふたり).",
+    "examples": [
+      {
+        "id": "n5-02-10-a",
+        "text": "りんごを[いくつ]買{か}いますか？",
+        "romaji": "Ringo o ikutsu kaimasu ka?",
+        "translation": "How many apples will you buy?",
+        "distractor": "いくら"
+      },
+      {
+        "id": "n5-02-10-b",
+        "text": "卵{たまご}を[三{みっ}つ]使{つか}います。",
+        "romaji": "Tamago o mittsu tsukaimasu.",
+        "translation": "I’ll use three eggs."
+      }
+    ],
+    "unit": 2
+  },
+  {
     "id": "grammar-0001",
     "formation": "Noun + は",
     "meaning": "Introduce a topic",
@@ -8,14 +468,19 @@
       {
         "id": "grammar-0001-a",
         "text": "私{わたし}[は]学生{がくせい}です。",
-        "translation": "I am a student."
+        "translation": "I am a student.",
+        "distractor": "を",
+        "romaji": "Watashi wa gakusei desu."
       },
       {
         "id": "grammar-0001-b",
         "text": "今日{きょう}[は]休{やす}みです。",
-        "translation": "Today is a day off."
+        "translation": "Today is a day off.",
+        "romaji": "Kyō wa yasumi desu."
       }
-    ]
+    ],
+    "mistake": "Write the topic particle as は even though you say wa. 私わ学生です uses the wrong kana.",
+    "unit": 3
   },
   {
     "id": "grammar-0002",
@@ -26,14 +491,19 @@
       {
         "id": "grammar-0002-a",
         "text": "誰{だれ}[が]来{き}ましたか。",
-        "translation": "Who came?"
+        "translation": "Who came?",
+        "distractor": "は",
+        "romaji": "Dare ga kimashita ka?"
       },
       {
         "id": "grammar-0002-b",
         "text": "田中{たなか}さん[が]来{き}ました。",
-        "translation": "Mr. Tanaka came."
+        "translation": "Mr. Tanaka came.",
+        "romaji": "Tanaka-san ga kimashita."
       }
-    ]
+    ],
+    "mistake": "In a neutral “Who came?” question, use 誰が. 誰は would treat the unknown person as an established topic.",
+    "unit": 3
   },
   {
     "id": "grammar-0003",
@@ -44,14 +514,19 @@
       {
         "id": "grammar-0003-a",
         "text": "水{みず}[を]飲{の}みます。",
-        "translation": "I drink water."
+        "translation": "I drink water.",
+        "distractor": "に",
+        "romaji": "Mizu o nomimasu."
       },
       {
         "id": "grammar-0003-b",
         "text": "手紙{てがみ}[を]書{か}きます。",
-        "translation": "I write a letter."
+        "translation": "I write a letter.",
+        "romaji": "Tegami o kakimasu."
       }
-    ]
+    ],
+    "mistake": "Write を for the object marker, even though it sounds like お. In 水を飲みます, water is what you drink.",
+    "unit": 3
   },
   {
     "id": "grammar-0004",
@@ -62,50 +537,111 @@
       {
         "id": "grammar-0004-a",
         "text": "図書館{としょかん}[で]読{よ}みます。",
-        "translation": "I read at the library."
+        "translation": "I read at the library.",
+        "distractor": "に",
+        "romaji": "Toshokan de yomimasu."
       },
       {
         "id": "grammar-0004-b",
         "text": "公園{こうえん}[で]遊{あそ}びます。",
-        "translation": "We play in the park."
+        "translation": "We play in the park.",
+        "romaji": "Kōen de asobimasu."
       }
-    ]
+    ],
+    "mistake": "For an activity like studying in the library use 図書館で. 図書館にいます simply tells us where someone is.",
+    "unit": 3
   },
   {
     "id": "grammar-0005",
     "formation": "Time + に",
-    "meaning": "Specify when something happens",
+    "meaning": "Pin an action to a specific clock time or date",
     "usage": "Use に with a specific clock time or calendar date. Relative expressions such as 今日 and 明日 usually stand alone.",
     "examples": [
       {
         "id": "grammar-0005-a",
         "text": "七時{しちじ}[に]起{お}きます。",
-        "translation": "I get up at seven."
+        "translation": "I get up at seven.",
+        "distractor": "を",
+        "romaji": "Shichiji ni okimasu."
       },
       {
         "id": "grammar-0005-b",
         "text": "月曜日{げつようび}[に]会{あ}いましょう。",
-        "translation": "Let’s meet on Monday."
+        "translation": "Let’s meet on Monday.",
+        "romaji": "Getsuyōbi ni aimashō."
       }
-    ]
+    ],
+    "mistake": "Use 七時に for a wake-up time. 七時から would mean “from seven onwards”.",
+    "unit": 3
+  },
+  {
+    "id": "n5-03-06",
+    "formation": "今日／明日／毎日 + verb",
+    "meaning": "Place an action in relative or recurring time",
+    "usage": "Words like 今日, 明日 and 毎日 already locate an event in relation to today or a routine. Put them before the verb or at the start of the sentence.",
+    "mistake": "Avoid adding に automatically to a time expression. Say 毎日歩きます for a daily habit.",
+    "examples": [
+      {
+        "id": "n5-03-06-a",
+        "text": "[毎日{まいにち}]駅{えき}まで歩{ある}きます。",
+        "romaji": "Mainichi eki made arukimasu.",
+        "translation": "I walk to the station every day.",
+        "distractor": "まいにちに"
+      },
+      {
+        "id": "n5-03-06-b",
+        "text": "[明日{あした}]友達{ともだち}に会{あ}います。",
+        "romaji": "Ashita tomodachi ni aimasu.",
+        "translation": "I’ll meet a friend tomorrow."
+      }
+    ],
+    "unit": 3
   },
   {
     "id": "grammar-0006",
     "formation": "Noun + の + noun",
-    "meaning": "Show possession",
+    "meaning": "Link an owner to a named possession",
     "usage": "Put the owner first and the thing owned second. If the object is clear, の can end the phrase, as in 私のです.",
     "examples": [
       {
         "id": "grammar-0006-a",
         "text": "これが姉{あね}[の]車{くるま}です。",
-        "translation": "This is my sister’s car."
+        "translation": "This is my sister’s car.",
+        "distractor": "を",
+        "romaji": "Kore ga ane no kuruma desu."
       },
       {
         "id": "grammar-0006-b",
         "text": "あれは先生{せんせい}[の]本{ほん}です。",
-        "translation": "That is the teacher’s book."
+        "translation": "That is the teacher’s book.",
+        "romaji": "Are wa sensei no hon desu."
       }
-    ]
+    ],
+    "mistake": "Keep the owner before の. 先生の本 belongs to the teacher, while 本の先生 makes 先生 the main noun.",
+    "unit": 3
+  },
+  {
+    "id": "n5-03-08",
+    "formation": "Owner + の + です",
+    "meaning": "Leave out a repeated possession",
+    "usage": "Once the object is obvious, stop after the owner and の. In a question, 誰のですか means “Whose is it?”",
+    "mistake": "Keep の when omitting the object. これは私です identifies the speaker, while これは私のです claims ownership.",
+    "examples": [
+      {
+        "id": "n5-03-08-a",
+        "text": "この鞄{かばん}は私{わたし}[のです]。",
+        "romaji": "Kono kaban wa watashi no desu.",
+        "translation": "This bag is mine.",
+        "distractor": "です"
+      },
+      {
+        "id": "n5-03-08-b",
+        "text": "あの自転車{じてんしゃ}は誰{だれ}[のです]か？",
+        "romaji": "Ano jitensha wa dare no desu ka?",
+        "translation": "Whose bicycle is that?"
+      }
+    ],
+    "unit": 3
   },
   {
     "id": "grammar-0007",
@@ -116,14 +652,226 @@
       {
         "id": "grammar-0007-a",
         "text": "弟{おとうと}[も]行{い}きます。",
-        "translation": "My brother is going too."
+        "translation": "My brother is going too.",
+        "distractor": "だけ",
+        "romaji": "Otōto mo ikimasu."
       },
       {
         "id": "grammar-0007-b",
         "text": "私{わたし}[も]学生{がくせい}です。",
-        "translation": "I’m a student too."
+        "translation": "I’m a student too.",
+        "romaji": "Watashi mo gakusei desu."
       }
-    ]
+    ],
+    "mistake": "Use 私も for “me too”. Avoid stacking the topic and inclusion particles as 私はも.",
+    "unit": 3
+  },
+  {
+    "id": "n5-03-10",
+    "formation": "Noun + だけ + verb",
+    "meaning": "Limit a statement to one item",
+    "usage": "Put だけ after the part you want to limit. With a subject or object it can stand directly before the verb. A positive verb is enough.",
+    "mistake": "Place だけ next to the item it limits. 水だけ means “only water”, whereas 私だけ means “only me”.",
+    "examples": [
+      {
+        "id": "n5-03-10-a",
+        "text": "水{みず}[だけ]飲{の}みます。",
+        "romaji": "Mizu dake nomimasu.",
+        "translation": "I drink only water.",
+        "distractor": "も"
+      },
+      {
+        "id": "n5-03-10-b",
+        "text": "妹{いもうと}[だけ]来{き}ました。",
+        "romaji": "Imōto dake kimashita.",
+        "translation": "Only my younger sister came."
+      }
+    ],
+    "unit": 3
+  },
+  {
+    "id": "grammar-0009",
+    "formation": "Place + に + いる",
+    "meaning": "Introduce a person or animal in a place",
+    "usage": "Use いる for people and animals. In a sentence introducing someone, に marks the location and が marks who is there.",
+    "examples": [
+      {
+        "id": "grammar-0009-a",
+        "text": "庭{にわ}に猫{ねこ}が[います]。",
+        "translation": "There is a cat in the garden.",
+        "distractor": "あります",
+        "romaji": "Niwa ni neko ga imasu."
+      },
+      {
+        "id": "grammar-0009-b",
+        "text": "教室{きょうしつ}に先生{せんせい}が[います]。",
+        "translation": "There is a teacher in the classroom.",
+        "romaji": "Kyōshitsu ni sensei ga imasu."
+      }
+    ],
+    "mistake": "Use います for a person or animal. 猫があります would treat the cat like an object.",
+    "unit": 4
+  },
+  {
+    "id": "grammar-0010",
+    "formation": "Place + に + ある",
+    "meaning": "Introduce an object or plant in a place",
+    "usage": "Use ある for objects and plants, including trees. To locate an already known object, start with the object and は.",
+    "examples": [
+      {
+        "id": "grammar-0010-a",
+        "text": "机{つくえ}に本{ほん}が[あります]。",
+        "translation": "There is a book on the desk.",
+        "distractor": "います",
+        "romaji": "Tsukue ni hon ga arimasu."
+      },
+      {
+        "id": "grammar-0010-b",
+        "text": "駅{えき}の前{まえ}に木{き}が[あります]。",
+        "translation": "There is a tree in front of the station.",
+        "romaji": "Eki no mae ni ki ga arimasu."
+      }
+    ],
+    "mistake": "A tree takes あります in this pattern, even though it is alive. Reserve います for people and animals here.",
+    "unit": 4
+  },
+  {
+    "id": "n5-04-03",
+    "formation": "Landmark + の + position + に",
+    "meaning": "Locate something relative to a landmark",
+    "usage": "Name a landmark first, add の and a position like 上, 下, 中 or 隣, then mark that whole place with に. The thing there takes が.",
+    "mistake": "Keep の between the landmark and position. “Under the chair” is 椅子の下, with the chair first.",
+    "examples": [
+      {
+        "id": "n5-04-03-a",
+        "text": "椅子{いす}[の下{した}に]猫{ねこ}がいます。",
+        "romaji": "Isu no shita ni neko ga imasu.",
+        "translation": "There’s a cat under the chair.",
+        "distractor": "のうえに"
+      },
+      {
+        "id": "n5-04-03-b",
+        "text": "駅{えき}[の隣{となり}に]銀行{ぎんこう}があります。",
+        "romaji": "Eki no tonari ni ginkō ga arimasu.",
+        "translation": "There is a bank next to the station."
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "n5-04-04",
+    "formation": "Known topic + は + place + にいる／にある",
+    "meaning": "Give the whereabouts of a known person or thing",
+    "usage": "When someone asks where a particular person or item is, begin with that topic and は. Mark its location with に and finish with います or あります.",
+    "mistake": "Choose the verb according to the topic. In 鍵は部屋にあります, the key determines the verb.",
+    "examples": [
+      {
+        "id": "n5-04-04-a",
+        "text": "兄{あに}は台所{だいどころ}[にいます]。",
+        "romaji": "Ani wa daidokoro ni imasu.",
+        "translation": "My older brother is in the kitchen.",
+        "distractor": "でいます"
+      },
+      {
+        "id": "n5-04-04-b",
+        "text": "鍵{かぎ}は箱{はこ}の中{なか}[にあります]。",
+        "romaji": "Kagi wa hako no naka ni arimasu.",
+        "translation": "The key is in the box."
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "n5-04-05",
+    "formation": "Destination + に + 行く／来る／帰る",
+    "meaning": "Mark the destination as the goal of movement",
+    "usage": "Put に after the goal of movement. 行く describes going, 来る describes coming towards the speaker and 帰る describes returning home or to a familiar base.",
+    "mistake": "学校で勉強します uses で for the activity. Switch to 学校に行きます when school is your destination.",
+    "examples": [
+      {
+        "id": "n5-04-05-a",
+        "text": "学校{がっこう}[に]行{い}きます。",
+        "romaji": "Gakkō ni ikimasu.",
+        "translation": "I go to school.",
+        "distractor": "で"
+      },
+      {
+        "id": "n5-04-05-b",
+        "text": "来週{らいしゅう}、国{くに}[に]帰{かえ}ります。",
+        "romaji": "Raishū, kuni ni kaerimasu.",
+        "translation": "I’ll return to my home country next week."
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "n5-04-06",
+    "formation": "Direction + へ + movement verb",
+    "meaning": "Indicate the direction of travel",
+    "usage": "Place へ after the place you are heading towards. Read this particle as e. With 行く or 来る, に often works in the same position.",
+    "mistake": "Write へ, even though the sound is え. Avoid putting both へ and に after a single destination.",
+    "examples": [
+      {
+        "id": "n5-04-06-a",
+        "text": "南{みなみ}[へ]歩{ある}きます。",
+        "romaji": "Minami e arukimasu.",
+        "translation": "I walk towards the south.",
+        "distractor": "から"
+      },
+      {
+        "id": "n5-04-06-b",
+        "text": "田中{たなか}さんは日本{にほん}[へ]来{き}ました。",
+        "romaji": "Tanaka-san wa Nihon e kimashita.",
+        "translation": "Mr Tanaka came to Japan."
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "n5-04-07",
+    "formation": "Vehicle or tool + で",
+    "meaning": "Explain how you travel or do something",
+    "usage": "Put で after a means of transport, tool or language. To say “on foot”, use the verb form 歩いて instead.",
+    "mistake": "Say 電車で行きます when the train is the means of travel. 電車に乗ります means you board it.",
+    "examples": [
+      {
+        "id": "n5-04-07-a",
+        "text": "電車{でんしゃ}[で]通{かよ}います。",
+        "romaji": "Densha de kayoimasu.",
+        "translation": "I commute by train.",
+        "distractor": "に"
+      },
+      {
+        "id": "n5-04-07-b",
+        "text": "箸{はし}[で]食{た}べます。",
+        "romaji": "Hashi de tabemasu.",
+        "translation": "I eat with chopsticks."
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "n5-04-08",
+    "formation": "Start + から + end + まで",
+    "meaning": "Describe a route or time span",
+    "usage": "Use から after the starting point and まで after the endpoint. They work with both times and places, and either endpoint can appear alone.",
+    "mistake": "Keep the order straight. 九時から means starting at nine and 九時まで means continuing until nine.",
+    "examples": [
+      {
+        "id": "n5-04-08-a",
+        "text": "家{いえ}[から]駅{えき}まで走{はし}ります。",
+        "romaji": "Ie kara eki made hashirimasu.",
+        "translation": "I run from home to the station.",
+        "distractor": "まで"
+      },
+      {
+        "id": "n5-04-08-b",
+        "text": "九時{くじ}から五時{ごじ}[まで]働{はたら}きます。",
+        "romaji": "Kuji kara goji made hatarakimasu.",
+        "translation": "I work from nine to five."
+      }
+    ],
+    "unit": 4
   },
   {
     "id": "grammar-0008",
@@ -134,140 +882,1200 @@
       {
         "id": "grammar-0008-a",
         "text": "友達{ともだち}[と]泳{およ}ぎます。",
-        "translation": "I swim with a friend."
+        "translation": "I swim with a friend.",
+        "distractor": "で",
+        "romaji": "Tomodachi to oyogimasu."
       },
       {
         "id": "grammar-0008-b",
         "text": "父{ちち}[と]料理{りょうり}をします。",
-        "translation": "I cook with my father."
+        "translation": "I cook with my father.",
+        "romaji": "Chichi to ryōri o shimasu."
       }
-    ]
+    ],
+    "mistake": "Use と for a companion. 友達に会います means meeting a friend, while 友達と泳ぎます means swimming together.",
+    "unit": 4
   },
   {
-    "id": "grammar-0009",
-    "formation": "Place + に + いる",
-    "meaning": "Say a living creature is present",
-    "usage": "Use いる for people and animals. In a sentence introducing someone, に marks the location and が marks who is there.",
+    "id": "n5-04-10",
+    "formation": "Noun + と + noun + particle",
+    "meaning": "List items together",
+    "usage": "Use と between the items in a complete list. Add a particle such as を after the last item to show the role of the whole list. Use や for a few examples from a longer list.",
+    "mistake": "Avoid putting を on every item in one linked list. Say パンと卵を買います.",
     "examples": [
       {
-        "id": "grammar-0009-a",
-        "text": "庭{にわ}に猫{ねこ}が[います]。",
-        "translation": "There is a cat in the garden."
+        "id": "n5-04-10-a",
+        "text": "牛乳{ぎゅうにゅう}[と]卵{たまご}を買{か}います。",
+        "romaji": "Gyūnyū to tamago o kaimasu.",
+        "translation": "I’ll buy milk and eggs.",
+        "distractor": "か"
       },
       {
-        "id": "grammar-0009-b",
-        "text": "教室{きょうしつ}に先生{せんせい}が[います]。",
-        "translation": "There is a teacher in the classroom."
+        "id": "n5-04-10-b",
+        "text": "机{つくえ}[と]椅子{いす}があります。",
+        "romaji": "Tsukue to isu ga arimasu.",
+        "translation": "There is a desk and a chair."
       }
-    ]
+    ],
+    "unit": 4
   },
   {
-    "id": "grammar-0010",
-    "formation": "Place + に + ある",
-    "meaning": "Say an object exists",
-    "usage": "Use ある for objects and plants, including trees. To locate an already known object, start with the object and は.",
+    "id": "n5-05-01",
+    "formation": "い-adjective + です",
+    "meaning": "State a present quality with an い-adjective",
+    "usage": "An い-adjective like 高い or 暑い can finish a sentence by itself in plain speech. Add です after the whole adjective for politeness.",
+    "mistake": "Keep the final い before です. 高です loses part of the adjective.",
     "examples": [
       {
-        "id": "grammar-0010-a",
-        "text": "机{つくえ}に本{ほん}が[あります]。",
-        "translation": "There is a book on the desk."
+        "id": "n5-05-01-a",
+        "text": "この山{やま}は[高{たか}いです]。",
+        "romaji": "Kono yama wa takai desu.",
+        "translation": "This mountain is high.",
+        "distractor": "たかです"
       },
       {
-        "id": "grammar-0010-b",
-        "text": "駅{えき}の前{まえ}に木{き}が[あります]。",
-        "translation": "There is a tree in front of the station."
+        "id": "n5-05-01-b",
+        "text": "今日{きょう}は[暑{あつ}いです]。",
+        "romaji": "Kyō wa atsui desu.",
+        "translation": "It’s hot today."
       }
-    ]
+    ],
+    "unit": 5
   },
   {
-    "id": "grammar-0011",
-    "formation": "Verb stem + たい",
-    "meaning": "Express a personal wish",
-    "usage": "Remove ます and add たい. It behaves like an い-adjective, so “I don’t want to go” is 行きたくない.",
+    "id": "n5-05-02",
+    "formation": "い-adjective + noun",
+    "meaning": "Put an い-adjective before a noun",
+    "usage": "Place the complete い-adjective directly before the noun it describes. The whole phrase can take a particle like を or が.",
+    "mistake": "Avoid inserting な or の. A red flower is 赤い花.",
     "examples": [
       {
-        "id": "grammar-0011-a",
-        "text": "海{うみ}を見{み}[たい]です。",
-        "translation": "I want to see the sea."
+        "id": "n5-05-02-a",
+        "text": "[赤{あか}い]花{はな}を買{か}います。",
+        "romaji": "Akai hana o kaimasu.",
+        "translation": "I’ll buy red flowers.",
+        "distractor": "あかいな"
       },
       {
-        "id": "grammar-0011-b",
-        "text": "京都{きょうと}に行{い}き[たい]です。",
-        "translation": "I want to go to Kyoto."
+        "id": "n5-05-02-b",
+        "text": "[大{おお}きい]犬{いぬ}がいます。",
+        "romaji": "Ōkii inu ga imasu.",
+        "translation": "There’s a big dog."
       }
-    ]
-  },
-  {
-    "id": "grammar-0012",
-    "formation": "て-form + ください",
-    "meaning": "Make a polite request",
-    "usage": "Form the verb’s て-form first, including any sound changes. A verb ending in んで keeps で before ください.",
-    "examples": [
-      {
-        "id": "grammar-0012-a",
-        "text": "ここに座{すわ}っ[てください]。",
-        "translation": "Please sit here."
-      },
-      {
-        "id": "grammar-0012-b",
-        "text": "名前{なまえ}を書{か}い[てください]。",
-        "translation": "Please write your name."
-      }
-    ]
-  },
-  {
-    "id": "grammar-0013",
-    "formation": "Verb stem + ましょう",
-    "meaning": "Propose doing something together",
-    "usage": "Replace ます with ましょう to propose a shared action. Adding か turns the proposal into “Shall we…?”",
-    "examples": [
-      {
-        "id": "grammar-0013-a",
-        "text": "一緒{いっしょ}に帰{かえ}り[ましょう]。",
-        "translation": "Let’s go home together."
-      },
-      {
-        "id": "grammar-0013-b",
-        "text": "少{すこ}し休{やす}み[ましょう]。",
-        "translation": "Let’s rest a little."
-      }
-    ]
+    ],
+    "unit": 5
   },
   {
     "id": "grammar-0014",
     "formation": "い-adjective without い + くない",
-    "meaning": "Negate a quality",
+    "meaning": "Negate a present quality with an い-adjective",
     "usage": "Replace the final い with くない. Watch the irregular adjective いい, which becomes よくない.",
     "examples": [
       {
         "id": "grammar-0014-a",
         "text": "この本{ほん}は高{たか}[くない]です。",
-        "translation": "This book isn’t expensive."
+        "translation": "This book isn’t expensive.",
+        "distractor": "かった",
+        "romaji": "Kono hon wa takakunai desu."
       },
       {
         "id": "grammar-0014-b",
         "text": "今日{きょう}は寒{さむ}[くない]です。",
-        "translation": "It isn’t cold today."
+        "translation": "It isn’t cold today.",
+        "romaji": "Kyō wa samukunai desu."
       }
-    ]
+    ],
+    "mistake": "Avoid 高いじゃないです for a simple negative. Remove the final い and say 高くないです.",
+    "unit": 5
+  },
+  {
+    "id": "n5-05-04",
+    "formation": "い-adjective without い + かった",
+    "meaning": "Give the positive past of a regular い-adjective",
+    "usage": "Replace the last い with かった to refer to a past experience. Add です to keep a polite tone. The adjective itself carries the past tense.",
+    "mistake": "Avoid 寒いでした. Put the past ending on the adjective and say 寒かったです.",
+    "examples": [
+      {
+        "id": "n5-05-04-a",
+        "text": "昨日{きのう}は寒{さむ}[かった]です。",
+        "romaji": "Kinō wa samukatta desu.",
+        "translation": "It was cold yesterday.",
+        "distractor": "くない"
+      },
+      {
+        "id": "n5-05-04-b",
+        "text": "映画{えいが}は面白{おもしろ}[かった]です。",
+        "romaji": "Eiga wa omoshirokatta desu.",
+        "translation": "The film was interesting."
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "n5-05-05",
+    "formation": "い-adjective without い + くなかった",
+    "meaning": "Give the negative past of a regular い-adjective",
+    "usage": "Start with the negative form ending in くない. Change the final い of ない to かった, then add です for politeness.",
+    "mistake": "Avoid adding でした to 安くない. Use 安くなかったです for “wasn’t cheap”.",
+    "examples": [
+      {
+        "id": "n5-05-05-a",
+        "text": "切符{きっぷ}は安{やす}[くなかった]です。",
+        "romaji": "Kippu wa yasukunakatta desu.",
+        "translation": "The ticket wasn’t cheap.",
+        "distractor": "かった"
+      },
+      {
+        "id": "n5-05-05-b",
+        "text": "昨日{きのう}は暑{あつ}[くなかった]です。",
+        "romaji": "Kinō wa atsukunakatta desu.",
+        "translation": "It wasn’t hot yesterday."
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "n5-05-06",
+    "formation": "いい → よくない／よかった／よくなかった",
+    "meaning": "Change the irregular adjective “good”",
+    "usage": "いい uses the stem よ when its ending changes. Use よくない for “isn’t good”, よかった for “was good” and よくなかった for “wasn’t good”.",
+    "mistake": "Avoid いかった and いくない. Think of the related form よい when you change the ending.",
+    "examples": [
+      {
+        "id": "n5-05-06-a",
+        "text": "天気{てんき}は[よかった]です。",
+        "romaji": "Tenki wa yokatta desu.",
+        "translation": "The weather was good.",
+        "distractor": "いかった"
+      },
+      {
+        "id": "n5-05-06-b",
+        "text": "体{からだ}の調子{ちょうし}が[よくない]です。",
+        "romaji": "Karada no chōshi ga yokunai desu.",
+        "translation": "I’m not feeling well."
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "n5-05-07",
+    "formation": "な-adjective stem + です",
+    "meaning": "State a present quality with a な-adjective",
+    "usage": "Use the stem alone before です. A word like きれい belongs to this group even though its last sound is い. Its plain statement ends in だ.",
+    "mistake": "Drop the linking な at the end of a polite statement. Say 静かです, avoiding 静かなです.",
+    "examples": [
+      {
+        "id": "n5-05-07-a",
+        "text": "この部屋{へや}は[静{しず}かです]。",
+        "romaji": "Kono heya wa shizuka desu.",
+        "translation": "This room is quiet.",
+        "distractor": "しずかなです"
+      },
+      {
+        "id": "n5-05-07-b",
+        "text": "海{うみ}は[きれいです]。",
+        "romaji": "Umi wa kirei desu.",
+        "translation": "The sea is beautiful."
+      }
+    ],
+    "unit": 5
   },
   {
     "id": "grammar-0015",
     "formation": "な-adjective + な + noun",
-    "meaning": "Describe a noun directly",
+    "meaning": "Link a な-adjective directly to a noun",
     "usage": "Put な directly before a noun. At the end of a polite sentence use 静かです, without な.",
     "examples": [
       {
         "id": "grammar-0015-a",
         "text": "静{しず}か[な]町{まち}です。",
-        "translation": "It is a quiet town."
+        "translation": "It is a quiet town.",
+        "distractor": "の",
+        "romaji": "Shizuka na machi desu."
       },
       {
         "id": "grammar-0015-b",
         "text": "便利{べんり}[な]道具{どうぐ}です。",
-        "translation": "It’s a useful tool."
+        "translation": "It’s a useful tool.",
+        "romaji": "Benri na dōgu desu."
       }
-    ]
+    ],
+    "mistake": "Keep な in 便利な道具. Leaving it out turns two words into an incomplete description.",
+    "unit": 5
+  },
+  {
+    "id": "n5-05-09",
+    "formation": "な-adjective stem + じゃないです",
+    "meaning": "Negate a な-adjective in the present",
+    "usage": "Follow the stem with じゃないです. In more formal speech, ではありません works too. These endings also work with nouns.",
+    "mistake": "きれい ends in い but belongs to the な group. Use きれいじゃないです instead of きれくないです.",
+    "examples": [
+      {
+        "id": "n5-05-09-a",
+        "text": "駅{えき}は便利{べんり}[じゃないです]。",
+        "romaji": "Eki wa benri ja nai desu.",
+        "translation": "The station isn’t convenient.",
+        "distractor": "くないです"
+      },
+      {
+        "id": "n5-05-09-b",
+        "text": "この川{かわ}はきれい[ではありません]。",
+        "romaji": "Kono kawa wa kirei de wa arimasen.",
+        "translation": "This river isn’t clean."
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "n5-05-10",
+    "formation": "な-adjective stem + でした／じゃなかったです",
+    "meaning": "Describe a past state with a な-adjective",
+    "usage": "Use でした for a positive past description. To make it negative, change じゃないです to じゃなかったです. The adjective stem stays intact.",
+    "mistake": "Avoid 元気かった. Use 元気でした for “was well” and 元気じゃなかったです for “wasn’t well”.",
+    "examples": [
+      {
+        "id": "n5-05-10-a",
+        "text": "公園{こうえん}は静{しず}か[でした]。",
+        "romaji": "Kōen wa shizuka deshita.",
+        "translation": "The park was quiet.",
+        "distractor": "です"
+      },
+      {
+        "id": "n5-05-10-b",
+        "text": "昨日{きのう}は暇{ひま}[じゃなかったです]。",
+        "romaji": "Kinō wa hima ja nakatta desu.",
+        "translation": "I wasn’t free yesterday."
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "n5-06-01",
+    "formation": "い-adjective without い + くて",
+    "meaning": "Join qualities after an い-adjective",
+    "usage": "Change the last い to くて to connect two descriptions of the same thing. Put the tense and politeness on the final description.",
+    "mistake": "Avoid 小さいくて. Remove the last い first to get 小さくて. The irregular いい becomes よくて.",
+    "examples": [
+      {
+        "id": "n5-06-01-a",
+        "text": "この店{みせ}は安{やす}[くて]おいしいです。",
+        "romaji": "Kono mise wa yasukute oishii desu.",
+        "translation": "The food here is cheap and delicious.",
+        "distractor": "いで"
+      },
+      {
+        "id": "n5-06-01-b",
+        "text": "部屋{へや}は広{ひろ}[くて]明{あか}るかったです。",
+        "romaji": "Heya wa hirokute akarukatta desu.",
+        "translation": "The room was spacious and bright."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n5-06-02",
+    "formation": "な-adjective stem + で + description",
+    "meaning": "Join qualities after a な-adjective",
+    "usage": "Use で after the first stem to link it to another quality. The next adjective may belong to either group.",
+    "mistake": "Use きれいで when linking descriptions. Save きれいな for a following noun.",
+    "examples": [
+      {
+        "id": "n5-06-02-a",
+        "text": "この町{まち}は静{しず}か[で]便利{べんり}です。",
+        "romaji": "Kono machi wa shizuka de benri desu.",
+        "translation": "This town is quiet and convenient.",
+        "distractor": "な"
+      },
+      {
+        "id": "n5-06-02-b",
+        "text": "姉{あね}は親切{しんせつ}[で]面白{おもしろ}いです。",
+        "romaji": "Ane wa shinsetsu de omoshiroi desu.",
+        "translation": "My older sister is kind and funny."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n5-06-03",
+    "formation": "い-adjective without い + く + verb",
+    "meaning": "Describe how an action happens with く",
+    "usage": "Replace the final い with く to describe a verb. 早い describes an early time, while 早く起きる means to get up early.",
+    "mistake": "Use 速く走ります to describe running fast. 速い needs a noun or a sentence ending.",
+    "examples": [
+      {
+        "id": "n5-06-03-a",
+        "text": "毎朝{まいあさ}早{はや}[く]起{お}きます。",
+        "romaji": "Maiasa hayaku okimasu.",
+        "translation": "I get up early every morning.",
+        "distractor": "い"
+      },
+      {
+        "id": "n5-06-03-b",
+        "text": "名前{なまえ}を大{おお}き[く]書{か}きます。",
+        "romaji": "Namae o ōkiku kakimasu.",
+        "translation": "I write my name in large letters."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n5-06-04",
+    "formation": "な-adjective stem + に + verb",
+    "meaning": "Describe how an action happens with に",
+    "usage": "Put に after a な-adjective stem to describe the manner of an action. The verb that follows shows what someone does.",
+    "mistake": "Use 静かな声 for a quiet voice and 静かに話す for speaking quietly. Check what follows the adjective.",
+    "examples": [
+      {
+        "id": "n5-06-04-a",
+        "text": "図書館{としょかん}では静{しず}か[に]話{はな}します。",
+        "romaji": "Toshokan de wa shizuka ni hanashimasu.",
+        "translation": "I speak quietly in the library.",
+        "distractor": "な"
+      },
+      {
+        "id": "n5-06-04-b",
+        "text": "字{じ}を丁寧{ていねい}[に]書{か}きます。",
+        "romaji": "Ji o teinei ni kakimasu.",
+        "translation": "I write characters carefully."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n5-06-05",
+    "formation": "Person + は + thing + が好き／嫌いです",
+    "meaning": "Express likes and dislikes",
+    "usage": "Use は for the person with the feeling and が for the thing they like or dislike. 好き and 嫌い behave like な-adjectives.",
+    "mistake": "In this basic pattern, mark the thing you like with が. 好きです describes a feeling, so avoid treating it like an action verb with を.",
+    "examples": [
+      {
+        "id": "n5-06-05-a",
+        "text": "私{わたし}は音楽{おんがく}[が好{す}き]です。",
+        "romaji": "Watashi wa ongaku ga suki desu.",
+        "translation": "I like music.",
+        "distractor": "がきらい"
+      },
+      {
+        "id": "n5-06-05-b",
+        "text": "弟{おとうと}は野菜{やさい}[が嫌{きら}い]です。",
+        "romaji": "Otōto wa yasai ga kirai desu.",
+        "translation": "My younger brother dislikes vegetables."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n5-06-06",
+    "formation": "Person + は + skill + が上手／下手です",
+    "meaning": "Describe someone’s ability",
+    "usage": "Mark the activity or skill with が. 上手 praises someone’s ability and 下手 describes a lack of skill. Use 得意 to speak more modestly about your own strengths.",
+    "mistake": "Avoid using 好き to claim skill. Enjoying a game and playing it well are separate ideas.",
+    "examples": [
+      {
+        "id": "n5-06-06-a",
+        "text": "妹{いもうと}は歌{うた}[が上手{じょうず}]です。",
+        "romaji": "Imōto wa uta ga jōzu desu.",
+        "translation": "My younger sister is good at singing.",
+        "distractor": "がへた"
+      },
+      {
+        "id": "n5-06-06-b",
+        "text": "私{わたし}は料理{りょうり}[が下手{へた}]です。",
+        "romaji": "Watashi wa ryōri ga heta desu.",
+        "translation": "I’m bad at cooking."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n5-06-07",
+    "formation": "A と B と、どちらが + adjective + ですか",
+    "meaning": "Ask which of two has a quality",
+    "usage": "Name both choices with と and use どちらが to ask which one fits better. In conversation どっち is common.",
+    "mistake": "Use どちら for two choices. For three or more visible choices, どれ is usually the better fit.",
+    "examples": [
+      {
+        "id": "n5-06-07-a",
+        "text": "犬{いぬ}と猫{ねこ}と、[どちら]が好{す}きですか？",
+        "romaji": "Inu to neko to, dochira ga suki desu ka?",
+        "translation": "Which do you prefer, dogs or cats?",
+        "distractor": "どこ"
+      },
+      {
+        "id": "n5-06-07-b",
+        "text": "夏{なつ}と冬{ふゆ}と、[どちら]が長{なが}いですか？",
+        "romaji": "Natsu to fuyu to, dochira ga nagai desu ka?",
+        "translation": "Which is longer, summer or winter?"
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n5-06-08",
+    "formation": "A のほうが B より + adjective",
+    "meaning": "Say which of two ranks higher",
+    "usage": "Place のほうが after the item with more of the quality. より follows the reference point. In a reply, leave out B より if both choices are clear.",
+    "mistake": "In 犬のほうが猫より大きい, the dogs are bigger. Reversing the two nouns reverses the comparison.",
+    "examples": [
+      {
+        "id": "n5-06-08-a",
+        "text": "電車{でんしゃ}[のほうが]車{くるま}より速{はや}いです。",
+        "romaji": "Densha no hō ga kuruma yori hayai desu.",
+        "translation": "The train is faster than the car.",
+        "distractor": "より"
+      },
+      {
+        "id": "n5-06-08-b",
+        "text": "私{わたし}は冬{ふゆ}[のほうが]好{す}きです。",
+        "romaji": "Watashi wa fuyu no hō ga suki desu.",
+        "translation": "I prefer winter."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n5-06-09",
+    "formation": "Group + で + item + がいちばん + adjective",
+    "meaning": "Pick the highest in a group",
+    "usage": "Set the range with で or の中で. Mark the top item with が and put いちばん before the quality. This also works for favourites.",
+    "mistake": "Use で for the group you are comparing. 日本でいちばん高い means the highest in Japan.",
+    "examples": [
+      {
+        "id": "n5-06-09-a",
+        "text": "日本{にほん}で富士山{ふじさん}が[いちばん]高{たか}いです。",
+        "romaji": "Nihon de Fujisan ga ichiban takai desu.",
+        "translation": "Mount Fuji is the highest mountain in Japan.",
+        "distractor": "すこし"
+      },
+      {
+        "id": "n5-06-09-b",
+        "text": "果物{くだもの}の中{なか}で桃{もも}が[いちばん]好{す}きです。",
+        "romaji": "Kudamono no naka de momo ga ichiban suki desu.",
+        "translation": "Of all fruits, I like peaches best."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n5-06-10",
+    "formation": "とても／少し + adjective",
+    "meaning": "Adjust the degree of a quality",
+    "usage": "Put とても or 少し directly before an adjective to mean “very” or “a little”. Neither word needs a particle to connect it to the quality.",
+    "mistake": "Avoid とてもに. Even before a な-adjective, say とても便利です.",
+    "examples": [
+      {
+        "id": "n5-06-10-a",
+        "text": "今日{きょう}は[とても]寒{さむ}いです。",
+        "romaji": "Kyō wa totemo samui desu.",
+        "translation": "It’s very cold today.",
+        "distractor": "すこし"
+      },
+      {
+        "id": "n5-06-10-b",
+        "text": "この靴{くつ}は[少{すこ}し]大{おお}きいです。",
+        "romaji": "Kono kutsu wa sukoshi ōkii desu.",
+        "translation": "These shoes are a little big."
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "n5-07-01",
+    "formation": "Godan final う-row → い-row + ます",
+    "meaning": "Build a polite stem by changing the final kana",
+    "usage": "For a godan verb, change the final kana of the dictionary form to the い sound in its row before ます. Watch す → し and つ → ち. 書く becomes 書きます, 飲む becomes 飲みます and 買う becomes 買います.",
+    "mistake": "Some verbs ending in る are godan. 帰る changes to 帰ります, even though it ends in える.",
+    "examples": [
+      {
+        "id": "n5-07-01-a",
+        "text": "手紙{てがみ}を[書{か}き]ます。",
+        "romaji": "Tegami o kakimasu.",
+        "translation": "I write a letter.",
+        "distractor": "かく"
+      },
+      {
+        "id": "n5-07-01-b",
+        "text": "六時{ろくじ}に家{いえ}に[帰{かえ}り]ます。",
+        "romaji": "Rokuji ni ie ni kaerimasu.",
+        "translation": "I return home at six."
+      }
+    ],
+    "unit": 7,
+    "quizOnFormation": true
+  },
+  {
+    "id": "n5-07-02",
+    "formation": "Ichidan verb without る + ます",
+    "meaning": "Build a polite stem by dropping る",
+    "usage": "For an ichidan verb, remove the last る and attach ます to the unchanged stem. Many verbs ending in いる or える follow this pattern. Check the verb group when you learn a new word.",
+    "mistake": "Avoid 食べります. The stem of 食べる is 食べ, so the polite form is 食べます.",
+    "examples": [
+      {
+        "id": "n5-07-02-a",
+        "text": "朝{あさ}ご飯{はん}を[食{た}べ]ます。",
+        "romaji": "Asagohan o tabemasu.",
+        "translation": "I eat breakfast.",
+        "distractor": "たべり"
+      },
+      {
+        "id": "n5-07-02-b",
+        "text": "庭{にわ}で鳥{とり}を[見{み}]ます。",
+        "romaji": "Niwa de tori o mimasu.",
+        "translation": "I watch birds in the garden."
+      }
+    ],
+    "unit": 7,
+    "quizOnFormation": true
+  },
+  {
+    "id": "n5-07-03",
+    "formation": "Activity noun + する → します",
+    "meaning": "Combine an activity noun with the polite form of する",
+    "usage": "Some nouns, such as 勉強 and 練習, combine with する to express an action. In polite speech する becomes します. You can also put を between the activity and します.",
+    "mistake": "Avoid すります. Learn する and します as a pair. Only certain nouns naturally combine with する this way.",
+    "examples": [
+      {
+        "id": "n5-07-03-a",
+        "text": "毎晩{まいばん}[勉強{べんきょう}します]。",
+        "romaji": "Maiban benkyō shimasu.",
+        "translation": "I study every evening.",
+        "distractor": "べんきょうすります"
+      },
+      {
+        "id": "n5-07-03-b",
+        "text": "日本語{にほんご}の[練習{れんしゅう}をします]。",
+        "romaji": "Nihongo no renshū o shimasu.",
+        "translation": "I practise Japanese."
+      }
+    ],
+    "unit": 7,
+    "quizOnFormation": true
+  },
+  {
+    "id": "n5-07-04",
+    "formation": "来る → 来ます（きます）",
+    "meaning": "Use the irregular stem き of 来る",
+    "usage": "Use 来る for movement towards the speaker or a place taken as the viewpoint. In 来ます the kanji 来 is read き. The dictionary form is くる.",
+    "mistake": "Avoid くります. The first sound changes from く in くる to き in きます.",
+    "examples": [
+      {
+        "id": "n5-07-04-a",
+        "text": "明日{あした}、友達{ともだち}が[来{き}ます]。",
+        "romaji": "Ashita, tomodachi ga kimasu.",
+        "translation": "A friend is coming tomorrow.",
+        "distractor": "くります"
+      },
+      {
+        "id": "n5-07-04-b",
+        "text": "先生{せんせい}は何時{なんじ}に[来{き}ます]か？",
+        "romaji": "Sensei wa nanji ni kimasu ka?",
+        "translation": "What time is the teacher coming?"
+      }
+    ],
+    "unit": 7,
+    "quizOnFormation": true
+  },
+  {
+    "id": "n5-07-05",
+    "formation": "Verb stem + ます",
+    "meaning": "Mark a routine or future action with a polite ending",
+    "usage": "Add ます to the polite stem. Use a time expression to show whether you mean a regular habit or a future plan. Japanese uses this same ending for both.",
+    "mistake": "Use ます for a routine. If you mean an action in progress right now, use ています with an action verb.",
+    "examples": [
+      {
+        "id": "n5-07-05-a",
+        "text": "毎朝{まいあさ}水{みず}を飲{の}み[ます]。",
+        "romaji": "Maiasa mizu o nomimasu.",
+        "translation": "I drink water every morning.",
+        "distractor": "ました"
+      },
+      {
+        "id": "n5-07-05-b",
+        "text": "明日{あした}、映画{えいが}を見{み}[ます]。",
+        "romaji": "Ashita, eiga o mimasu.",
+        "translation": "I’ll watch a film tomorrow."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n5-07-06",
+    "formation": "Verb stem + ません",
+    "meaning": "Deny a routine or future action politely",
+    "usage": "Replace ます with ません to say you do not usually do something or will not do it. The stem stays the same for every verb group.",
+    "mistake": "Avoid adding ない after ます. The negative polite ending replaces the whole of ます.",
+    "examples": [
+      {
+        "id": "n5-07-06-a",
+        "text": "夜{よる}はお茶{ちゃ}を飲{の}み[ません]。",
+        "romaji": "Yoru wa ocha o nomimasen.",
+        "translation": "I don’t drink tea at night.",
+        "distractor": "ます"
+      },
+      {
+        "id": "n5-07-06-b",
+        "text": "明日{あした}は働{はたら}き[ません]。",
+        "romaji": "Ashita wa hatarakimasen.",
+        "translation": "I won’t work tomorrow."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n5-07-07",
+    "formation": "Verb stem + ました",
+    "meaning": "Report a completed action politely",
+    "usage": "Replace ます with ました for an action that happened. Yesterday, this morning and a finished event earlier today all work with this ending.",
+    "mistake": "Avoid 食べますでした. For a verb, change ます directly to ました.",
+    "examples": [
+      {
+        "id": "n5-07-07-a",
+        "text": "昨日{きのう}、本{ほん}を買{か}い[ました]。",
+        "romaji": "Kinō, hon o kaimashita.",
+        "translation": "I bought a book yesterday.",
+        "distractor": "ます"
+      },
+      {
+        "id": "n5-07-07-b",
+        "text": "今朝{けさ}、七時{しちじ}に起{お}き[ました]。",
+        "romaji": "Kesa, shichiji ni okimashita.",
+        "translation": "I got up at seven this morning."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n5-07-08",
+    "formation": "Verb stem + ませんでした",
+    "meaning": "Say an action did not happen politely",
+    "usage": "Use ませんでした after the stem to deny a past action. Build it from the negative ません followed by でした.",
+    "mistake": "Keep ません intact. ました is positive past and cannot be made negative by adding ない.",
+    "examples": [
+      {
+        "id": "n5-07-08-a",
+        "text": "昨日{きのう}は学校{がっこう}へ行{い}き[ませんでした]。",
+        "romaji": "Kinō wa gakkō e ikimasen deshita.",
+        "translation": "I didn’t go to school yesterday.",
+        "distractor": "ました"
+      },
+      {
+        "id": "n5-07-08-b",
+        "text": "朝{あさ}ご飯{はん}を食{た}べ[ませんでした]。",
+        "romaji": "Asagohan o tabemasen deshita.",
+        "translation": "I didn’t eat breakfast."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n5-07-09",
+    "formation": "いつも／よく／時々 + verb",
+    "meaning": "Describe frequency with an affirmative verb",
+    "usage": "Place a frequency word before the action. いつも means always or usually, よく means often and 時々 means sometimes. They can come before the object too.",
+    "mistake": "Avoid adding に to 時々. This word can modify the action directly.",
+    "examples": [
+      {
+        "id": "n5-07-09-a",
+        "text": "[時々{ときどき}]映画{えいが}を見{み}ます。",
+        "romaji": "Tokidoki eiga o mimasu.",
+        "translation": "I sometimes watch films.",
+        "distractor": "いつも"
+      },
+      {
+        "id": "n5-07-09-b",
+        "text": "母{はは}は[よく]本{ほん}を読{よ}みます。",
+        "romaji": "Haha wa yoku hon o yomimasu.",
+        "translation": "My mother often reads books."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n5-07-10",
+    "formation": "あまり／全然 + negative verb",
+    "meaning": "Say something happens rarely or never",
+    "usage": "Pair あまり with a negative ending for “not often” and 全然 with a negative ending for “not at all”. Use ません in polite speech.",
+    "mistake": "Keep the negative ending in この頃あまり読みません. Dropping it loses the intended “hardly ever” meaning.",
+    "examples": [
+      {
+        "id": "n5-07-10-a",
+        "text": "あまり映画{えいが}を[見{み}ません]。",
+        "romaji": "Amari eiga o mimasen.",
+        "translation": "I don’t often watch films.",
+        "distractor": "みます"
+      },
+      {
+        "id": "n5-07-10-b",
+        "text": "弟{おとうと}は全然{ぜんぜん}料理{りょうり}を[しません]。",
+        "romaji": "Otōto wa zenzen ryōri o shimasen.",
+        "translation": "My younger brother never cooks."
+      }
+    ],
+    "unit": 7
+  },
+  {
+    "id": "n5-08-01",
+    "formation": "Godan final う-row → あ-row + ない",
+    "meaning": "Make a plain negative with a godan verb",
+    "usage": "In casual speech the dictionary form, such as 書く, describes a habit or future action. To negate a godan verb, shift its final kana to the あ sound in its row and add ない. 書く becomes 書かない.",
+    "mistake": "Final う changes to わ before ない. Use 買わない for “won’t buy”. The verb ある has the special negative ない.",
+    "examples": [
+      {
+        "id": "n5-08-01-a",
+        "text": "今日{きょう}は何{なに}も[買{か}わない]。",
+        "romaji": "Kyō wa nani mo kawanai.",
+        "translation": "I won’t buy anything today.",
+        "distractor": "かあない"
+      },
+      {
+        "id": "n5-08-01-b",
+        "text": "夜{よる}はお茶{ちゃ}を[飲{の}まない]。",
+        "romaji": "Yoru wa ocha o nomanai.",
+        "translation": "I don’t drink tea at night."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n5-08-02",
+    "formation": "Ichidan stem + ない／しない／来ない",
+    "meaning": "Make a plain negative without a godan vowel shift",
+    "usage": "For an ichidan verb remove る and add ない. With the irregular verbs, する becomes しない and 来る becomes 来ない, read こない.",
+    "mistake": "Avoid 食べらない. Drop only る from 食べる. For 来ない the reading changes to こない, even though 来ます starts with き.",
+    "examples": [
+      {
+        "id": "n5-08-02-a",
+        "text": "朝{あさ}は肉{にく}を[食{た}べない]。",
+        "romaji": "Asa wa niku o tabenai.",
+        "translation": "I don’t eat meat in the morning.",
+        "distractor": "たべらない"
+      },
+      {
+        "id": "n5-08-02-b",
+        "text": "今日{きょう}、兄{あに}は[来{こ}ない]。",
+        "romaji": "Kyō, ani wa konai.",
+        "translation": "My older brother isn’t coming today."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n5-08-03",
+    "formation": "Godan う・つ・る → って",
+    "meaning": "Build a て-form with a small っ",
+    "usage": "Replace the last kana of a godan verb ending in う, つ or る with って. 買う, 待つ and 帰る become 買って, 待って and 帰って. The small っ holds one beat.",
+    "mistake": "Check that a verb ending in る is godan. Ichidan 見る becomes 見て, while godan 切る becomes 切って.",
+    "examples": [
+      {
+        "id": "n5-08-03-a",
+        "text": "ここで[待{ま}って]ください。",
+        "romaji": "Koko de matte kudasai.",
+        "translation": "Please wait here.",
+        "distractor": "まちて"
+      },
+      {
+        "id": "n5-08-03-b",
+        "text": "花{はな}を[買{か}って]、家{いえ}に帰{かえ}ります。",
+        "romaji": "Hana o katte, ie ni kaerimasu.",
+        "translation": "I’ll buy flowers and go home."
+      }
+    ],
+    "unit": 8,
+    "quizOnFormation": true
+  },
+  {
+    "id": "n5-08-04",
+    "formation": "Godan む・ぶ・ぬ → んで",
+    "meaning": "Build a て-form with んで",
+    "usage": "Replace む, ぶ or ぬ with んで. Practise 読む → 読んで, 遊ぶ → 遊んで and 死ぬ → 死んで. The same group takes んだ in the plain past.",
+    "mistake": "Keep で after ん. 読んて has the wrong sound at the end.",
+    "examples": [
+      {
+        "id": "n5-08-04-a",
+        "text": "この本{ほん}を[読{よ}んで]ください。",
+        "romaji": "Kono hon o yonde kudasai.",
+        "translation": "Please read this book.",
+        "distractor": "よんて"
+      },
+      {
+        "id": "n5-08-04-b",
+        "text": "公園{こうえん}で[遊{あそ}んで]、帰{かえ}りました。",
+        "romaji": "Kōen de asonde, kaerimashita.",
+        "translation": "We played in the park and went home."
+      }
+    ],
+    "unit": 8,
+    "quizOnFormation": true
+  },
+  {
+    "id": "n5-08-05",
+    "formation": "Godan く → いて／ぐ → いで",
+    "meaning": "Choose いて or いで from the final sound",
+    "usage": "Replace く with いて and ぐ with いで. The voiced sound of ぐ carries over into で. Compare 書く → 書いて and 泳ぐ → 泳いで.",
+    "mistake": "泳ぐ keeps its voiced sound in 泳いで, so avoid 泳いて. Watch the exception 行く, which becomes 行って and 行った.",
+    "examples": [
+      {
+        "id": "n5-08-05-a",
+        "text": "海{うみ}で[泳{およ}いで]、休{やす}みました。",
+        "romaji": "Umi de oyoide, yasumimashita.",
+        "translation": "We swam in the sea and rested.",
+        "distractor": "およいて"
+      },
+      {
+        "id": "n5-08-05-b",
+        "text": "名前{なまえ}を[書{か}いて]ください。",
+        "romaji": "Namae o kaite kudasai.",
+        "translation": "Please write your name."
+      }
+    ],
+    "unit": 8,
+    "quizOnFormation": true
+  },
+  {
+    "id": "n5-08-06",
+    "formation": "Godan す → して／Ichidan stem + て／して・来て",
+    "meaning": "Attach て directly to the ます stem",
+    "usage": "For godan verbs ending in す, change す to し before て. For ichidan verbs, remove る and add て. The irregular forms are して from する and 来て (きて) from 来る.",
+    "mistake": "Avoid 話って and 食べって. Start from the stems in 話します and 食べます to get 話して and 食べて.",
+    "examples": [
+      {
+        "id": "n5-08-06-a",
+        "text": "ゆっくり[話{はな}して]ください。",
+        "romaji": "Yukkuri hanashite kudasai.",
+        "translation": "Please speak slowly.",
+        "distractor": "はなって"
+      },
+      {
+        "id": "n5-08-06-b",
+        "text": "窓{まど}を[開{あ}けて]、外{そと}を見{み}ました。",
+        "romaji": "Mado o akete, soto o mimashita.",
+        "translation": "I opened the window and looked outside."
+      }
+    ],
+    "unit": 8,
+    "quizOnFormation": true
+  },
+  {
+    "id": "n5-08-07",
+    "formation": "Final て → た／で → だ",
+    "meaning": "Report a past action in plain speech",
+    "usage": "Start from the て-form. Change final て to た or で to だ, keeping any sound changes. 食べて becomes 食べた, して becomes した and 来て becomes 来た.",
+    "mistake": "Keep the small っ or ん of the て-form. A book you finished reading takes 読んだ, from 読んで.",
+    "examples": [
+      {
+        "id": "n5-08-07-a",
+        "text": "昨日{きのう}、この本{ほん}を[読{よ}んだ]。",
+        "romaji": "Kinō, kono hon o yonda.",
+        "translation": "I read this book yesterday.",
+        "distractor": "よみた"
+      },
+      {
+        "id": "n5-08-07-b",
+        "text": "朝{あさ}ご飯{はん}を[食{た}べた]。",
+        "romaji": "Asagohan o tabeta.",
+        "translation": "I ate breakfast."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n5-08-08",
+    "formation": "Plain negative ない → なかった",
+    "meaning": "Deny a past action in plain speech",
+    "usage": "Form the plain negative first. Replace the final い in ない with かった. This also works with the irregular negatives しない and 来ない.",
+    "mistake": "Avoid adding ない to a past form such as 行った. Start with 行かない and change it to 行かなかった.",
+    "examples": [
+      {
+        "id": "n5-08-08-a",
+        "text": "昨日{きのう}は学校{がっこう}に[行{い}かなかった]。",
+        "romaji": "Kinō wa gakkō ni ikanakatta.",
+        "translation": "I didn’t go to school yesterday.",
+        "distractor": "いった"
+      },
+      {
+        "id": "n5-08-08-b",
+        "text": "週末{しゅうまつ}は勉強{べんきょう}[しなかった]。",
+        "romaji": "Shūmatsu wa benkyō shinakatta.",
+        "translation": "I didn’t study at the weekend."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n5-08-09",
+    "formation": "Verb in て-form + next action",
+    "meaning": "Link actions in time order",
+    "usage": "Put each earlier action in the て-form. Finish with a verb that shows the time and politeness of the whole sequence. This works for both plans and completed events.",
+    "mistake": "Avoid putting ます before て. “I get up and eat” starts with 起きて, without a tense ending on the first verb.",
+    "examples": [
+      {
+        "id": "n5-08-09-a",
+        "text": "七時{しちじ}に[起{お}きて]、朝{あさ}ご飯{はん}を食{た}べます。",
+        "romaji": "Shichiji ni okite, asagohan o tabemasu.",
+        "translation": "I get up at seven and eat breakfast.",
+        "distractor": "おきますて"
+      },
+      {
+        "id": "n5-08-09-b",
+        "text": "駅{えき}まで[歩{ある}いて]、電車{でんしゃ}に乗{の}りました。",
+        "romaji": "Eki made aruite, densha ni norimashita.",
+        "translation": "I walked to the station and got on the train."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "n5-08-10",
+    "formation": "Action verb in て-form + います",
+    "meaning": "Say what is happening now",
+    "usage": "For an action that lasts a while, follow the て-form with います to describe it in progress. In casual speech use いる. 今 helps make the timing clear.",
+    "mistake": "Keep the て-form sound change before います. 読む becomes 読んでいます, so avoid 読みています.",
+    "examples": [
+      {
+        "id": "n5-08-10-a",
+        "text": "今{いま}、新聞{しんぶん}を[読{よ}んでいます]。",
+        "romaji": "Ima, shinbun o yonde imasu.",
+        "translation": "I’m reading the newspaper now.",
+        "distractor": "よみています"
+      },
+      {
+        "id": "n5-08-10-b",
+        "text": "子供{こども}たちは庭{にわ}で[遊{あそ}んでいます]。",
+        "romaji": "Kodomotachi wa niwa de asonde imasu.",
+        "translation": "The children are playing in the garden."
+      }
+    ],
+    "unit": 8
+  },
+  {
+    "id": "grammar-0011",
+    "formation": "Verb stem + たい",
+    "meaning": "Express a wish to do an action",
+    "usage": "Remove ます and add たい. It behaves like an い-adjective, so “I don’t want to go” is 行きたくない.",
+    "examples": [
+      {
+        "id": "grammar-0011-a",
+        "text": "海{うみ}を見{み}[たい]です。",
+        "translation": "I want to see the sea.",
+        "distractor": "たくない",
+        "romaji": "Umi o mitai desu."
+      },
+      {
+        "id": "grammar-0011-b",
+        "text": "京都{きょうと}に行{い}き[たい]です。",
+        "translation": "I want to go to Kyoto.",
+        "romaji": "Kyōto ni ikitai desu."
+      }
+    ],
+    "mistake": "Use the stem in 見ます and 行きます. Avoid attaching たい to a dictionary form such as 行くたい.",
+    "unit": 9
+  },
+  {
+    "id": "n5-09-02",
+    "formation": "Noun + が欲しいです",
+    "meaning": "Say what you want to have",
+    "usage": "Mark the desired thing with が and use 欲しいです for your own wish. Treat 欲しい like an い-adjective. Its negative is 欲しくないです.",
+    "mistake": "Use 欲しい with a thing you want. “I want to drink water” needs 飲みたい because the wish concerns an action.",
+    "examples": [
+      {
+        "id": "n5-09-02-a",
+        "text": "新{あたら}しい自転車{じてんしゃ}[が欲{ほ}しい]です。",
+        "romaji": "Atarashii jitensha ga hoshii desu.",
+        "translation": "I want a new bicycle.",
+        "distractor": "がほしくない"
+      },
+      {
+        "id": "n5-09-02-b",
+        "text": "今{いま}は時間{じかん}[が欲{ほ}しい]です。",
+        "romaji": "Ima wa jikan ga hoshii desu.",
+        "translation": "I want more time right now."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "grammar-0012",
+    "formation": "て-form + ください",
+    "meaning": "Ask the listener to perform an action",
+    "usage": "Form the verb’s て-form first, including any sound changes. A verb ending in んで keeps で before ください.",
+    "examples": [
+      {
+        "id": "grammar-0012-a",
+        "text": "ここに座{すわ}っ[てください]。",
+        "translation": "Please sit here.",
+        "distractor": "てもいいです",
+        "romaji": "Koko ni suwatte kudasai."
+      },
+      {
+        "id": "grammar-0012-b",
+        "text": "名前{なまえ}を書{か}い[てください]。",
+        "translation": "Please write your name.",
+        "romaji": "Namae o kaite kudasai."
+      }
+    ],
+    "mistake": "Use 書いてください for “please write”. Avoid joining ください directly to the ます stem as 書きください.",
+    "unit": 9
+  },
+  {
+    "id": "n5-09-04",
+    "formation": "Noun + をください",
+    "meaning": "Ask for an item",
+    "usage": "Name an item, mark it with を and add ください when ordering or asking someone to give it to you. Put a quantity just before ください if needed.",
+    "mistake": "Avoid adding です after ください. The request is already complete in 水をください.",
+    "examples": [
+      {
+        "id": "n5-09-04-a",
+        "text": "水{みず}[をください]。",
+        "romaji": "Mizu o kudasai.",
+        "translation": "Please give me some water.",
+        "distractor": "をします"
+      },
+      {
+        "id": "n5-09-04-b",
+        "text": "切符{きっぷ}を二枚{にまい}[ください]。",
+        "romaji": "Kippu o nimai kudasai.",
+        "translation": "Two tickets, please."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n5-09-05",
+    "formation": "て-form + もいいですか",
+    "meaning": "Ask permission to do something",
+    "usage": "Add もいいですか after the て-form of the action you want to take. Answer with はい、いいですよ to give permission.",
+    "mistake": "Keep も in the full pattern. Changing the ending to ください asks someone else to act.",
+    "examples": [
+      {
+        "id": "n5-09-05-a",
+        "text": "ここに座{すわ}って[もいいですか]？",
+        "romaji": "Koko ni suwatte mo ii desu ka?",
+        "translation": "May I sit here?",
+        "distractor": "ください"
+      },
+      {
+        "id": "n5-09-05-b",
+        "text": "窓{まど}を開{あ}けて[もいいですか]？",
+        "romaji": "Mado o akete mo ii desu ka?",
+        "translation": "May I open the window?"
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n5-09-06",
+    "formation": "て-form + はいけません",
+    "meaning": "State a prohibition",
+    "usage": "Add はいけません to the て-form to give a rule. Read は as wa here. When a verb gives で, keep it in forms such as 飲んではいけません.",
+    "mistake": "Keep は after て or で. The てはいけません ending expresses a ban, whereas てもいいです gives permission.",
+    "examples": [
+      {
+        "id": "n5-09-06-a",
+        "text": "ここで写真{しゃしん}を撮{と}って[はいけません]。",
+        "romaji": "Koko de shashin o totte wa ikemasen.",
+        "translation": "You mustn’t take photos here.",
+        "distractor": "もいいです"
+      },
+      {
+        "id": "n5-09-06-b",
+        "text": "この水{みず}を飲{の}んで[はいけません]。",
+        "romaji": "Kono mizu o nonde wa ikemasen.",
+        "translation": "You mustn’t drink this water."
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "grammar-0013",
+    "formation": "Verb stem + ましょう",
+    "meaning": "Suggest a shared action with “let’s”",
+    "usage": "Replace ます with ましょう to propose a shared action. Adding か turns the proposal into “Shall we…?”",
+    "examples": [
+      {
+        "id": "grammar-0013-a",
+        "text": "一緒{いっしょ}に帰{かえ}り[ましょう]。",
+        "translation": "Let’s go home together.",
+        "distractor": "ませんでした",
+        "romaji": "Issho ni kaerimashō."
+      },
+      {
+        "id": "grammar-0013-b",
+        "text": "少{すこ}し休{やす}み[ましょう]。",
+        "translation": "Let’s rest a little.",
+        "romaji": "Sukoshi yasumimashō."
+      }
+    ],
+    "mistake": "Remove ます first. Say 帰りましょう, without stacking ます and ましょう.",
+    "unit": 9
+  },
+  {
+    "id": "n5-09-08",
+    "formation": "Verb stem + ませんか",
+    "meaning": "Offer an invitation as a question",
+    "usage": "Replace ます with ませんか to offer a shared activity while leaving the choice open. 一緒に makes the invitation clearer.",
+    "mistake": "A negative-looking invitation can receive a positive reply. いいですね shows you like the suggestion.",
+    "examples": [
+      {
+        "id": "n5-09-08-a",
+        "text": "一緒{いっしょ}に昼{ひる}ご飯{はん}を食{た}べ[ませんか]？",
+        "romaji": "Issho ni hirugohan o tabemasen ka?",
+        "translation": "Would you like to have lunch together?",
+        "distractor": "ましたか"
+      },
+      {
+        "id": "n5-09-08-b",
+        "text": "日曜日{にちようび}に泳{およ}ぎ[ませんか]？",
+        "romaji": "Nichiyōbi ni oyogimasen ka?",
+        "translation": "Would you like to go swimming on Sunday?"
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n5-09-09",
+    "formation": "Verb stem + ましょうか (help)",
+    "meaning": "Offer to do something for someone",
+    "usage": "Add ましょうか to the stem to offer help. 私が makes it clear that you are volunteering to act. Wait for the listener’s reply.",
+    "mistake": "Keep the question particle か when offering help. Without it, the same expression can sound like a proposal to act together.",
+    "examples": [
+      {
+        "id": "n5-09-09-a",
+        "text": "私{わたし}が荷物{にもつ}を持{も}ち[ましょうか]？",
+        "romaji": "Watashi ga nimotsu o mochimashō ka?",
+        "translation": "Shall I carry your bags?",
+        "distractor": "ませんか"
+      },
+      {
+        "id": "n5-09-09-b",
+        "text": "窓{まど}を閉{し}め[ましょうか]？",
+        "romaji": "Mado o shimemashō ka?",
+        "translation": "Shall I close the window?"
+      }
+    ],
+    "unit": 9
+  },
+  {
+    "id": "n5-09-10",
+    "formation": "Verb in ない-form + でください",
+    "meaning": "Ask someone to refrain from an action",
+    "usage": "Make the plain negative first and add でください without dropping い. This is a polite way to ask someone to avoid an action.",
+    "mistake": "Avoid replacing ないで with なくて in this request. “Please don’t go” is 行かないでください.",
+    "examples": [
+      {
+        "id": "n5-09-10-a",
+        "text": "ここに[入{はい}らないでください]。",
+        "romaji": "Koko ni hairanaide kudasai.",
+        "translation": "Please don’t come in here.",
+        "distractor": "はいってください"
+      },
+      {
+        "id": "n5-09-10-b",
+        "text": "名前{なまえ}を[忘{わす}れないでください]。",
+        "romaji": "Namae o wasurenaide kudasai.",
+        "translation": "Please don’t forget the name."
+      }
+    ],
+    "unit": 9
   },
   {
     "id": "grammar-0016",
@@ -278,13 +2086,225 @@
       {
         "id": "grammar-0016-a",
         "text": "寒{さむ}い[から]窓{まど}を閉{し}めます。",
-        "translation": "I’ll close the window because it’s cold."
+        "translation": "I’ll close the window because it’s cold.",
+        "distractor": "けど",
+        "romaji": "Samui kara mado o shimemasu."
       },
       {
         "id": "grammar-0016-b",
         "text": "明日{あした}は休{やす}みだ[から]、夜更{よふ}かしします。",
-        "translation": "I’ll stay up late because tomorrow is a day off."
+        "translation": "I’ll stay up late because tomorrow is a day off.",
+        "romaji": "Ashita wa yasumi da kara, yofukashi shimasu."
       }
-    ]
+    ],
+    "mistake": "Put the reason before から. With a plain noun, keep だ in 休みだから. 休みから can mean “from the holiday”.",
+    "unit": 10
+  },
+  {
+    "id": "n5-10-02",
+    "formation": "Polite sentence + が + contrasting clause",
+    "meaning": "Connect two contrasting statements",
+    "usage": "Attach が to the end of a complete polite statement, pause and add an unexpected or contrasting fact. Here が follows a complete statement. The subject marker が follows a noun.",
+    "mistake": "Keep です before が in a polite noun or な-adjective clause. Say 静かですが for “it’s quiet, but…”.",
+    "examples": [
+      {
+        "id": "n5-10-02-a",
+        "text": "この店{みせ}は高{たか}いです[が]、おいしいです。",
+        "romaji": "Kono mise wa takai desu ga, oishii desu.",
+        "translation": "This restaurant is expensive, but the food is good.",
+        "distractor": "から"
+      },
+      {
+        "id": "n5-10-02-b",
+        "text": "日本語{にほんご}は難{むずか}しいです[が]、楽{たの}しいです。",
+        "romaji": "Nihongo wa muzukashii desu ga, tanoshii desu.",
+        "translation": "Japanese is difficult but fun."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n5-10-03",
+    "formation": "Dictionary form + 前に",
+    "meaning": "Place an action before another",
+    "usage": "Put the event that serves as the time reference before 前に. Use its dictionary form even when the main action is in the past. For a noun use の前に.",
+    "mistake": "Avoid 寝た前に for “before going to bed”. The reference verb stays 寝る in both past and future sentences.",
+    "examples": [
+      {
+        "id": "n5-10-03-a",
+        "text": "[寝{ね}る前{まえ}に]歯{は}を磨{みが}きます。",
+        "romaji": "Neru mae ni ha o migakimasu.",
+        "translation": "I brush my teeth before going to bed.",
+        "distractor": "ねたあとで"
+      },
+      {
+        "id": "n5-10-03-b",
+        "text": "家{いえ}を[出{で}る前{まえ}に]水{みず}を飲{の}みました。",
+        "romaji": "Ie o deru mae ni mizu o nomimashita.",
+        "translation": "I drank water before leaving the house."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n5-10-04",
+    "formation": "Plain past verb + 後で",
+    "meaning": "Place an action after a completed event",
+    "usage": "Put the earlier action in the た-form and follow it with 後で. The final verb decides when the next event happens. For a noun use の後で.",
+    "mistake": "Use 食べた後で even for a future plan. 食べる後で uses the wrong form before 後で.",
+    "examples": [
+      {
+        "id": "n5-10-04-a",
+        "text": "朝{あさ}ご飯{はん}を[食{た}べた後{あと}で]散歩{さんぽ}します。",
+        "romaji": "Asagohan o tabeta ato de sanpo shimasu.",
+        "translation": "I take a walk after eating breakfast.",
+        "distractor": "たべるまえに"
+      },
+      {
+        "id": "n5-10-04-b",
+        "text": "手紙{てがみ}を[書{か}いた後{あと}で]寝{ね}ました。",
+        "romaji": "Tegami o kaita ato de nemashita.",
+        "translation": "I went to bed after writing a letter."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n5-10-05",
+    "formation": "Destination + へ + verb stem + に行きます",
+    "meaning": "Say what you are going somewhere to do",
+    "usage": "Mark the destination with へ or に. Then take the ます off the purpose verb and add に行きます. The movement verb carries the tense.",
+    "mistake": "Use 買いに行きます for “go to buy”. Avoid attaching に directly to 買う or 買います.",
+    "examples": [
+      {
+        "id": "n5-10-05-a",
+        "text": "店{みせ}へ牛乳{ぎゅうにゅう}を[買{か}いに]行{い}きます。",
+        "romaji": "Mise e gyūnyū o kai ni ikimasu.",
+        "translation": "I’m going to the shop to buy milk.",
+        "distractor": "かうに"
+      },
+      {
+        "id": "n5-10-05-b",
+        "text": "海{うみ}へ[泳{およ}ぎに]行{い}きました。",
+        "romaji": "Umi e oyogi ni ikimashita.",
+        "translation": "I went to the sea to swim."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n5-10-06",
+    "formation": "Verb stem + に来ます",
+    "meaning": "Say what someone comes to do",
+    "usage": "Use the stem plus に before 来ます when someone comes towards the speaker or current location for a purpose. 来ました looks back at their arrival.",
+    "mistake": "Keep the に of purpose in 遊びに来ます. 遊んで来ます can mean going out to play and coming back.",
+    "examples": [
+      {
+        "id": "n5-10-06-a",
+        "text": "友達{ともだち}が家{いえ}に[遊{あそ}びに]来{き}ます。",
+        "romaji": "Tomodachi ga ie ni asobi ni kimasu.",
+        "translation": "A friend is coming over to hang out.",
+        "distractor": "あそぶに"
+      },
+      {
+        "id": "n5-10-06-b",
+        "text": "母{はは}が私{わたし}に[会{あ}いに]来{き}ました。",
+        "romaji": "Haha ga watashi ni ai ni kimashita.",
+        "translation": "My mother came to see me."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n5-10-07",
+    "formation": "もう + past verb",
+    "meaning": "Say something has already happened",
+    "usage": "Put もう before an action in the past to show it is complete. With ましたか, this is a natural way to ask if something has happened yet.",
+    "mistake": "Check the tense. もう食べました reports a finished meal. もう食べます can mean you are about to eat.",
+    "examples": [
+      {
+        "id": "n5-10-07-a",
+        "text": "[もう]宿題{しゅくだい}をしました。",
+        "romaji": "Mō shukudai o shimashita.",
+        "translation": "I’ve already done my homework.",
+        "distractor": "まだ"
+      },
+      {
+        "id": "n5-10-07-b",
+        "text": "[もう]昼{ひる}ご飯{はん}を食{た}べましたか？",
+        "romaji": "Mō hirugohan o tabemashita ka?",
+        "translation": "Have you had lunch yet?"
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n5-10-08",
+    "formation": "まだ + て-form + いません",
+    "meaning": "Say an expected action has not happened yet",
+    "usage": "Use まだ with ていません to describe an action that remains undone. A short answer to もう食べましたか is いいえ、まだです.",
+    "mistake": "Keep the negative ending. まだ食べています means you are still eating. まだ食べていません means you haven’t eaten yet.",
+    "examples": [
+      {
+        "id": "n5-10-08-a",
+        "text": "まだ朝{あさ}ご飯{はん}を[食{た}べていません]。",
+        "romaji": "Mada asagohan o tabete imasen.",
+        "translation": "I haven’t had breakfast yet.",
+        "distractor": "たべています"
+      },
+      {
+        "id": "n5-10-08-b",
+        "text": "電車{でんしゃ}はまだ[来{き}ていません]。",
+        "romaji": "Densha wa mada kite imasen.",
+        "translation": "The train hasn’t arrived yet."
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n5-10-09",
+    "formation": "Sentence + ね",
+    "meaning": "Invite agreement or share an impression",
+    "usage": "Add ね to a complete statement when you expect the other person to agree or want to check a shared understanding. It often sounds warm in small talk.",
+    "mistake": "Use ね when the listener can share or confirm the thought. Asking for entirely new information usually calls for か.",
+    "examples": [
+      {
+        "id": "n5-10-09-a",
+        "text": "今日{きょう}は暑{あつ}いです[ね]。",
+        "romaji": "Kyō wa atsui desu ne.",
+        "translation": "It’s hot today, isn’t it?",
+        "distractor": "か"
+      },
+      {
+        "id": "n5-10-09-b",
+        "text": "きれいな花{はな}です[ね]。",
+        "romaji": "Kirei na hana desu ne.",
+        "translation": "Beautiful flowers, aren’t they?"
+      }
+    ],
+    "unit": 10
+  },
+  {
+    "id": "n5-10-10",
+    "formation": "Sentence + よ",
+    "meaning": "Alert the listener to new information",
+    "usage": "Add よ at the end when you are telling someone something they may not know. It works for reminders and warnings. Tone can make the same ending sound friendly or forceful.",
+    "mistake": "Use よ sparingly when correcting someone. Repeating it after every statement can sound overly insistent.",
+    "examples": [
+      {
+        "id": "n5-10-10-a",
+        "text": "電車{でんしゃ}が来{き}ます[よ]。",
+        "romaji": "Densha ga kimasu yo.",
+        "translation": "Look, the train is coming!",
+        "distractor": "か"
+      },
+      {
+        "id": "n5-10-10-b",
+        "text": "明日{あした}は休{やす}みです[よ]。",
+        "romaji": "Ashita wa yasumi desu yo.",
+        "translation": "Just so you know, tomorrow’s a day off."
+      }
+    ],
+    "unit": 10
   }
 ]

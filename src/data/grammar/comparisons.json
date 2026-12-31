@@ -152,5 +152,1104 @@
       "grammar-0080"
     ],
     "tip": "までもない says there is no need to act. ようがない says there is no way to act."
+  },
+  {
+    "ids": [
+      "n4-01-01",
+      "n4-01-02"
+    ],
+    "tip": "読める is compact. 読むことができる spells out the action and is common in formal explanations."
+  },
+  {
+    "ids": [
+      "n4-01-05",
+      "n4-01-06"
+    ],
+    "tip": "帰ろう invites someone to join you casually. 送りましょうか politely offers to take someone home."
+  },
+  {
+    "ids": [
+      "n4-01-07",
+      "n4-01-08"
+    ],
+    "tip": "止まれ commands an action. 止まるな forbids that same action."
+  },
+  {
+    "ids": [
+      "n4-01-09",
+      "n4-01-10"
+    ],
+    "tip": "書きなさい gives a direct instruction from a position of authority. 書かないでください politely asks someone to refrain."
+  },
+  {
+    "ids": [
+      "grammar-0020",
+      "n4-02-04"
+    ],
+    "tip": "忘れてしまいました suits a polite apology. 忘れちゃった expresses a similar feeling among friends."
+  },
+  {
+    "ids": [
+      "n4-02-05",
+      "n4-02-06"
+    ],
+    "tip": "読んでいる follows an activity through time. 壊れている describes the result after something has broken."
+  },
+  {
+    "ids": [
+      "n4-02-07",
+      "n4-02-08"
+    ],
+    "tip": "置いてある focuses on what is ready. 置いとく is a casual way to say you will put something there for later."
+  },
+  {
+    "ids": [
+      "n4-02-09",
+      "n4-02-10"
+    ],
+    "tip": "増えてきた looks back along a rising trend. 増えていく looks forward from a reference point."
+  },
+  {
+    "ids": [
+      "n4-02-11",
+      "n4-02-12"
+    ],
+    "tip": "食べてくる suggests going out to eat and returning. 食べていく suggests eating here and leaving."
+  },
+  {
+    "ids": [
+      "grammar-0025",
+      "n4-03-04"
+    ],
+    "tip": "休んだほうがいい recommends resting. 休まないほうがいい recommends avoiding a break. Notice た versus ない."
+  },
+  {
+    "ids": [
+      "grammar-0026",
+      "n4-03-06"
+    ],
+    "tip": "行かなければならない makes going necessary. 行かなくてもいい makes it optional."
+  },
+  {
+    "ids": [
+      "n4-03-07",
+      "n4-03-08"
+    ],
+    "tip": "Both state a duty. In conversation you may hear 行かなくちゃ for 行かなくてはいけない and 行かないと for 行かないといけない."
+  },
+  {
+    "ids": [
+      "n4-03-09",
+      "n4-03-10"
+    ],
+    "tip": "見てもかまいません politely permits looking. 見ちゃだめ is a familiar warning against looking."
+  },
+  {
+    "ids": [
+      "grammar-0029",
+      "n4-04-02"
+    ],
+    "tip": "つもり describes someone’s intention. 予定 fits a plan on a calendar, even a train’s scheduled departure."
+  },
+  {
+    "ids": [
+      "n4-04-03",
+      "n4-04-04"
+    ],
+    "tip": "出ようと思う reports an intention to leave. 出ようとする brings us to the moment of trying to leave."
+  },
+  {
+    "ids": [
+      "n4-04-05",
+      "n4-04-06"
+    ],
+    "tip": "休むことにした highlights my choice to take time off. 休むことになった announces the arrangement."
+  },
+  {
+    "ids": [
+      "n4-04-07",
+      "n4-04-08"
+    ],
+    "tip": "ことにしている marks a rule you keep for yourself. ことになっている reports an established arrangement."
+  },
+  {
+    "ids": [
+      "n4-04-09",
+      "grammar-0032"
+    ],
+    "tip": "泳ぐようにしている describes making an effort to swim. 泳げるようになった describes having gained the skill."
+  },
+  {
+    "ids": [
+      "grammar-0024",
+      "n4-05-02"
+    ],
+    "tip": "と suits a predictable result. たら can introduce a one-time request once the first event happens."
+  },
+  {
+    "ids": [
+      "n4-05-03",
+      "n4-05-04"
+    ],
+    "tip": "今出れば names a condition for arriving on time. 出かけるなら takes up someone’s plan to go out."
+  },
+  {
+    "ids": [
+      "n4-05-05",
+      "n4-05-06"
+    ],
+    "tip": "安い changes its own ending to 安ければ. A noun or な-adjective takes a copula ending such as 雨だったら."
+  },
+  {
+    "ids": [
+      "n4-05-07",
+      "n4-05-08"
+    ],
+    "tip": "休まなければ introduces a consequence of skipping rest. 休んだらどうですか suggests taking a break."
+  },
+  {
+    "ids": [
+      "grammar-0027",
+      "n4-06-02"
+    ],
+    "tip": "かもしれない leaves an outcome open. A forecast with でしょう presents it as likely."
+  },
+  {
+    "ids": [
+      "grammar-0028",
+      "n4-06-04"
+    ],
+    "tip": "降りそうだ expresses an impression from the sky. 降るそうだ reports a forecast or another source."
+  },
+  {
+    "ids": [
+      "n4-06-05",
+      "n4-06-06"
+    ],
+    "tip": "楽しそうだ ends a statement. 楽しそうな modifies a noun and 楽しそうに modifies a verb."
+  },
+  {
+    "ids": [
+      "n4-06-07",
+      "n4-06-08"
+    ],
+    "tip": "休みのようです is more formal. 休みみたい is conversational and drops the noun linker の."
+  },
+  {
+    "ids": [
+      "n4-06-09",
+      "n4-06-10"
+    ],
+    "tip": "春が来たらしい reports that spring seems to have arrived. 春らしい天気 describes springlike weather."
+  },
+  {
+    "ids": [
+      "n4-06-11",
+      "n4-06-12"
+    ],
+    "tip": "本物のはずです expresses a reasoned expectation. 本物のはずがない rules out authenticity."
+  },
+  {
+    "ids": [
+      "n4-07-01",
+      "n4-07-02"
+    ],
+    "tip": "私が本をあげた sends a book away from me. 友達が本をくれた brings one towards me. The subject gives in both."
+  },
+  {
+    "ids": [
+      "n4-07-03",
+      "n4-07-04"
+    ],
+    "tip": "友達にもらった is ordinary language for receiving. 先生にいただいた humbly acknowledges the teacher’s gift."
+  },
+  {
+    "ids": [
+      "n4-07-05",
+      "n4-07-06"
+    ],
+    "tip": "私が教えてあげた presents me as the helper. 友達が教えてくれた presents my friend as helping me."
+  },
+  {
+    "ids": [
+      "n4-07-07",
+      "n4-07-08"
+    ],
+    "tip": "見てもらった describes receiving help in everyday speech. 見ていただいた conveys respect for the helper."
+  },
+  {
+    "ids": [
+      "n4-08-01",
+      "n4-08-02"
+    ],
+    "tip": "Use the dictionary form in 食べる前に and the completed form in 食べた後で. The main sentence can be past or future in either case."
+  },
+  {
+    "ids": [
+      "n4-08-03",
+      "grammar-0023"
+    ],
+    "tip": "聞いてから書く puts listening first and writing second. 聞きながら書く puts both activities together."
+  },
+  {
+    "ids": [
+      "n4-08-05",
+      "n4-08-06"
+    ],
+    "tip": "休みの間 describes the whole break. 休みの間に gives a window for getting something done."
+  },
+  {
+    "ids": [
+      "n4-08-07",
+      "n4-08-08"
+    ],
+    "tip": "Verbs attach directly in 読む時. A noun or な-adjective needs a linker in 学生の時 or 静かな時."
+  },
+  {
+    "ids": [
+      "n4-08-09",
+      "n4-08-10"
+    ],
+    "tip": "五時まで働く continues until five. 五時までに帰る sets the latest time to return."
+  },
+  {
+    "ids": [
+      "n4-08-11",
+      "n4-08-12"
+    ],
+    "tip": "書いているところ puts the pen in motion. 書いたところ puts the writing immediately behind you."
+  },
+  {
+    "ids": [
+      "n4-09-01",
+      "n4-09-02"
+    ],
+    "tip": "ので presents a reason for a result. し suggests several supporting points, even when only one is spoken."
+  },
+  {
+    "ids": [
+      "n4-09-03",
+      "n4-09-04"
+    ],
+    "tip": "買うために names an intentional goal. 買えるように names the result of becoming able to buy something."
+  },
+  {
+    "ids": [
+      "n4-09-05",
+      "n4-09-06"
+    ],
+    "tip": "雨なのに treats the rain as a fact and signals surprise. 雨でも leaves room for a hypothetical rainy day."
+  },
+  {
+    "ids": [
+      "n4-09-07",
+      "n4-09-08"
+    ],
+    "tip": "難しいけど楽しい contrasts two qualities. すみませんが introduces a question without requiring any contrast."
+  },
+  {
+    "ids": [
+      "n4-09-09",
+      "n4-09-10"
+    ],
+    "tip": "暑くて connects a descriptive cause. 台風で connects an event noun directly to the outcome."
+  },
+  {
+    "ids": [
+      "n4-09-11",
+      "n4-09-12"
+    ],
+    "tip": "買うのに便利 describes usefulness for shopping. 買いに行く gives the reason for going somewhere."
+  },
+  {
+    "ids": [
+      "n4-10-01",
+      "n4-10-02"
+    ],
+    "tip": "猫は犬より小さい starts with cats as the topic. 犬より猫のほうが小さい singles out cats as the smaller choice."
+  },
+  {
+    "ids": [
+      "n4-10-03",
+      "n4-10-04"
+    ],
+    "tip": "兄ほど高くない puts someone below the comparison point. 兄と同じくらい puts them close to it."
+  },
+  {
+    "ids": [
+      "n4-10-05",
+      "n4-10-06"
+    ],
+    "tip": "書きやすい describes ease. 書きにくい describes difficulty but still leaves the action possible."
+  },
+  {
+    "ids": [
+      "n4-10-07",
+      "n4-10-08"
+    ],
+    "tip": "食べすぎる goes beyond a suitable amount. あまり食べない means eating little or infrequently."
+  },
+  {
+    "ids": [
+      "n4-10-09",
+      "n4-10-10"
+    ],
+    "tip": "一人だけ来た gives the count neutrally. 一人しか来なかった can express disappointment and requires a negative."
+  },
+  {
+    "ids": [
+      "n4-10-11",
+      "n4-10-12"
+    ],
+    "tip": "テレビばかり highlights what someone chooses. 見てばかりいる highlights the repeated behaviour."
+  },
+  {
+    "ids": [
+      "n4-11-01",
+      "n4-11-02"
+    ],
+    "tip": "や lists nouns such as books and magazines. たり lists activities and ends with a form of する."
+  },
+  {
+    "ids": [
+      "n4-11-03",
+      "n4-11-04"
+    ],
+    "tip": "困っているんです explains a difficulty. 困っているんですが invites the other person to respond."
+  },
+  {
+    "ids": [
+      "n4-11-05",
+      "n4-11-06"
+    ],
+    "tip": "走るのを見た concerns an event you saw. 趣味は走ることです names running as an activity."
+  },
+  {
+    "ids": [
+      "n4-11-07",
+      "n4-11-08"
+    ],
+    "tip": "行くと思う expresses a belief. 行くと言った reports a spoken statement."
+  },
+  {
+    "ids": [
+      "n4-11-09",
+      "n4-11-10"
+    ],
+    "tip": "休みだって relays a statement. 休みっていつ starts a question about the holiday."
+  },
+  {
+    "ids": [
+      "n4-11-11",
+      "n4-11-12"
+    ],
+    "tip": "来るかどうか asks whether someone will come. 誰が来るか asks who will come."
+  },
+  {
+    "ids": [
+      "n4-11-13",
+      "grammar-0017"
+    ],
+    "tip": "買った本 identifies a specific book. 買ったことがある uses こと to talk about having had that experience."
+  },
+  {
+    "ids": [
+      "n4-12-01",
+      "n4-12-02"
+    ],
+    "tip": "くださいますか asks whether the listener will help. いただけませんか asks if you might receive their help and sounds more indirect."
+  },
+  {
+    "ids": [
+      "n4-12-03",
+      "n4-12-04"
+    ],
+    "tip": "お帰りになります raises the person going home. お送りします presents your own service humbly."
+  },
+  {
+    "ids": [
+      "n4-12-05",
+      "n4-12-06"
+    ],
+    "tip": "いらっしゃる alone can locate a person. After て or で it adds respect to a continuing activity or state."
+  },
+  {
+    "ids": [
+      "n4-12-07",
+      "n4-12-08"
+    ],
+    "tip": "Use 召し上がる when speaking respectfully about the guest’s meal. Use いただく when accepting food yourself."
+  },
+  {
+    "ids": [
+      "grammar-0024",
+      "n4-05-04"
+    ],
+    "tip": "京都に行ったら puts the next action at or after the trip. 京都に行くなら can introduce advice before the trip."
+  },
+  {
+    "ids": [
+      "n4-05-02",
+      "n4-05-03"
+    ],
+    "tip": "春になると describes a regular consequence. 暖かくなれば introduces a condition that may or may not be met."
+  },
+  {
+    "ids": [
+      "grammar-0019",
+      "n4-02-07"
+    ],
+    "tip": "窓を開けておく focuses on preparing. 窓が開けてある describes the resulting state."
+  },
+  {
+    "ids": [
+      "n4-02-06",
+      "n4-02-07"
+    ],
+    "tip": "開いている describes an open window. 開けてある also suggests someone opened it for a reason."
+  },
+  {
+    "ids": [
+      "grammar-0018",
+      "n4-04-04"
+    ],
+    "tip": "開けてみた means you tried opening it as an experiment. 開けようとした can describe an attempt that failed."
+  },
+  {
+    "ids": [
+      "grammar-0016",
+      "n4-09-01"
+    ],
+    "tip": "から gives a reason directly. ので often presents it more gently as background to a request."
+  },
+  {
+    "ids": [
+      "n4-06-04",
+      "n4-06-09"
+    ],
+    "tip": "降るそうだ passes on a report. 降るらしい can also express a conclusion pieced together from indirect evidence."
+  },
+  {
+    "ids": [
+      "n4-07-06",
+      "n4-07-07"
+    ],
+    "tip": "姉が教えてくれた makes my sister the subject. 姉に教えてもらった describes the same help from my point of view."
+  },
+  {
+    "ids": [
+      "n4-11-07",
+      "n4-04-03"
+    ],
+    "tip": "行くと思う expresses a prediction. 行こうと思う expresses the speaker’s plan."
+  },
+  {
+    "ids": [
+      "n4-09-05",
+      "n4-09-11"
+    ],
+    "tip": "高いのに買った expresses surprise at a purchase. 買うのに必要だ names what you need in order to buy something."
+  },
+  {
+    "ids": [
+      "n4-08-12",
+      "grammar-0036"
+    ],
+    "tip": "帰ったところ emphasises the instant of arrival. 帰ったばかり allows a longer interval if it still feels recent."
+  },
+  {
+    "ids": [
+      "n4-08-11",
+      "grammar-0037"
+    ],
+    "tip": "食べるところ is just before eating. 食べているところ is in the middle of it."
+  },
+  {
+    "ids": [
+      "n4-04-05",
+      "n4-04-07"
+    ],
+    "tip": "走ることにした describes deciding to run. 走ることにしている describes the rule you now keep."
+  },
+  {
+    "ids": [
+      "n4-01-01",
+      "grammar-0030"
+    ],
+    "tip": "食べられる can describe being able to eat or something being eaten. Identify who acts and who is affected."
+  },
+  {
+    "ids": [
+      "n4-12-01",
+      "n4-07-08"
+    ],
+    "tip": "見ていただけませんか asks for help. 見ていただきました acknowledges help you already received."
+  },
+  {
+    "ids": [
+      "n4-07-02",
+      "n4-07-03"
+    ],
+    "tip": "母がくれた makes the giver the subject. 母にもらった makes the speaker the recipient and marks the source with に."
+  },
+  {
+    "ids": [
+      "n5-01-01",
+      "n5-01-02"
+    ],
+    "tip": "学生です identifies a student. 学生ではありません denies that identification. The noun stays the same."
+  },
+  {
+    "ids": [
+      "n5-01-03",
+      "n5-01-04"
+    ],
+    "tip": "Both refer to the past. 日曜日でした means “it was Sunday” and 日曜日ではありませんでした means “it wasn’t Sunday”."
+  },
+  {
+    "ids": [
+      "n5-01-05",
+      "n5-01-06"
+    ],
+    "tip": "田中さんですか asks for confirmation of a name. 誰ですか asks the listener to supply the name."
+  },
+  {
+    "ids": [
+      "n5-01-07",
+      "n5-01-08"
+    ],
+    "tip": "これ points to a thing on its own. この introduces its name. Compare これは本です with この本は私のです."
+  },
+  {
+    "ids": [
+      "n5-01-09",
+      "n5-01-10"
+    ],
+    "tip": "どこ asks for the missing place. Answer with ここ, そこ or あそこ in the same slot before です."
+  },
+  {
+    "ids": [
+      "n5-02-01",
+      "n5-02-02"
+    ],
+    "tip": "何 asks for the thing itself. どんな本 asks for a description of the book, such as “a funny book”."
+  },
+  {
+    "ids": [
+      "n5-02-03",
+      "n5-02-04"
+    ],
+    "tip": "どれが好きですか leaves the choices unnamed. どの色が好きですか specifies that you are choosing a colour."
+  },
+  {
+    "ids": [
+      "n5-02-05",
+      "n5-02-06"
+    ],
+    "tip": "いつ accepts a broad reply such as 来週. 何月何日 requests a calendar date and 何曜日 requests a weekday."
+  },
+  {
+    "ids": [
+      "n5-02-07",
+      "n5-02-08"
+    ],
+    "tip": "七時に寝ます tells you when bedtime is. 七時間寝ます tells you how long the person sleeps."
+  },
+  {
+    "ids": [
+      "n5-02-09",
+      "n5-02-10"
+    ],
+    "tip": "In a shop, いくら asks for the price. いくつ asks for the number of items. Compare “500 yen” with “three”."
+  },
+  {
+    "ids": [
+      "grammar-0003",
+      "grammar-0004"
+    ],
+    "tip": "In 図書館で本を読みます, で answers “where?” and を answers “what do you read?”. Both can appear with the same verb."
+  },
+  {
+    "ids": [
+      "grammar-0005",
+      "n5-03-06"
+    ],
+    "tip": "Use に with the clock time in 明日七時に起きます. 明日 already means “tomorrow” and takes no particle here."
+  },
+  {
+    "ids": [
+      "grammar-0006",
+      "n5-03-08"
+    ],
+    "tip": "私の本 names the book. When 本 is clear from context, 私の can refer to the same book without repeating its name."
+  },
+  {
+    "ids": [
+      "grammar-0007",
+      "n5-03-10"
+    ],
+    "tip": "妹も来ました adds your sister to the people who came. 妹だけ来ました rules out everyone else."
+  },
+  {
+    "ids": [
+      "n5-04-03",
+      "n5-04-04"
+    ],
+    "tip": "箱の中に鍵があります introduces a key in the box. 鍵は箱の中にあります answers a question about the key’s location."
+  },
+  {
+    "ids": [
+      "n5-04-05",
+      "n5-04-06"
+    ],
+    "tip": "駅に行く presents the station as the destination. 駅へ行く points in its direction. Both are natural for an ordinary trip."
+  },
+  {
+    "ids": [
+      "n5-04-07",
+      "n5-04-08"
+    ],
+    "tip": "In 家から駅までバスで行きます, から and まで give the route. で tells you how the trip is made."
+  },
+  {
+    "ids": [
+      "grammar-0008",
+      "n5-04-10"
+    ],
+    "tip": "父と母 names two people in a list. 父と行きます names the father as a companion for the trip."
+  },
+  {
+    "ids": [
+      "n5-05-01",
+      "n5-05-02"
+    ],
+    "tip": "花は赤いです makes a statement about the flower. 赤い花 uses the colour to describe the noun inside a longer sentence."
+  },
+  {
+    "ids": [
+      "grammar-0014",
+      "n5-05-04"
+    ],
+    "tip": "高くない describes something that isn’t expensive. 高かった says it was expensive. Change the ending to express either polarity or time."
+  },
+  {
+    "ids": [
+      "n5-05-05",
+      "n5-05-06"
+    ],
+    "tip": "安い keeps its stem 安 in 安くなかった. For いい, first switch to よ, then add the same ending to get よくなかった."
+  },
+  {
+    "ids": [
+      "n5-05-07",
+      "grammar-0015"
+    ],
+    "tip": "町は静かです ends with the quality. 静かな町 puts it before 町, so な connects the two words."
+  },
+  {
+    "ids": [
+      "n5-05-09",
+      "n5-05-10"
+    ],
+    "tip": "暇じゃないです means “I’m not free”. To move the same denial into the past, change ない to なかった."
+  },
+  {
+    "ids": [
+      "n5-06-01",
+      "n5-06-02"
+    ],
+    "tip": "The first adjective determines the link. Compare 明るくて静かです with 静かで明るいです. Reversing the order changes the ending."
+  },
+  {
+    "ids": [
+      "n5-06-03",
+      "n5-06-04"
+    ],
+    "tip": "早い changes to 早く before a verb. 静か takes に. Both forms answer a question about how someone acts."
+  },
+  {
+    "ids": [
+      "n5-06-05",
+      "n5-06-06"
+    ],
+    "tip": "歌が好き says you enjoy singing or songs. 歌が上手 praises your singing. The same が introduces two different judgements."
+  },
+  {
+    "ids": [
+      "n5-06-07",
+      "n5-06-08"
+    ],
+    "tip": "どちらが速いですか asks for a choice. 電車のほうが速いです supplies it. Add 車より if you need to name the other option."
+  },
+  {
+    "ids": [
+      "n5-06-09",
+      "n5-06-10"
+    ],
+    "tip": "とても高い says something is very high. いちばん高い ranks it above everything else in the group."
+  },
+  {
+    "ids": [
+      "n5-07-01",
+      "n5-07-02"
+    ],
+    "tip": "For godan 帰る, change る to り to get 帰ります. For ichidan 変える, remove る to get 変えます. Both start as かえる."
+  },
+  {
+    "ids": [
+      "n5-07-03",
+      "n5-07-04"
+    ],
+    "tip": "The two common irregular verbs have special stems. Learn する → し and 来る → き before attaching ます, ません or ました."
+  },
+  {
+    "ids": [
+      "n5-07-05",
+      "n5-07-06"
+    ],
+    "tip": "飲みます and 飲みません both use 飲み. Only the ending changes to tell the listener whether the action happens."
+  },
+  {
+    "ids": [
+      "n5-07-07",
+      "n5-07-08"
+    ],
+    "tip": "昨日行きました reports a trip. 昨日行きませんでした denies it. Both look back at the same time."
+  },
+  {
+    "ids": [
+      "n5-07-09",
+      "n5-07-10"
+    ],
+    "tip": "よく読みます describes frequent reading. あまり読みません describes infrequent reading. Check the verb ending as well as the adverb."
+  },
+  {
+    "ids": [
+      "n5-08-01",
+      "n5-08-02"
+    ],
+    "tip": "Godan 帰る changes to 帰らない. Ichidan 変える drops る to become 変えない. Check the group before adding ない."
+  },
+  {
+    "ids": [
+      "n5-08-03",
+      "n5-08-04"
+    ],
+    "tip": "待つ ends in つ and gives 待って with a pause. 読む ends in む and gives 読んで with a nasal sound followed by で."
+  },
+  {
+    "ids": [
+      "n5-08-05",
+      "n5-08-06"
+    ],
+    "tip": "書きます needs a sound change to become 書いて. 話します and 食べます can both replace ます directly with て."
+  },
+  {
+    "ids": [
+      "n5-08-07",
+      "n5-08-08"
+    ],
+    "tip": "For positive past, use the sound of 読んで to build 読んだ. For negative past, start from 読まない to build 読まなかった."
+  },
+  {
+    "ids": [
+      "n5-08-09",
+      "n5-08-10"
+    ],
+    "tip": "読んで寝ます lists two actions, reading and then sleeping. 読んでいます presents reading itself as in progress."
+  },
+  {
+    "ids": [
+      "grammar-0011",
+      "n5-09-02"
+    ],
+    "tip": "水が欲しい expresses a wish for water. 水を飲みたい expresses a wish to do something with it, in this case to drink it."
+  },
+  {
+    "ids": [
+      "grammar-0012",
+      "n5-09-04"
+    ],
+    "tip": "水をください asks for water. 水を飲んでください asks the listener to perform the action of drinking it."
+  },
+  {
+    "ids": [
+      "n5-09-05",
+      "n5-09-06"
+    ],
+    "tip": "撮ってもいいですか asks whether taking a photo is allowed. 撮ってはいけません gives a clear rule against it."
+  },
+  {
+    "ids": [
+      "grammar-0013",
+      "n5-09-08"
+    ],
+    "tip": "行きませんか gives the listener an opening to accept or decline. 行きましょう proposes going together and can also accept the invitation."
+  },
+  {
+    "ids": [
+      "n5-09-09",
+      "n5-09-10"
+    ],
+    "tip": "荷物を持ちましょうか offers to carry something yourself. 荷物を持たないでください asks the listener to leave it alone."
+  },
+  {
+    "ids": [
+      "grammar-0016",
+      "n5-10-02"
+    ],
+    "tip": "高いから買いません explains why you won’t buy it. 高いですが買います says you’ll buy it despite the price."
+  },
+  {
+    "ids": [
+      "n5-10-03",
+      "n5-10-04"
+    ],
+    "tip": "食べる前に places the main action before eating. 食べた後で places it after eating. The form immediately before the time word changes too."
+  },
+  {
+    "ids": [
+      "n5-10-05",
+      "n5-10-06"
+    ],
+    "tip": "会いに行きます means going to see someone. 会いに来ます reverses the direction while keeping the purpose the same."
+  },
+  {
+    "ids": [
+      "n5-10-07",
+      "n5-10-08"
+    ],
+    "tip": "もう来ました confirms the arrival. まだ来ていません means you are still waiting. Check the ending when you hear まだ."
+  },
+  {
+    "ids": [
+      "n5-10-09",
+      "n5-10-10"
+    ],
+    "tip": "明日は休みですね checks a shared plan. 明日は休みですよ reminds a listener who might have forgotten."
+  },
+  {
+    "ids": [
+      "n5-01-01",
+      "n5-01-03"
+    ],
+    "tip": "Use です for a current role and でした for a former role. A noun like 先生 keeps the same shape."
+  },
+  {
+    "ids": [
+      "n5-01-02",
+      "n5-01-04"
+    ],
+    "tip": "Both deny an identity. Add でした to ではありません to make that denial about the past."
+  },
+  {
+    "ids": [
+      "n5-01-06",
+      "n5-02-01"
+    ],
+    "tip": "あの人は誰ですか asks for a person’s identity. あれは何ですか asks for the name of a thing."
+  },
+  {
+    "ids": [
+      "n5-01-07",
+      "n5-02-03"
+    ],
+    "tip": "どれ asks the listener to choose one. Answer with これ, それ or あれ when pointing to the chosen item."
+  },
+  {
+    "ids": [
+      "n5-01-08",
+      "n5-02-04"
+    ],
+    "tip": "どの本 asks “which book?”. この本, その本 and あの本 each give a possible answer."
+  },
+  {
+    "ids": [
+      "n5-02-07",
+      "grammar-0005"
+    ],
+    "tip": "七時です tells the time. 七時に起きます uses the same time as the point at which an action happens."
+  },
+  {
+    "ids": [
+      "grammar-0001",
+      "grammar-0007"
+    ],
+    "tip": "私は introduces the speaker as the topic. 私も connects the speaker to someone who shares the same experience."
+  },
+  {
+    "ids": [
+      "grammar-0004",
+      "n5-04-05"
+    ],
+    "tip": "学校で勉強します places the studying at school. 学校に行きます makes school the goal of the journey."
+  },
+  {
+    "ids": [
+      "grammar-0004",
+      "n5-04-07"
+    ],
+    "tip": "駅で食べます names the place where you eat. 箸で食べます names the tool you use. Ask “where?” or “with what?”"
+  },
+  {
+    "ids": [
+      "grammar-0005",
+      "n5-04-05"
+    ],
+    "tip": "に can locate an event in time or identify a destination. In 七時に学校に行きます, 七時 is the time and 学校 is the goal."
+  },
+  {
+    "ids": [
+      "grammar-0010",
+      "n5-04-04"
+    ],
+    "tip": "机に本があります introduces a book. 本は机にあります tells you where a known book is."
+  },
+  {
+    "ids": [
+      "n5-04-08",
+      "grammar-0016"
+    ],
+    "tip": "家から marks a starting point. 寒いから gives a reason. Check whether から follows a place or a statement."
+  },
+  {
+    "ids": [
+      "n5-05-01",
+      "n5-05-07"
+    ],
+    "tip": "高い keeps い before です. 静か takes です directly, with no な. Check the adjective group before changing the ending."
+  },
+  {
+    "ids": [
+      "n5-05-02",
+      "grammar-0015"
+    ],
+    "tip": "Compare 赤い花 and きれいな花. Both describe a flower, but only the second adjective needs the linking な."
+  },
+  {
+    "ids": [
+      "grammar-0014",
+      "n5-05-09"
+    ],
+    "tip": "高い changes to 高くない. 静か keeps its stem in 静かじゃない. The adjective group determines how to negate it."
+  },
+  {
+    "ids": [
+      "n5-05-04",
+      "n5-05-05"
+    ],
+    "tip": "安かった means “was cheap”. 安くなかった means “wasn’t cheap”. Both place the description in the past."
+  },
+  {
+    "ids": [
+      "n5-06-01",
+      "n5-06-03"
+    ],
+    "tip": "Use 早くて to link two descriptions. Use 早く before a verb to describe when the action happens."
+  },
+  {
+    "ids": [
+      "n5-06-02",
+      "n5-06-04"
+    ],
+    "tip": "静かで links the quality to another description. 静かに describes an action, as in 静かに話す."
+  },
+  {
+    "ids": [
+      "n5-06-05",
+      "n5-09-02"
+    ],
+    "tip": "本が好き means you like books. 本が欲しい means you want to have a book. Both mark the thing with が."
+  },
+  {
+    "ids": [
+      "n5-06-08",
+      "n5-06-09"
+    ],
+    "tip": "のほうが chooses between two options. いちばん identifies the top choice within a group."
+  },
+  {
+    "ids": [
+      "n5-07-05",
+      "n5-07-07"
+    ],
+    "tip": "Replace ます with ました to move from a habit or future plan to a completed event."
+  },
+  {
+    "ids": [
+      "n5-07-06",
+      "n5-07-08"
+    ],
+    "tip": "行きません denies a trip in the present or future. 行きませんでした denies a past trip."
+  },
+  {
+    "ids": [
+      "n5-07-06",
+      "n5-09-08"
+    ],
+    "tip": "行きません states that you won’t go. 一緒に行きませんか adds か and invites someone to come along."
+  },
+  {
+    "ids": [
+      "n5-07-07",
+      "n5-08-07"
+    ],
+    "tip": "読みました and 読んだ both report reading in the past. Choose the first for polite speech and the second for casual speech."
+  },
+  {
+    "ids": [
+      "n5-07-08",
+      "n5-08-08"
+    ],
+    "tip": "行きませんでした and 行かなかった both mean “didn’t go”. The first uses the polite stem and the second uses the plain negative."
+  },
+  {
+    "ids": [
+      "n5-08-10",
+      "n5-10-08"
+    ],
+    "tip": "今読んでいます describes reading in progress. まだ読んでいません says the reading has yet to happen."
+  },
+  {
+    "ids": [
+      "grammar-0012",
+      "n5-09-10"
+    ],
+    "tip": "入ってください invites someone in. 入らないでください asks the person to stay outside. Build the second request from the plain negative."
+  },
+  {
+    "ids": [
+      "grammar-0012",
+      "n5-09-05"
+    ],
+    "tip": "座ってください asks the listener to sit. 座ってもいいですか asks whether the speaker can sit."
+  },
+  {
+    "ids": [
+      "n5-09-06",
+      "n5-09-10"
+    ],
+    "tip": "入ってはいけません states a rule. 入らないでください makes a request directly to the listener."
+  },
+  {
+    "ids": [
+      "grammar-0013",
+      "n5-09-09"
+    ],
+    "tip": "持ちましょう can propose carrying something together. 私が持ちましょうか offers to carry it yourself."
+  },
+  {
+    "ids": [
+      "n5-04-05",
+      "n5-10-05"
+    ],
+    "tip": "In 店に行きます, に marks the destination. In 買いに行きます it follows a verb stem and explains the purpose."
+  },
+  {
+    "ids": [
+      "n5-08-09",
+      "n5-10-04"
+    ],
+    "tip": "食べて出かけます links eating and going out in order. 食べた後で出かけます explicitly places the outing after the meal."
   }
 ]

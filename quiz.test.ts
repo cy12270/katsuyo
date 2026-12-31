@@ -12,7 +12,7 @@ import { ConjugationFlow } from './src/ConjugationGuide';
 import { Furigana, Note } from './src/GrammarNote';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { grammarQuiz, parseExample, topics, levels, pairs, topicById, readBookmarks } from './src/grammar';
+import { grammarQuiz, parseExample, topics, levels, n5Units, n4Units, pairs, topicById, readBookmarks } from './src/grammar';
 import { verbQuiz } from './src/verbQuiz';
 import { VERBS, SENTENCE_QUESTIONS, CONJUGATION_INFOS } from './src/data';
 import { conjugate } from './src/conjugationEngine';
@@ -308,6 +308,90 @@ test('memory rounds have distinct cues, one correct choice and meaningful feedba
       }
     }
   }
+});
+
+for (const { level, units, sizes, total, legacyStart } of [
+  { level: 'N5', units: n5Units, sizes: Array(10).fill(10), total: 100, legacyStart: 1 },
+  { level: 'N4', units: n4Units, sizes: [10,12,10,10,8,12,8,12,12,12,14,8], total: 128, legacyStart: 17 },
+] as const) {
+  test(level + ' keeps the original bookmarks and gives every lesson readings, a mistake and a contrast', () => {
+    const lessons = units.flatMap(u => u.lessons);
+    assert.deepEqual(units.map(u => u.lessons.length), sizes);
+    assert.deepEqual(lessons, topics.filter(t => t.level === level));
+    assert.equal(lessons.length, total);
+    for (let id = legacyStart; id < legacyStart + 16; id++) {
+      const legacy = topicById.get('grammar-' + String(id).padStart(4, '0'))!;
+      assert.ok(lessons.includes(legacy));
+      assert.deepEqual(legacy.examples.map(e => e.id), [legacy.id + '-a', legacy.id + '-b']);
+    }
+    for (const t of lessons) {
+      assert.ok(t.mistake && t.mistake.length > 20, t.id);
+      assert.ok(pairs.some(p => p.ids.includes(t.id) && p.ids.every(id => topicById.get(id)?.level === level)), t.id);
+      const html = renderToStaticMarkup(createElement(Note, { topic: t, detailed: true }));
+      assert.ok(html.includes('Common mistake'));
+      assert.equal(t.examples.length, 2);
+      assert.equal(t.examples.filter(e => e.distractor).length, 1);
+      for (const e of t.examples) {
+        assert.ok([...e.before, ...e.focus, ...e.after].some(part => part.reading), e.id);
+        assert.match(e.romaji!, /^[^{}\[\]\p{Script=Han}\p{Script=Hiragana}]+[.?!]$/u, e.id);
+        assert.ok(html.includes(e.romaji!.replaceAll("'", '&#x27;')), e.id);
+      }
+    }
+  });
+
+  test(level + ' units and both quiz formats are reachable with no answer in the gap prompt', () => {
+    const renderLearn = (route: string) => renderToStaticMarkup(createElement(Learn, {
+      verbs: false, route, initial: level === 'N5' ? 'N4' : 'N5', start: () => {}, practiseForm: () => {},
+      toggleFurigana: () => {}, furigana: true,
+    }));
+    const root = 'learn/' + level.toLowerCase();
+    const overview = renderLearn(root);
+    assert.ok(overview.includes(total + ' lessons'));
+    for (const unit of units) {
+      const route = root + '/' + unit.number;
+      assert.ok(overview.includes('href="#' + route + '"'));
+      const html = renderLearn(route);
+      assert.ok(html.includes('Unit ' + unit.number + ' · ' + unit.name));
+      const first = renderLearn('learn/' + unit.lessons[0].id);
+      assert.ok(first.includes('href="#' + route + '"') && first.includes(level + ' · Unit ' + unit.number));
+      assert.ok(first.includes('href="#learn/' + unit.lessons[1].id + '"'));
+      assert.ok(html.includes('Quiz this unit') && html.includes('Fill the gap'));
+      for (const t of unit.lessons) assert.ok(html.includes('href="#learn/' + t.id + '"'));
+      for (const mode of ['gap', 'meaning'] as const) {
+        const questions = grammarQuiz(unit.lessons, 50, mode);
+        assert.equal(questions.length, unit.lessons.length);
+        for (const q of questions) {
+          assert.equal(q.topic.unit, unit.number);
+          assert.equal(q.topic.level, level);
+          if (mode === 'meaning') {
+            assert.equal(q.completions, undefined);
+            assert.ok(q.choices.every(t => !!t.quizOnFormation === !!q.topic.quizOnFormation), q.id);
+            assert.ok(q.choices.some(t => pairs.some(p => t !== q.topic && p.ids.includes(t.id) && p.ids.includes(q.id))));
+            continue;
+          }
+          assert.equal(new Set(q.completions).size, 2, q.id);
+          assert.ok(q.completions?.includes(q.example.focusReading));
+          const prompt = renderToStaticMarkup(createElement(Quiz, {
+            questions: [q], keyboard: false, finish: () => {}, exit: () => {},
+          }));
+          assert.ok(prompt.includes('＿＿＿') && !prompt.includes('ja-Latn'), q.id);
+          assert.ok(q.completions.every(choice => prompt.includes(choice)));
+          assert.match(q.example.distractor!, /^[ぁ-ゖァ-ヺー、]+$/u, q.id);
+        }
+      }
+    }
+  });
+}
+
+test('a て-form formation question cannot offer its use in a sequence as another correct answer', () => {
+  const [question] = grammarQuiz([topicById.get('n5-08-06')!]);
+  const html = renderToStaticMarkup(createElement(Quiz, {
+    questions: [question], keyboard: false, finish: () => {}, exit: () => {},
+  }));
+  assert.match(html, /How is the highlighted form built/);
+  assert.equal(question.choices.length, 4);
+  assert.ok(question.choices.every(t => t.quizOnFormation));
+  assert.doesNotMatch(html, /Link actions in time order/);
 });
 
 test('every note generates four distinct choices without access to verb storage', () => {

@@ -6,7 +6,7 @@ import { Learn } from './GrammarStudy';
 import { SettingsPage } from './SettingsPage';
 import { readSettings, settingsKey, type Preferences } from './settings';
 import { Quiz, type Question } from './Quiz';
-import { grammarQuiz, topics, type Topic } from './grammar';
+import { grammarQuiz, topics, type GrammarMode, type Topic } from './grammar';
 import { verbQuiz, type VerbMode } from './verbQuiz';
 import { completeSession, loadProgress, reviewPool, saveProgress } from './srs';
 
@@ -70,9 +70,9 @@ export default function App() {
     }
   }
 
-  function start(mode: VerbMode | 'grammar', selection?: Topic[]) {
+  function start(mode: VerbMode | 'grammar', selection?: Topic[], format?: GrammarMode) {
     const items = mode === 'grammar'
-      ? grammarQuiz(selection ?? topics.filter(t => t.level === settings.level), settings.limit)
+      ? grammarQuiz(selection ?? topics.filter(t => t.level === settings.level), settings.limit, format)
       : verbQuiz(mode, settings.limit);
     setQuestions(items);
     setEmpty(!items.length);
@@ -107,7 +107,7 @@ export default function App() {
           {page === 'home' && <Home {...actions} />}
           {(page === 'learn' || page === 'verbs') &&
             <Learn keyboard={settings.keyboard} route={route} furigana={settings.furigana} toggleFurigana={() => change({ ...settings, furigana: !settings.furigana })}
-              verbs={page === 'verbs'} practiseForm={form => start({ form })} initial={settings.level} start={notes => start('grammar', notes)} />}
+              verbs={page === 'verbs'} practiseForm={form => start({ form })} initial={settings.level} start={(notes, format) => start('grammar', notes, format)} />}
           {page === 'practice' && <Practice {...actions} />}
           {page === 'review' && <Review {...actions} />}
           {page === 'progress' && <Progress {...actions} />}

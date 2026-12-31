@@ -41,6 +41,10 @@ export function Quiz({ questions, keyboard, finish, exit }: {
   const [scores, setScores] = useState<boolean[]>([]);
   const [answer, setAnswer] = useState<{ correct: boolean; choice?: string }>();
   const current = questions[scores.length];
+  const grammar = 'topic' in current ? current : undefined;
+  const correctChoice = grammar?.completions ? grammar.example.focusReading : grammar?.topic.id;
+  const options = grammar?.completions?.map(label => ({ id: label, label }))
+    ?? grammar?.choices.map(t => ({ id: t.id, label: t.meaning }));
   function next() {
     if (!answer) return;
     const updated = [...scores, answer.correct];
@@ -57,22 +61,27 @@ export function Quiz({ questions, keyboard, finish, exit }: {
     <ProgressBar label="Answered" value={scores.length + Number(!!answer)} total={questions.length} />
     <div className="panel space-y-5">
       {'topic' in current ? <>
-        <h2>{current.topic.level} · What does the highlighted expression do here?</h2>
-        <Example example={current.example} />
+        <h2>{current.topic.level} · {current.completions ? 'Which reading completes the sentence?'
+            : current.topic.quizOnFormation ? 'How is the highlighted form built?'
+            : 'What does the highlighted expression do here?'}</h2>
+        <Example example={current.example} gap={!!current.completions && !answer} />
+        {current.completions && !answer && <p>{current.example.translation}</p>}
         <div className="grid gap-2">
-          {current.choices.map(t => <button key={t.id} disabled={!!answer}
-            onClick={() => setAnswer({ correct: current.topic.id === t.id, choice: t.id })}
+          {options?.map(t => <button key={t.id} lang={current.completions ? "ja" : "en"} disabled={!!answer}
+            onClick={() => setAnswer({ correct: correctChoice === t.id, choice: t.id })}
             className={'text-left p-3 border rounded-xl ' + (
-              answer && t.id === current.topic.id ? 'bg-teal-50 border-teal-700' :
+              answer && t.id === correctChoice ? 'bg-teal-50 border-teal-700' :
               answer?.choice === t.id ? 'bg-red-50 border-red-700' : 'border-stone-200 enabled:hover:bg-stone-50'
-            )}>{t.meaning}</button>)}
+            )}>{t.label}</button>)}
         </div>
       </> : <VerbPrompt key={current.id} question={current} keyboard={keyboard}
         answered={!!answer} submit={correct => setAnswer({ correct })} />}
       {answer && <>
         <div role="status" className="space-y-3 border-t border-stone-200 pt-4">
           <strong className={answer.correct ? 'text-teal-800' : 'text-red-700'}>{answer.correct ? 'Correct!' : 'Incorrect'}</strong>
-          {'topic' in current ? <><Note topic={current.topic} example={current.example} /><p>{current.topic.usage}</p></> : <>
+          {'topic' in current ? <><Note topic={current.topic} example={current.example} /><p>{current.topic.usage}</p>
+            {!answer.correct && current.topic.mistake && <p className="text-orange-900">{current.topic.mistake}</p>}
+          </> : <>
             <p><strong className="jp text-xl" lang="ja">{current.correctKanji} · {current.correctHiragana}</strong> · {current.correctRomaji}</p>
             <p>{current.explanation}</p>
           </>}

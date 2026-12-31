@@ -68,12 +68,16 @@ The verb library and quiz feedback show long vowels with macrons. In quizzes and
 
 ## Phase 2 · Grammar learning
 
-Open **Learn → Grammar** to explore 80 grammar guides across N5–N1. Each guide includes the formation, meaning, a usage note and two translated examples. Search includes both sentences, their readings, English translations and usage notes.
+Open **Learn → Grammar** to explore 276 grammar guides across N5–N1. Each guide includes the formation, meaning, a usage note and two translated examples. Search includes both sentences, their readings, English translations and usage notes.
 
 1. Choose **Study & compare** on a card to open its guide. Use **Quiz this topic** for a single question.
 2. Turn **Furigana** on to show readings above kanji in grammar examples and quizzes. You can also change this under **Settings**. It starts off for existing and new learners.
 3. Choose **Save** to bookmark a topic. **Bookmarks** opens saved notes across all levels. Narrow them with a level or search term, then choose **Quiz this selection**. Choose **Saved** to remove a bookmark.
-4. Select a second topic in the guide to compare any pair. On smaller screens the guides stack vertically. The 22 suggested pairs also explain the key difference. **Quiz both topics** asks one question per topic.
+4. Select a second topic in the guide to compare any pair. On smaller screens the guides stack vertically. The suggested pairs also explain the key difference. **Quiz both topics** asks one question per topic.
+
+Choose **N5** or open `#learn/n5` for 10 units of 10 lessons. If you know the kana, start with simple sentences and questions (units 1–2), then study particles and places (3–4), adjectives and comparisons (5–6), verb groups and conjugation (7–8), and everyday requests and conversations (9–10). Open `#learn/n5/8` to practise plain forms and the て-form.
+
+Choose **N4** or open `#learn/n4` to browse 12 units, including conditional expressions at `#learn/n4/5`. Both N5 and N4 support searching across a level or within a unit. Each lesson adds rōmaji, a common mistake and a suggested comparison. **Quiz this unit** tests meaning in context. **Fill the gap** asks which of two kana readings completes a translated sentence. Both use your question limit. You can also practise a single lesson, a comparison or a filtered selection.
 
 For example, open `#learn/grammar-0001/grammar-0002` after the site URL to compare は and が. Guide links can be shared. Bookmarks stay in this browser. Restoring default preferences leaves bookmarks and progress intact.
 
@@ -81,6 +85,6 @@ Grammar practice samples one example per selected topic, up to the question limi
 
 ## Content and development
 
-The initial library includes 80 grammar points across N5–N1. Levels are study guidance. See [architecture and authoring](ARCHITECTURE.md) for the JSON formats and coverage caveats.
+The library includes 100 N5 lessons, 128 N4 lessons and 16 guides at each of the other three levels. Levels are study guidance. See [architecture and authoring](ARCHITECTURE.md) for the JSON formats and coverage caveats.
 
 Keep IDs stable across edits, reordering and changes of level. Grammar notes carry explicit IDs in `src/data/grammar/`. Grammar questions reference the note ID, sentence questions use the sentence ID and verb questions combine the verb ID with the form type. Add IDs for future content before linking it to user history.
