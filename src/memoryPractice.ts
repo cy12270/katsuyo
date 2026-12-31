@@ -3,6 +3,7 @@ import { conjugate } from './conjugationEngine';
 import { godanPatterns, meaning, rows } from './verbPatterns';
 import { shuffle } from './shuffle';
 import type { Verb } from './types';
+import { pitchAccent, pitchBeats, type PitchTarget } from './pitchAccent';
 
 export const godanVerbs = VERBS.filter(v => v.group === 'Godan');
 export const vowels = [
@@ -36,7 +37,7 @@ export const chant = [...godanPatterns('te_form').values()].map(endings => {
 });
 chant.push(chantLine(godanVerbs.find(v => v.id === 'iku')!, '行く'));
 
-export type Challenge = 'Verb groups' | 'Vowel shifts' | 'Reverse conjugation' | 'Chant recall';
+export type Challenge = 'Verb groups' | 'Vowel shifts' | 'Reverse conjugation' | 'Chant recall' | 'Pitch accent';
 export type Card = {
   prompt: string;
   cue: string;
@@ -44,6 +45,7 @@ export type Card = {
   options: string[];
   answer: string;
   feedback: string;
+  pitch: PitchTarget;
 };
 
 function choices(pool: string[], answer: string) {
@@ -51,10 +53,28 @@ function choices(pool: string[], answer: string) {
 }
 
 export function memoryRound(mode: Challenge): Card[] {
+  if (mode === 'Pitch accent') {
+    const forms = shuffle([null, ...CONJUGATION_INFOS.map(f => f.type)]);
+    return shuffle(VERBS).slice(0, 5).map((verb, i) => {
+      const type = forms[i];
+      const result = type ? conjugate(verb, type) : verb;
+      const drop = pitchAccent(verb, type);
+      const beats = pitchBeats(result.hiragana, drop);
+      return {
+        prompt: 'After which beat does the pitch drop? [0] means no drop.',
+        // 帰る and 買える share a reading but have different pitch.
+        cue: result.kanji, reading: result.hiragana + ' · ' + result.romaji,
+        answer: '[' + drop + ']', options: beats.map((_, j) => '[' + j + ']'),
+        pitch: { verb, type },
+        feedback: result.kanji + (drop ? ' · Drop after ' + beats[drop - 1].kana + ' (beat ' + drop + ')' : ' · No pitch drop'),
+      };
+    });
+  }
   if (mode === 'Chant recall') {
     const endings = [...new Set(chant.map(line => line.answer))];
     return shuffle(chant).map(({ cue, answer, verb, form }) => ({
       prompt: 'Which て-form ending completes the chant?',
+      pitch: { verb, type: 'te_form' },
       cue, answer, options: choices(endings, answer),
       feedback: verb.kanji + ' → ' + form.kanji + ' · ' + form.romaji,
     }));
@@ -66,6 +86,7 @@ export function memoryRound(mode: Challenge): Card[] {
       return {
         prompt: 'Which kana comes before ' + step.suffix + ' in the ' + step.label.toLowerCase() + ' form?',
         cue: verb.kanji, reading: verb.romaji, answer: step.kana,
+        pitch: { verb, type: step.type },
         options: [...rows[step.end]],
         feedback: step.end + ' → ' + step.kana + ' + ' + step.suffix + ' · ' + step.result.kanji + ' (' + step.result.romaji + ')',
       };
@@ -77,6 +98,7 @@ export function memoryRound(mode: Challenge): Card[] {
     const extra = shuffle(VERBS.filter(v => !samples.includes(v))).slice(0, 2);
     return shuffle([...samples, ...extra]).map(verb => ({
       prompt: 'Which group does this verb belong to?',
+      pitch: { verb },
       cue: verb.kanji, reading: verb.romaji, options, answer: verb.group,
       feedback: verb.kanji + ' → ' + conjugate(verb, 'polite_present').kanji + ' · ' + verb.meaning,
     }));
@@ -87,6 +109,7 @@ export function memoryRound(mode: Challenge): Card[] {
     const result = conjugate(verb, form.type);
     return {
       prompt: form.name + ' · Which dictionary form does this come from?',
+      pitch: { verb, type: form.type },
       cue: result.hiragana, reading: result.romaji, answer: verb.kanji,
       options: choices(VERBS.map(v => v.kanji), verb.kanji),
       feedback: verb.kanji + ' → ' + result.kanji + ' · ' + verb.meaning,

@@ -23,6 +23,14 @@ Edit JSON in `src/data/`. Vite bundles these files at build time. Rebuild to pub
 
 Run `node --import tsx --test quiz.test.ts`, `npm run lint` and `npm run build`. Also check a single search match, empty search results, quitting mid-session and finishing a short session after a ten-question verb quiz in a browser.
 
+## Tokyo pitch accents
+
+`src/pitchAccent.ts` stores one drop position per verb and form. A value of zero means no drop. Other numbers identify the last high mora before the fall. Index by verb ID and form because 帰る and 買える are both read かえる but have different accents. The diagrams show one citation pattern per reading. Sentence intonation and regional variation are outside this model.
+
+- For all 16 verbs, the dictionary, ます, て, た, ない, potential and volitional readings and drops were checked against the [OJAD word table](https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/display:print/limit:50/word:書く%20行く%20飲む%20話す%20待つ%20泳ぐ%20遊ぶ%20買う%20帰る%20死ぬ%20食べる%20見る%20開ける%20起きる%20する%20来る). To repeat the check, match the full headword and kana, then count morae through the accent mark. Keep っ, ん and long vowels in the count.
+- OJAD's word table omits ました. The [University of Tokyo OJAD workshop, 動詞のアクセント](https://www.gavo.t.u-tokyo.ac.jp/~mine/japanese/acoustics/OJAD_Edinburgh_1up_light.pdf#page=20) places the drop after ま in both ます and ました across verb accent classes. The two forms share a drop position.
+- Add a row and update the reference tests in `quiz.test.ts` when adding a verb. The app draws diagrams locally and makes no dictionary requests.
+
 ## Coverage and next steps
 
 The initial library tests recognition in context. Level assignments are editorial estimates. The [JLPT guidebook, Q7](https://www.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf#page=10) explains why there is no published exhaustive checklist. Choose a reference syllabus and track gaps against that edition before claiming complete coverage.

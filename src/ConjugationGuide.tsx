@@ -1,3 +1,4 @@
+import { Pitch } from './Pitch';
 import { useState } from 'react';
 import { ArrowRight, PenLine } from 'lucide-react';
 import { conjugate } from './conjugationEngine';
@@ -56,6 +57,7 @@ export function ConjugationFlow({ verb, type }: { verb: Verb; type: ConjugationT
       <div>
         <div className="jp" lang="ja">{stem}<span className="original">{verb.kanji.slice(stem.length)}</span></div>
         <div>{verb.romaji}</div>
+        <Pitch verb={verb} />
         <div className="text-slate-600">{verb.meaning}</div>
       </div>
       <div className="verb-change">
@@ -66,6 +68,7 @@ export function ConjugationFlow({ verb, type }: { verb: Verb; type: ConjugationT
       <div>
         <div className="jp" lang="ja">{stem}<span className="changed">{result.kanji.slice(stem.length)}</span></div>
         <div>{result.romaji}</div>
+        <Pitch verb={verb} type={type} />
         <div className="text-slate-600">{meaning(verb, type)}</div>
       </div>
     </div>

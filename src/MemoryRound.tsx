@@ -1,3 +1,4 @@
+import { Pitch } from './Pitch';
 import { useState } from 'react';
 import { ArrowRight, RotateCcw } from 'lucide-react';
 import { ProgressBar } from './Controls';
@@ -19,7 +20,7 @@ export function MemoryRound({ mode }: { mode: Challenge }) {
 
   if (!card) return <div className="space-y-4" role="status">
     <h3 className="text-xl font-semibold">Round complete · {cards.length - missed.length} of {cards.length} correct</h3>
-    {missed.map(c => <p key={c.cue}><strong>{c.cue} → {c.answer}</strong><br />{c.feedback}</p>)}
+    {missed.map(c => <p key={c.cue}><strong>{c.cue} → {c.answer}</strong><br />{c.feedback}<br /><Pitch {...c.pitch} /></p>)}
     <div className="flex flex-wrap gap-3">
       {!!missed.length && <button className="primary" onClick={() => restart(missed)}>Retry missed ({missed.length})</button>}
       <button className="chip" onClick={() => restart(memoryRound(mode))}><RotateCcw size={16} className="inline mr-2" />New round</button>
@@ -48,6 +49,7 @@ export function MemoryRound({ mode }: { mode: Challenge }) {
           {choice === card.answer ? 'Correct!' : 'Correct answer · ' + card.answer}
         </strong>
         <p>{card.feedback}</p>
+        <Pitch {...card.pitch} />
       </div>
       <button className="primary" onClick={() => setIndex(index + 1)}>
         {index + 1 === cards.length ? 'See results' : 'Next question'} <ArrowRight size={17} />

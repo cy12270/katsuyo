@@ -5,6 +5,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { Quiz } from './src/Quiz';
 import { Learn } from './src/GrammarStudy';
 import { chant, godanVerbs, memoryRound, vowels, vowelStep } from './src/memoryPractice';
+import { pitchAccent, pitchBeats } from './src/pitchAccent';
 import { ConjugationFlow } from './src/ConjugationGuide';
 import { Furigana, Note } from './src/GrammarNote';
 import assert from 'node:assert/strict';
@@ -139,12 +140,57 @@ test('form practice uses only the selected form, without repeats, up to the quiz
   }
 });
 
+test('Tokyo pitch contours count morae and keep the accent on ま in both polite forms', () => {
+  const contour = (reading: string, drop: number) =>
+    pitchBeats(reading, drop).map(beat => beat.high ? 'H' : 'L').join('');
+  assert.equal(contour('かいて', 1), 'HLL');
+  assert.equal(contour('いって', 0), 'LHH');
+  assert.equal(contour('のんだ', 1), 'HLL');
+  assert.equal(contour('たべよう', 3), 'LHHL');
+  assert.equal(contour('しよう', 2), 'LHL');
+  assert.equal(contour('きょう', 1), 'HL');
+  // Dictionary, negative, te, past, potential, volitional (in that order).
+  const reference: Record<string, string> = {
+    kaku: '121122', iku: '000002', nomu: '121122', hanasu: '232233', matsu: '121122',
+    oyogu: '232233', asobu: '000003', kau: '000002', kaeru: '131133', shinu: '000002',
+    taberu: '221143', miru: '111132', akeru: '000003', okiru: '221143', suru: '000022', kuru: '111132',
+  };
+  for (const verb of VERBS) {
+    const forms = [null, 'plain_negative', 'te_form', 'plain_past', 'potential', 'volitional'] as const;
+    assert.equal(forms.map(type => pitchAccent(verb, type)).join(''), reference[verb.id], verb.id);
+    for (const type of ['polite_present', 'polite_past'] as const) {
+      const { hiragana } = conjugate(verb, type);
+      assert.equal(pitchAccent(verb, type), hiragana.lastIndexOf('ま') + 1, hiragana);
+    }
+  }
+});
+
+test('library renders all readings and pitch challenges use the displayed contour', () => {
+  const library = renderToStaticMarkup(createElement(Learn, {
+    verbs: true, route: 'verbs', initial: 'N5', keyboard: true,
+    start: () => {}, practiseForm: () => {}, toggleFurigana: () => {}, furigana: false,
+  }));
+  assert.equal(library.match(/class="pitch"/g)?.length, 128);
+  for (const { pitch, options, answer, cue } of memoryRound('Pitch accent')) {
+    const drop = pitchAccent(pitch.verb, pitch.type);
+    const result = pitch.type ? conjugate(pitch.verb, pitch.type) : pitch.verb;
+    assert.equal(cue, result.kanji);
+    assert.equal(answer, '[' + drop + ']');
+    assert.ok(options.includes(answer));
+    assert.equal(options.length, pitchBeats(result.hiragana, drop).length);
+    assert.ok(library.includes('aria-label="' + result.hiragana + ' · Tokyo pitch'));
+  }
+});
+
 test('diagram matches every conjugation and highlights exactly one Godan pattern', () => {
   for (const verb of VERBS) {
     for (const { type } of CONJUGATION_INFOS) {
       const html = renderToStaticMarkup(createElement(ConjugationFlow, { verb, type }));
       const text = html.replace(/<[^>]*>/g, '');
       const form = conjugate(verb, type);
+      for (const reading of [verb.hiragana, form.hiragana]) {
+        assert.ok(html.includes('aria-label="' + reading + ' · Tokyo pitch'), reading);
+      }
       assert.ok(text.includes(verb.kanji + verb.romaji), verb.id);
       assert.ok(text.includes(form.kanji + form.romaji), form.kanji);
       assert.doesNotMatch(text, /undefined/);

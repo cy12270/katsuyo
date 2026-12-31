@@ -1,3 +1,4 @@
+import { Pitch, PitchKey } from './Pitch';
 import { useState } from 'react';
 import { Bookmark, ChevronRight } from 'lucide-react';
 import { CONJUGATION_INFOS, VERBS } from './data';
@@ -155,15 +156,15 @@ function VerbLibrary() {
     {verbs.map(({ verb: v, forms }) => <details className="panel" key={v.id}>
       <summary className="cursor-pointer">
         <strong className="jp text-xl" lang="ja">{v.kanji}</strong>
-        <span className="jp mx-2" lang="ja">{v.hiragana}</span>
-        {v.meaning} <span className="text-sm text-teal-800"> · {v.group}</span>
+        <span className="mx-2"><Pitch verb={v} /></span>
+        <span className="inline-block">{v.meaning} <span className="text-sm text-teal-800"> · {v.group}</span></span>
       </summary>
       {v.notes && <p className="mt-3">{v.notes}</p>}
       <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3 mt-4">
         {forms.map(form => <div key={form.type} className="bg-stone-50 p-3 rounded-lg">
           <p className="text-sm">{form.name}</p>
-          <strong className="jp text-xl" lang="ja">{form.kanji}</strong>
-          <p className="text-slate-600"><span className="jp" lang="ja">{form.hiragana}</span> · {form.romaji}</p>
+          <p className="mb-2 text-slate-600"><strong className="jp text-xl text-slate-800" lang="ja">{form.kanji}</strong> · {form.romaji}</p>
+          <Pitch verb={v} type={form.type} />
         </div>)}
       </div>
     </details>)}
@@ -186,6 +187,7 @@ export function Learn({ verbs, practiseForm, keyboard = false, ...props }: Libra
       <a className="tab" href="#learn/conjugation" aria-current={diagram ? 'page' : undefined}>Conjugation</a>
       <a className="tab" href="#learn/memorisation" aria-current={memory ? 'page' : undefined}>Memorisation</a>
     </div>
+    {(verbs || diagram || memory) && <PitchKey />}
     {memory ? <Memorisation activity={activity.join('/')} keyboard={keyboard} />
       : diagram ? <ConjugationGuide practiseForm={practiseForm} /> : verbs ? <VerbLibrary /> : <GrammarLibrary {...props} />}
   </section>;

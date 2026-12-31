@@ -1,3 +1,4 @@
+import { Pitch } from './Pitch';
 import { useState } from 'react';
 import { ArrowRight, AudioLines, Brain, ChartNoAxesGantt, Grid2X2 } from 'lucide-react';
 import { Picker } from './Controls';
@@ -48,7 +49,7 @@ function VowelChart() {
         </>}
         <span lang="ja" className="jp">{verb.kanji.slice(0,-1)}<mark>{step.kana}{step.suffix}</mark></span>
       </div>
-      <p>{step.result.hiragana} · {step.result.romaji} · <span className="inline-block">{step.gloss}</span></p>
+      <p><Pitch verb={verb} type={step.type} /> · {step.result.romaji} · <span className="inline-block">{step.gloss}</span></p>
       {step.end === 'う' && step.letter === 'A' && <p>For verbs ending in う, use わ before ない.</p>}
       {step.letter === 'O' && <p>The final う lengthens the o sound to ō.</p>}
     </div>
@@ -85,7 +86,7 @@ function LadderSteps({ verb, keyboard }: { verb: Verb; keyboard: boolean }) {
           <span className="step-number">{i + 1}</span>
           <div>
             <strong>{form.name}</strong>
-            {outcomes[i] && <div className="text-sm">{answer.kanji} · {answer.romaji}</div>}
+            {outcomes[i] && <div className="text-sm">{answer.kanji} · {answer.romaji}<br /><Pitch verb={verb} type={form.type} /></div>}
           </div>
           <span className="text-xs">{outcomes[i]}</span>
         </li>;
@@ -96,11 +97,11 @@ function LadderSteps({ verb, keyboard }: { verb: Verb; keyboard: boolean }) {
         <div aria-live="polite">
           <p className="eyebrow">Step {index + 1} of {steps.length} · {verb.group}</p>
           <h3 className="text-xl font-semibold mt-2"><span className="jp" lang="ja">{verb.kanji}</span> → {current.name}</h3>
-          <p className="text-slate-600">{verb.hiragana} · {verb.romaji} · {verb.meaning}</p>
+          <p className="text-slate-600"><Pitch verb={verb} /> · {verb.romaji} · {verb.meaning}</p>
         </div>
         {outcome ? <div role="status" className="space-y-3">
           <strong>{outcome === 'Missed' ? 'Incorrect · You entered ' + text : outcome}</strong>
-          <p className="text-lg"><span lang="ja" className="jp font-semibold">{result.kanji}</span> · {result.hiragana} · {result.romaji}</p>
+          <p className="text-lg"><span lang="ja" className="jp font-semibold">{result.kanji}</span> · <Pitch verb={verb} type={current.type} /> · {result.romaji}</p>
           <p>{current.jpDescription}</p>
           <button className="primary" onClick={() => { setIndex(index + 1); setText(''); }}>
             {index === steps.length - 1 ? 'Finish ladder' : 'Next step'} <ArrowRight size={17} />
@@ -140,7 +141,7 @@ function Ladder({ keyboard }: { keyboard: boolean }) {
   </section>;
 }
 
-const modes = ['Verb groups', 'Vowel shifts', 'Reverse conjugation'] as const;
+const modes = ['Verb groups', 'Vowel shifts', 'Reverse conjugation', 'Pitch accent'] as const;
 function Challenges({ initial }: { initial: typeof modes[number] }) {
   const [mode, setMode] = useState(initial);
   return <section className="panel space-y-5">

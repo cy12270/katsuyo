@@ -1,3 +1,4 @@
+import { Pitch } from './Pitch';
 import { useEffect, useRef, useState } from 'react';
 import { Play, Square, Volume2 } from 'lucide-react';
 import { chant } from './memoryPractice';
@@ -83,6 +84,7 @@ function ChantLines() {
       {chant.map(({ cue, answer, verb, form }, i) => {
         const exception = verb.id === 'iku';
         return <button className="chant-line" key={cue} aria-current={active === i}
+          aria-describedby={'chant-pitch-' + verb.id}
           onClick={() => play(i, false)} aria-label={'Play ' + cue + ' to ' + form.kanji + ', ' + form.romaji}>
           <span>
             <strong lang="ja" className="jp">{cue} → {exception ? form.kanji : answer}</strong>
@@ -91,6 +93,9 @@ function ChantLines() {
           <span>
             <span lang="ja">{exception ? 'いく → いって' : verb.kanji + ' → ' + form.kanji}</span>
             <small>{exception ? 'Exception to く' : verb.romaji + ' → ' + form.romaji}</small>
+          </span>
+          <span className="chant-pitch" id={'chant-pitch-' + verb.id}>
+            <Pitch verb={verb} /><span aria-hidden="true">→</span><Pitch verb={verb} type="te_form" />
           </span>
           <Volume2 size={18} aria-hidden />
         </button>;
